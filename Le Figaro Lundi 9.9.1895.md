@@ -23,4 +23,6 @@ The message uses a two-layer monoalphabetic vowel substitution combined with wor
 
 > Adorée, quel malheur d'être si loin l'un de l'autre. J'attends impatiemment votre retour. D'ici là il faut parer pour le cas où vos croyances seraient fondées. T'aime plus que jamais. X.
 
+> English: Adored one, what misfortune to be so far from one another. I impatiently await your return. Between now and then, we must prepare in case your suspicions turn out to be well-founded. Love you more than ever. X.
+
 Solved by Daniel Navarro 05/12/2026
