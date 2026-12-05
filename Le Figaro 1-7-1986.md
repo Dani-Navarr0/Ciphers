@@ -1,4 +1,7 @@
 # Solution to the Cipher: Le Figaro (Wednesday, 1-7-1896)
+
+**Update: A solution was already published by Didier Müller and can be found in (https://apprendre-en-ligne.net/crypto/Figaro/index.php.)**
+
 **Ciphertext**
 
 Nyzjztwnzawvjkwjziwoyazwzhytayjkzawvyjzsiwgwnyajjygayjyqnyjzwpnzawvwnwvnyjyknesmznnzawvyhnyajjygnaesqesjcyzhyvdygwkaesqewcymzaxynesmhkweuykztykksiyggyjwkyziyggyjashkyziyggyjyrkwtnzstkenkwhjkwpkyazsmazkymaesvygiznnsvkstjesjzwayp
