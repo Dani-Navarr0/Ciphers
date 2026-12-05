@@ -27,9 +27,9 @@ Voilà longtemp(s) que je n'ai reçu de mot me prouvant que tu m'aimes et penses
 
 **Remaining oddities:**
 
--"longtemp" is missing its final s in the ciphertext.
--"prenser" is probably a slip for "presser".
--"idola" looks truncated (probably "idolâtre").
--"klmvzjla" decodes to "deforces", which reads as "de forces".
+- "longtemp" is missing its final s in the ciphertext.
+- "prenser" is probably a slip for "presser".
+- "idola" looks truncated (probably "idolâtre").
+- "klmvzjla" decodes to "deforces", which reads as "de forces".
 
 Solved 05/12/2026 by Daniel Navarro
