@@ -1,14 +1,12 @@
-# Samedi 20.5.1882 — 18820520
+# Vendredi 8.9.1882 — 18820908-B
 
-> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
+![18820908-B](images/18820908-B.jpg)
 
-![18820520](images/18820520.jpg)
-
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820520.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820908-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B d75917 p65 t7 v984 p645 103d8 5984 p904 c839 j9045 t73v987 p735775 c64475575 b685745.
+B 57468 5627d8 t4683 v75837t t6827 f9117273t.
 
 ---
 
@@ -24,20 +22,19 @@ B d75917 p65 t7 v984 p645 103d8 5984 p904 c839 j9045 t73v987 p735775 c64475575 b
 
 **Raw decryption**
 
-> B desole pas te voir pars lundi soir pour cino jours tenvoie pensees carresses baisers.
+> B serai samedi train vesinet taime follement.
 
 **Plaintext (French)**
 
-> B. Désolé [de ne] pas te voir. Pars lundi soir pour cinq jours. T'envoie pensées, caresses, baisers.
+> B. Serai samedi [au] train [du] Vésinet. T'aime follement.
 
 **English translation**
 
-> B. Sorry not to see you. Leaving on Monday evening for five days. I send you thoughts, caresses, kisses.
+> B. I will be at the Le Vésinet train on Saturday. I love you madly.
 
 **Notes**
 
-- `c839` decrypts to *cino*: the encoder wrote `9` (O) where the Q of *cinq* belongs; Q has no digit in this key.
-- *Carresses* is spelled with a double R in the original.
+- *Vésinet* is Le Vésinet, a town west of Paris on the Saint-Germain railway line.
 - One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
 
 Solved by Daniel Navarro (dnl) - 06/12/2026

@@ -1,14 +1,12 @@
-# Vendredi 8.9.1882 — 18820908-B
+# Mardi 22.8.1882 — 18820822-B
 
-> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
+![18820822-B](images/18820822-B.jpg)
 
-![18820908-B](images/18820908-B.jpg)
-
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820908-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820822-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B 57468 5627d8 t4683 v75837t t6827 f9117273t.
+B. — C9045g7 t6d947 t73v987 193g b68574.
 
 ---
 
@@ -24,19 +22,19 @@ B 57468 5627d8 t4683 v75837t t6827 f9117273t.
 
 **Raw decryption**
 
-> B serai samedi train vesinet taime follement.
+> B. — Coursge tadore tenvoie long baiser.
 
 **Plaintext (French)**
 
-> B. Serai samedi [au] train [du] Vésinet. T'aime follement.
+> B. — Courage, t'adore, t'envoie long baiser.
 
 **English translation**
 
-> B. I will be at the Le Vésinet train on Saturday. I love you madly.
+> B. — Courage. I adore you; I send you a long kiss.
 
 **Notes**
 
-- *Vésinet* is Le Vésinet, a town west of Paris on the Saint-Germain railway line.
+- `C9045g7` decrypts to *Coursge*: the encoder wrote `5` (S) for `6` (A) in *Courage*.
 - One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
 
 Solved by Daniel Navarro (dnl) - 06/12/2026

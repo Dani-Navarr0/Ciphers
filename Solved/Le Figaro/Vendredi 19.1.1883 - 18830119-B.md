@@ -1,14 +1,12 @@
-# Lundi 1.1.1883 — 18830101-B
+# Vendredi 19.1.1883 — 18830119-B
 
-> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
+![18830119-B](images/18830119-B.jpg)
 
-![18830101-B](images/18830101-B.jpg)
-
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1883/18830101-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1883/18830119-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B t73v987 p735775 b685745 t90t 293 62904.
+B c9046g7 t6d947 26b573t7 5627d8 b685745
 
 ---
 
@@ -24,19 +22,18 @@ B t73v987 p735775 b685745 t90t 293 62904.
 
 **Raw decryption**
 
-> B tenvoie pensees baisers tout mon amour.
+> B courage tadore mabsente samedi baisers
 
 **Plaintext (French)**
 
-> B. T'envoie pensées, baisers, tout mon amour.
+> B. Courage, t'adore. M'absente samedi. Baisers.
 
 **English translation**
 
-> B. I send you thoughts, kisses, all my love.
+> B. Courage, I adore you. I will be away on Saturday. Kisses.
 
 **Notes**
 
-- Published on New Year's Day 1883.
 - One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
 
 Solved by Daniel Navarro (dnl) - 06/12/2026
