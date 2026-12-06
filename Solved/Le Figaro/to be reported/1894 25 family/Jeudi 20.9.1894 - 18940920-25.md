@@ -1,5 +1,7 @@
 # Jeudi 20.9.1894 — 18940920-25
 
+> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
+
 ![18940920-25](images/18940920-25.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1894/18940920-25.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
@@ -7,3 +9,35 @@ Source: https://apprendre-en-ligne.net/crypto/Figaro/1894/18940920-25.jpg (liste
 **Ciphertext**
 
 25. Gvrfth flpht dyhe xql, qy uhtdk xthu sglplg.
+
+---
+
+## Solution
+
+**Cipher method:** Vigenère cipher with a two-letter key, *CD*: the letters are shifted by 2 and by 3 alternately along the 25-letter alphabet without W (A→c, B→d ... then A→d, B→e ...). The alternation runs through the whole message, across spaces and apostrophes; word breaks are kept. A few letters are wrong, and in 18940909 the alternation slips once.
+
+**Key:** Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Odd letters (+2) | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z | a | b |
+| Even letters (+3) | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z | a | b | c |
+
+**Raw decryption**
+
+> 25. ESPCRE DINER AVEC TOI, OU SERAI TRES PEINIE.
+
+**Plaintext (French)**
+
+> 25. Espère dîner avec toi, ou serai très peinée.
+
+**English translation**
+
+> 25. Hope to have dinner with you, or I shall be very sad.
+
+**Notes**
+
+- `Gvrfth` decrypts to *espcre* and `sglplg` to *peinie*: one wrong letter in each. *Peinée* is feminine: the wife answers here.
+- One of 5 ads headed *25.*, September-October 1894, with this key: a husband writing to his wife about their children.
+
+Solved by Daniel Navarro (dnl) - 06/12/2026

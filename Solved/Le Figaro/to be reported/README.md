@@ -1,6 +1,6 @@
 # Le Figaro — Solved, to be reported
 
-48 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the two Caesar ads join its *1880-1899 simple keys* folder).
+53 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the two Caesar ads join its *1880-1899 simple keys* folder).
 
 One-line summaries of all of them (`reference - "plaintext" - key`) are in [solutions_list.txt](solutions_list.txt).
 
@@ -14,6 +14,7 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | [CHERY](<../README.md#chery-family>) | 2 | [1889 CHERY family](<1889 CHERY family/README.md>) |
 | [222](<../README.md#222-family>) | 2 | [1890 222 family](<1890 222 family/README.md>) |
 | [MI](<../README.md#mi-family>) | 4 | [1893 MI family](<1893 MI family/README.md>) |
+| [25](<../README.md#25-family>) | 5 | [1894 25 family](<1894 25 family/README.md>) |
 | [2 (1898)](<../README.md#2-family-1898>) | 3 | [1898 2 family](<1898 2 family/README.md>) |
 | [Simple key](<../README.md#simple-keys>) | 2 | [1880-1899 simple keys](<1880-1899 simple keys/README.md>) |
 
@@ -63,7 +64,12 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | 42 | Samedi 23.9.1893 | 18930923-MI | [MI](<../README.md#mi-family>) | [Samedi 23.9.1893 - 18930923-MI.md](<1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
 | 43 | Vendredi 29.9.1893 | 18930929-MI | [MI](<../README.md#mi-family>) | [Vendredi 29.9.1893 - 18930929-MI.md](<1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
 | 44 | Mercredi 4.10.1893 | 18931004-MI | [MI](<../README.md#mi-family>) | [Mercredi 4.10.1893 - 18931004-MI.md](<1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
-| 45 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 2.7.1898 - 18980702-2.md](<1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
-| 46 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](<../README.md#2-family-1898>) | [Dimanche 16.10.1898 - 18981016-2.md](<1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
-| 47 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 22.10.1898 - 18981022-2.md](<1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 48 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](<../README.md#simple-keys>) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
+| 45 | Dimanche 9.9.1894 | 18940909-25 | [25](<../README.md#25-family>) | [Dimanche 9.9.1894 - 18940909-25.md](<1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
+| 46 | Mardi 11.9.1894 | 18940911-25 | [25](<../README.md#25-family>) | [Mardi 11.9.1894 - 18940911-25.md](<1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
+| 47 | Dimanche 16.9.1894 | 18940916-25 | [25](<../README.md#25-family>) | [Dimanche 16.9.1894 - 18940916-25.md](<1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
+| 48 | Jeudi 20.9.1894 | 18940920-25 | [25](<../README.md#25-family>) | [Jeudi 20.9.1894 - 18940920-25.md](<1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
+| 49 | Mercredi 3.10.1894 | 18941003-25 | [25](<../README.md#25-family>) | [Mercredi 3.10.1894 - 18941003-25.md](<1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
+| 50 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 2.7.1898 - 18980702-2.md](<1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
+| 51 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](<../README.md#2-family-1898>) | [Dimanche 16.10.1898 - 18981016-2.md](<1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
+| 52 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 22.10.1898 - 18981022-2.md](<1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
+| 53 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](<../README.md#simple-keys>) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |

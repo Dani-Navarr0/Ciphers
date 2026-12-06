@@ -42,6 +42,11 @@
 18930923-MI - "MI — Bar — Dra de sam — Esp[ère] nouv[elles]. — Let[tre]. — Bran." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18930929-MI - "Mi. Dra sam — Coal 2 — Q... Bon. Te ret[rouver](?)... — Ru[e](?)... vi[t](?)." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18931004-MI - "MI. Lu chois[eul](?) — navré, étant s[eu]l jusq[u'à] samedi — si quid(?) — mar[di](?)... 3 non 2 — où v. t. d. sil — and." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
+18940909-25 - "25. Af[faire] Flachat bien finie. T'aime, mille baisers." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
+18940911-25 - "25. — Tous bien. Vou[s] d[o]nne[nt](?) baisers que j'envoie." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
+18940916-25 - "25. Es-tu vraiment(?) sage(?) ? Tous bien, enfants superbes, je t'aime et t'envoie baisers." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
+18940920-25 - "25. Espère dîner avec toi, ou serai très peinée." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W
+18941003-25 - "25. Comme tu voudras, moi reste Paris(?) vendredi." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
 18980702-2 - "2. Souf[fre] at[rocement](?) : sup[plie] écr[ire] : t'[ai]m[e] fol[lement](?)." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain)
 18981016-2 - "2. Di[s]-m[oi] ce q[ue] tu a[s]. P[ourquoi] me fai[s]-t[u] souf[frir] ?" - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
 18981022-2 - "2. Écoute, supr[ême] prière. Écri[s]." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
