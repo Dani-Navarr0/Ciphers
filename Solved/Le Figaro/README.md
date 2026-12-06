@@ -8,7 +8,7 @@ Each file keeps the original scan and transcription and adds a report: cipher me
 - **11 ads (1882-1886) to *B.*:** the vowels and the consonants L M N R S become digits (L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0), other letters unchanged. A love affair that turns formal and ends with *Adieu* on New Year's Day 1886.
 - **17 ads with simple keys:** Caesar shifts (some on the 25-letter alphabet without W), Atbash and variants, and a vowel substitution.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt).
+A one-line summary of every reported solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt). Ads marked 🚩 are solved but not reported yet; they are in [to be reported](<to be reported/README.md>), with their own list.
 
 | # | Date | Reference | Key | File |
 |---|---|---|---|---|
@@ -18,15 +18,15 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 4 | Jeudi 9.3.1882 | 18820309-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 9.3.1882 - 18820309-7.md](<Jeudi 9.3.1882 - 18820309-7.md>) |
 | 5 | Samedi 11.3.1882 | 18820311-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Samedi 11.3.1882 - 18820311-7.md](<Samedi 11.3.1882 - 18820311-7.md>) |
 | 6 | Samedi 6.5.1882 | 18820506-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Samedi 6.5.1882 - 18820506-7.md](<Samedi 6.5.1882 - 18820506-7.md>) |
-| 7 | Samedi 20.5.1882 | 18820520 | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 20.5.1882 - 18820520.md](<Samedi 20.5.1882 - 18820520.md>) |
-| 8 | Dimanche 4.6.1882 | 18820604-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 4.6.1882 - 18820604-B.md](<Dimanche 4.6.1882 - 18820604-B.md>) |
+| 7 | Samedi 20.5.1882 | 18820520 | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Samedi 20.5.1882 - 18820520.md](<to be reported/Samedi 20.5.1882 - 18820520.md>) |
+| 8 | Dimanche 4.6.1882 | 18820604-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Dimanche 4.6.1882 - 18820604-B.md](<to be reported/Dimanche 4.6.1882 - 18820604-B.md>) |
 | 9 | Mardi 13.6.1882 | 18820613-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Mardi 13.6.1882 - 18820613-7.md](<Mardi 13.6.1882 - 18820613-7.md>) |
 | 10 | Jeudi 15.6.1882 | 18820615-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 15.6.1882 - 18820615-7.md](<Jeudi 15.6.1882 - 18820615-7.md>) |
-| 11 | Samedi 8.7.1882 | 18820708-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 8.7.1882 - 18820708-B.md](<Samedi 8.7.1882 - 18820708-B.md>) |
-| 12 | Mardi 22.8.1882 | 18820822-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 22.8.1882 - 18820822-B.md](<Mardi 22.8.1882 - 18820822-B.md>) |
-| 13 | Vendredi 8.9.1882 | 18820908-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 8.9.1882 - 18820908-B.md](<Vendredi 8.9.1882 - 18820908-B.md>) |
-| 14 | Lundi 1.1.1883 | 18830101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Lundi 1.1.1883 - 18830101-B.md](<Lundi 1.1.1883 - 18830101-B.md>) |
-| 15 | Vendredi 19.1.1883 | 18830119-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 19.1.1883 - 18830119-B.md](<Vendredi 19.1.1883 - 18830119-B.md>) |
+| 11 | Samedi 8.7.1882 | 18820708-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Samedi 8.7.1882 - 18820708-B.md](<to be reported/Samedi 8.7.1882 - 18820708-B.md>) |
+| 12 | Mardi 22.8.1882 | 18820822-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Mardi 22.8.1882 - 18820822-B.md](<to be reported/Mardi 22.8.1882 - 18820822-B.md>) |
+| 13 | Vendredi 8.9.1882 | 18820908-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Vendredi 8.9.1882 - 18820908-B.md](<to be reported/Vendredi 8.9.1882 - 18820908-B.md>) |
+| 14 | Lundi 1.1.1883 | 18830101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Lundi 1.1.1883 - 18830101-B.md](<to be reported/Lundi 1.1.1883 - 18830101-B.md>) |
+| 15 | Vendredi 19.1.1883 | 18830119-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Vendredi 19.1.1883 - 18830119-B.md](<to be reported/Vendredi 19.1.1883 - 18830119-B.md>) |
 | 16 | Mardi 20.2.1883 | 18830220-7 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 20.2.1883 - 18830220-7.md](<Mardi 20.2.1883 - 18830220-7.md>) |
 | 17 | Samedi 24.2.1883 | 18830224-8 | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 24.2.1883 - 18830224-8.md](<Samedi 24.2.1883 - 18830224-8.md>) |
 | 18 | Dimanche 25.2.1883 | 18830225-YOU | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 25.2.1883 - 18830225-YOU.md](<Dimanche 25.2.1883 - 18830225-YOU.md>) |
@@ -47,13 +47,13 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 33 | Mercredi 26.12.1883 | 18831226-J | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mercredi 26.12.1883 - 18831226-J.md](<Mercredi 26.12.1883 - 18831226-J.md>) |
 | 34 | Vendredi 28.12.1883 | 18831228-A | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Vendredi 28.12.1883 - 18831228-A.md](<Vendredi 28.12.1883 - 18831228-A.md>) |
 | 35 | Dimanche 30.12.1883 | 18831230-R | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 30.12.1883 - 18831230-R.md](<Dimanche 30.12.1883 - 18831230-R.md>) |
-| 36 | Mardi 1.1.1884 | 18840101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 1.1.1884 - 18840101-B.md](<Mardi 1.1.1884 - 18840101-B.md>) |
+| 36 | Mardi 1.1.1884 | 18840101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Mardi 1.1.1884 - 18840101-B.md](<to be reported/Mardi 1.1.1884 - 18840101-B.md>) |
 | 37 | Samedi 5.1.1884 | 18840105-D | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 5.1.1884 - 18840105-D.md](<Samedi 5.1.1884 - 18840105-D.md>) |
 | 38 | Mardi 8.1.1884 | 18840108-I | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 8.1.1884 - 18840108-I.md](<Mardi 8.1.1884 - 18840108-I.md>) |
 | 39 | Mercredi 9.1.1884 | 18840109-N | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mercredi 9.1.1884 - 18840109-N.md](<Mercredi 9.1.1884 - 18840109-N.md>) |
 | 40 | Samedi 12.1.1884 | 18840112-D | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 12.1.1884 - 18840112-D.md](<Samedi 12.1.1884 - 18840112-D.md>) |
 | 41 | Samedi 12.1.1884 | 18840112-E | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 12.1.1884 - 18840112-E.md](<Samedi 12.1.1884 - 18840112-E.md>) |
-| 42 | Dimanche 13.1.1884 | 18840113-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 13.1.1884 - 18840113-B.md](<Dimanche 13.1.1884 - 18840113-B.md>) |
+| 42 | Dimanche 13.1.1884 | 18840113-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Dimanche 13.1.1884 - 18840113-B.md](<to be reported/Dimanche 13.1.1884 - 18840113-B.md>) |
 | 43 | Dimanche 13.1.1884 | 18840113-E | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 13.1.1884 - 18840113-E.md](<Dimanche 13.1.1884 - 18840113-E.md>) |
 | 44 | Mardi 15.1.1884 | 18840115-S | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 15.1.1884 - 18840115-S.md](<Mardi 15.1.1884 - 18840115-S.md>) |
 | 45 | Mercredi 16.1.1884 | 18840116-T | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mercredi 16.1.1884 - 18840116-T.md](<Mercredi 16.1.1884 - 18840116-T.md>) |
@@ -142,14 +142,14 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 128 | Dimanche 21.6.1885 | 18850621-E | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 21.6.1885 - 18850621-E.md](<Dimanche 21.6.1885 - 18850621-E.md>) |
 | 129 | Mardi 23.6.1885 | 18850623-J | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 23.6.1885 - 18850623-J.md](<Mardi 23.6.1885 - 18850623-J.md>) |
 | 130 | Jeudi 25.6.1885 | 18850625-E | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 25.6.1885 - 18850625-E.md](<Jeudi 25.6.1885 - 18850625-E.md>) |
-| 131 | Vendredi 3.7.1885 | 18850703-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 3.7.1885 - 18850703-B.md](<Vendredi 3.7.1885 - 18850703-B.md>) |
+| 131 | Vendredi 3.7.1885 | 18850703-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Vendredi 3.7.1885 - 18850703-B.md](<to be reported/Vendredi 3.7.1885 - 18850703-B.md>) |
 | 132 | Mardi 20.10.1885 | 18851020-22 | Caesar -2 | [Mardi 20.10.1885 - 18851020-22.md](<Mardi 20.10.1885 - 18851020-22.md>) |
 | 133 | Samedi 28.11.1885 | 18851128-P | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 28.11.1885 - 18851128-P.md](<Samedi 28.11.1885 - 18851128-P.md>) |
 | 134 | Lundi 30.11.1885 | 18851130-O | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Lundi 30.11.1885 - 18851130-O.md](<Lundi 30.11.1885 - 18851130-O.md>) |
 | 135 | Mardi 1.12.1885 | 18851201-S | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 1.12.1885 - 18851201-S.md](<Mardi 1.12.1885 - 18851201-S.md>) |
 | 136 | Jeudi 3.12.1885 | 18851203-T | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 3.12.1885 - 18851203-T.md](<Jeudi 3.12.1885 - 18851203-T.md>) |
 | 137 | Samedi 5.12.1885 | 18851205-R | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 5.12.1885 - 18851205-R.md](<Samedi 5.12.1885 - 18851205-R.md>) |
-| 138 | Vendredi 1.1.1886 | 18860101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 1.1.1886 - 18860101-B.md](<Vendredi 1.1.1886 - 18860101-B.md>) |
+| 138 | Vendredi 1.1.1886 | 18860101-B | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | 🚩 to be reported: [Vendredi 1.1.1886 - 18860101-B.md](<to be reported/Vendredi 1.1.1886 - 18860101-B.md>) |
 | 139 | Dimanche 3.1.1886 | 18860103-R | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 3.1.1886 - 18860103-R.md](<Dimanche 3.1.1886 - 18860103-R.md>) |
 | 140 | Lundi 4.1.1886 | 18860104-D | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Lundi 4.1.1886 - 18860104-D.md](<Lundi 4.1.1886 - 18860104-D.md>) |
 | 141 | Vendredi 8.1.1886 | 18860108-I | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Vendredi 8.1.1886 - 18860108-I.md](<Vendredi 8.1.1886 - 18860108-I.md>) |

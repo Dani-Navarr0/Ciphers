@@ -4,15 +4,8 @@
 18820309-7 - "7. — Yes(?) alw[ays] with you, my dear loved wife. Miss you so much. My flowers not faded, kissed morning and night." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820311-7 - "7. — Long to see my dear face again, cannot live more sans toi, ma femme adorée. Back demain chalet." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820506-7 - "7. — News only hier, so miserable night. Augusta(?) a demandé revenir Boulogne 2 jours, à lundi. Adorée." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
-18820520 - "B. Désolé [de ne] pas te voir. Pars lundi soir pour cinq jours. T'envoie pensées, caresses, baisers." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
-18820604-B - "B. Merci [de ta] bonne lettre, étais désespéré. Serai [à la] terrasse dimanche. T'envoie tout moi dans [un] baiser fou." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18820613-7 - "7. — Want you so much, don't forget me. Back as soon [as] possible, cannot force return, mais [ne] retiendrai pas." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820615-7 - "7. — Si gent[ille] lett[re]. Rev[iens] dim[anche]. So sorry [you] should suffer [from] me being away. Quelque(?)… c'est moi. Femme chérie, mon amour." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
-18820708-B - "B. Écris vite, ton silence me désole. T'adore." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
-18820822-B - "B. — Courage, t'adore, t'envoie long baiser." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
-18820908-B - "B. Serai samedi [au] train [du] Vésinet. T'aime follement." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
-18830101-B - "B. T'envoie pensées, baisers, tout mon amour." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
-18830119-B - "B. Courage, t'adore. M'absente samedi. Baisers." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18830220-7 - "7. — So annoyed: now we are going to be spied sharply. Que faire ? Try to know who it is. Besoin [de] tes lettres [pour] me consoler. Pas vu M. M. Tu ne sais pas comme je t'aime." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830224-8 - "8. — So glad [of your] letters. Is it not [a] figurante? Officer business diff[icult]. Back latest Wednesd[ay]. Adore my wife. T[il]l[y]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830225-YOU - "YOU. — Must be very prud[ent]. Crois seul moy[en] [de] venir vendre[di] ; visite [d'un] tel intérêt [pour] nous, prendr[e] [garde](?). My belov[ed] wife." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -33,13 +26,11 @@
 18831226-J - "J. — M'enn[uie] tant, ma pet[ite] femm[e]. Merci fl[eurs]. Refusé réveill[on] pour rester avec ta pensée. T'aime à [la] passion. M[a] Tilly." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18831228-A - "A. — T'écr[is] tous les jours. Pour Cantor(?) hoped would leave Monday; hate you be with them Tuesd[ay]. Je t'aime." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18831230-R - "R. — Mari pas content, mais suis premier [à] te souhait[er] [le] jour [de l']an. T'embrasse avec adoration, ma femme." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
-18840101-B - "B. Vous envoie mes meilleurs souhaits. A." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18840105-D - "D. — À ta rentrée, sache mon amour éternel. Ma femm[e] ad[orée]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840108-I - "I. — Me lève. Bonj[our] ma pe[ti]te femme. Happ[y] let[ter]. Ask fl[eurs] Léonie." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840109-N - "N. — Only knew Th[ursday] even[ing] your doings, too late to wire. I love dearly. Wi[ll] try, proba[ble]ment ramener p[our] nous voir." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840112-D - "D. — Fig[aro] inséré pas. Merc[i] comp[liments](?). Voudr[ais] reven[ir] but vie misé[rable] là-bas. T'oublie pas, suis à toi touj[ours], pens[ée] const[ante]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840112-E - "E. — Merci pet[ite] femm[e]. Homm[e] l… (?) pas vrai, mais y tiens pas." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
-18840113-B - "B. Étais absent, serais heureux [de] vous voir. A." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18840113-E - "E. — Dès q[ue] t'ai dit [de] le ramen[er], me repens(?)… À toi, vie chérie." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840115-S - "S. — Fig[aro] pas rég[ulier], enrag[é]. Pas [ma] faute. T'ad[ore] pl[us] en pl[us], fem[me] chér[ie]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840116-T - "T. — Gens(?) gâtés sont âme en peine sans lett[res] [de] leur fem[me]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -128,14 +119,12 @@
 18850621-E - "E. — Back mi[d] week pour ven[ir] vendr[edi] mat[in] ou apr[ès]-mid[i]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18850623-J - "J. — À venir(?), ma chérie, je pense à toi day et nuit." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18850625-E - "E. — Les 2 fois par rid[eau](?), ma chérie. How I miss you." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
-18850703-B - "B. Silence désole. Envoie souhaits, baisers. A." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18851020-22 - "22 — J'ét[ais] r[ue de] Riv[oli] à 3 [heures]. Mil[le] reg[rets]. Att[ends] mar[di] 4 à 6 ou mer[credi] dep[uis] 1 [heure]. T'ad[ore]." - Caesar -2
 18851128-P - "P. — M'enn[uie] déj[à] de toi. Si heur[eux] [de ta] lett[re], portr[ait] consol[e] un peu." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18851130-O - "O. — You fail me so much, I feel how I love you, wif[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18851201-S - "S. — Wr[ite] me on your paper. I don't play. Love you fondl[y]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18851203-T - "T. — Wa[nt](?) pap[er] for model. Gentil [de] m'écr[ire] daily, ma fem[me] ad[orée]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18851205-R - "R. — Unles[s]… (?) Fig[aro], back dim[anche] soir. Que je t'aime, ma Till[y] !" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
-18860101-B - "B. Agréez mes meilleurs souhaits. Adieu. A." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18860103-R - "R. — Voudr[ais] tant t'av[oir] au soleil, ma fem[me]. Nice dim[anche]. Ad[ore]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860104-D - "D. — Arr[ivé] Nic[e], Westminster. Gent[il] [d']av[oir] écr[it]… (?) T'env[oie] ce qui t'appart[ient], mon cœur. Ma Till[y] ad[orée], so missed." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860108-I - "I. — [Je] ne t'oubl[ie] pas, ma fem[me]. Tout ne m'est que de moitié." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
