@@ -28,7 +28,9 @@
 18820701-5 - "5. — Aime-moi un peu, je t'aime et désire tant te baiser." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
 18821224-5 - "5. — Triste d'adieu si froid. T'aime quand même, te désire follemen[t], te baise partout, ma Berthe chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
 18880812-97 - "97. — Regr[ette] bavar[dage]. Aie confi[ance]. V. t. b. Si mal l[e] dir[e](?)... T'emb[rasse] par[tout](?)." - Caesar +11 (reading partly uncertain)
+18891019-CHERY - "CHERY. Suis [à] Rome : désire nouvelles : écris, amie : pense à toi seule, femme adorée." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25
 18891108-Y7 - "Y7. — Supp[lie](?)... ven[ir]... P. ... T'y sav[oir](?)... B[o]i[s](?). T'ado[re]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
+18891108-CHERY - "Chery. Ta(?) lettre : j[e suis] affolée, mais je ne peux t'aime[r] davantage ; me retrouveras ; t'idolâtr[e]. À(?) 258. Ne doute pas de moi, t'adore." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain)
 18891111-Y7 - "Y7. — Tr[ès] tris[te] [de] t[e] sav[oir]... Obéi, sauf bal. ... Abst[ention](?). Compro[mettant], impru[dent]... partir. Après vœu ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs]. Mil[le] tend[res] bai[sers]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891115-Y7 - "Y7. — Ai cr[u] t[e] cont[enter], t'obé[ir]. Furi[eux](?)... plains b... Je t'ad[ore]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891211-LILI - "LILI. — Retrouv[é](?). P. M'aie(?)... Tr[ès] trist[e], imp[atien]ce, voud[rais] v[ous] [voir](?)." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
