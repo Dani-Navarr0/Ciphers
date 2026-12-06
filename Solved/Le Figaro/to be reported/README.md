@@ -1,6 +1,6 @@
 # Le Figaro — Solved, to be reported
 
-64 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the two Caesar ads join its *1880-1899 simple keys* folder).
+65 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the two Caesar ads join its *1880-1899 simple keys* folder).
 
 One-line summaries of all of them (`reference - "plaintext" - key`) are in [solutions_list.txt](solutions_list.txt).
 
@@ -13,7 +13,7 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | [Lili](<../README.md#lili-family>) | 3 | [1889-1890 Lili family](<1889-1890 Lili family/README.md>) |
 | [Y7](<../README.md#y7-family>) | 3 | [1889 Y7 family](<1889 Y7 family/README.md>) |
 | [CHERY](<../README.md#chery-family>) | 2 | [1889 CHERY family](<1889 CHERY family/README.md>) |
-| [222](<../README.md#222-family>) | 2 | [1890 222 family](<1890 222 family/README.md>) |
+| [222](<../README.md#222-family>) | 3 | [1890-1893 222 family](<1890-1893 222 family/README.md>) |
 | [V. E. 3](<../README.md#v-e-3-family>) | 6 | [1889-1892 V. E. 3 family](<1889-1892 V. E. 3 family/README.md>) |
 | [MI](<../README.md#mi-family>) | 4 | [1893 MI family](<1893 MI family/README.md>) |
 | [25](<../README.md#25-family>) | 5 | [1894 25 family](<1894 25 family/README.md>) |
@@ -67,9 +67,9 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | 43 | Dimanche 26.1.1890 | 18900126-Lili2 | [Lili](<../README.md#lili-family>) | [Dimanche 26.1.1890 - 18900126-Lili2.md](<1889-1890 Lili family/Dimanche 26.1.1890 - 18900126-Lili2.md>) |
 | 44 | Lundi 3.2.1890 | 18900203-LILI | [Lili](<../README.md#lili-family>) | [Lundi 3.2.1890 - 18900203-LILI.md](<1889-1890 Lili family/Lundi 3.2.1890 - 18900203-LILI.md>) |
 | 45 | Mardi 1.7.1890 | 18900701-VE3 | [V. E. 3](<../README.md#v-e-3-family>) | [Mardi 1.7.1890 - 18900701-VE3.md](<1889-1892 V. E. 3 family/Mardi 1.7.1890 - 18900701-VE3.md>) |
-| 46 | Samedi 18.10.1890 | 18901018-222 | [222](<../README.md#222-family>) | [Samedi 18.10.1890 - 18901018-222.md](<1890 222 family/Samedi 18.10.1890 - 18901018-222.md>) |
+| 46 | Samedi 18.10.1890 | 18901018-222 | [222](<../README.md#222-family>) | [Samedi 18.10.1890 - 18901018-222.md](<1890-1893 222 family/Samedi 18.10.1890 - 18901018-222.md>) |
 | 47 | Dimanche 26.10.1890 | 18901026-VE3 | [V. E. 3](<../README.md#v-e-3-family>) | [Dimanche 26.10.1890 - 18901026-VE3.md](<1889-1892 V. E. 3 family/Dimanche 26.10.1890 - 18901026-VE3.md>) |
-| 48 | Samedi 1.11.1890 | 18901101-222 | [222](<../README.md#222-family>) | [Samedi 1.11.1890 - 18901101-222.md](<1890 222 family/Samedi 1.11.1890 - 18901101-222.md>) |
+| 48 | Samedi 1.11.1890 | 18901101-222 | [222](<../README.md#222-family>) | [Samedi 1.11.1890 - 18901101-222.md](<1890-1893 222 family/Samedi 1.11.1890 - 18901101-222.md>) |
 | 49 | Jeudi 11.6.1891 | 18910611-VE3 | [V. E. 3](<../README.md#v-e-3-family>) | [Jeudi 11.6.1891 - 18910611-VE3.md](<1889-1892 V. E. 3 family/Jeudi 11.6.1891 - 18910611-VE3.md>) |
 | 50 | Samedi 26.12.1891 | 18911226-VE3 | [V. E. 3](<../README.md#v-e-3-family>) | [Samedi 26.12.1891 - 18911226-VE3.md](<1889-1892 V. E. 3 family/Samedi 26.12.1891 - 18911226-VE3.md>) |
 | 51 | Jeudi 21.7.1892 | 18920721-VE3 | [V. E. 3](<../README.md#v-e-3-family>) | [Jeudi 21.7.1892 - 18920721-VE3.md](<1889-1892 V. E. 3 family/Jeudi 21.7.1892 - 18920721-VE3.md>) |
@@ -77,12 +77,13 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | 53 | Samedi 23.9.1893 | 18930923-MI | [MI](<../README.md#mi-family>) | [Samedi 23.9.1893 - 18930923-MI.md](<1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
 | 54 | Vendredi 29.9.1893 | 18930929-MI | [MI](<../README.md#mi-family>) | [Vendredi 29.9.1893 - 18930929-MI.md](<1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
 | 55 | Mercredi 4.10.1893 | 18931004-MI | [MI](<../README.md#mi-family>) | [Mercredi 4.10.1893 - 18931004-MI.md](<1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
-| 56 | Dimanche 9.9.1894 | 18940909-25 | [25](<../README.md#25-family>) | [Dimanche 9.9.1894 - 18940909-25.md](<1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
-| 57 | Mardi 11.9.1894 | 18940911-25 | [25](<../README.md#25-family>) | [Mardi 11.9.1894 - 18940911-25.md](<1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
-| 58 | Dimanche 16.9.1894 | 18940916-25 | [25](<../README.md#25-family>) | [Dimanche 16.9.1894 - 18940916-25.md](<1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
-| 59 | Jeudi 20.9.1894 | 18940920-25 | [25](<../README.md#25-family>) | [Jeudi 20.9.1894 - 18940920-25.md](<1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
-| 60 | Mercredi 3.10.1894 | 18941003-25 | [25](<../README.md#25-family>) | [Mercredi 3.10.1894 - 18941003-25.md](<1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
-| 61 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 2.7.1898 - 18980702-2.md](<1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
-| 62 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](<../README.md#2-family-1898>) | [Dimanche 16.10.1898 - 18981016-2.md](<1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
-| 63 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 22.10.1898 - 18981022-2.md](<1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 64 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](<../README.md#simple-keys>) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
+| 56 | Dimanche 8.10.1893 | 18931008-Bob24 | [222](<../README.md#222-family>) | [Dimanche 8.10.1893 - 18931008-Bob24.md](<1890-1893 222 family/Dimanche 8.10.1893 - 18931008-Bob24.md>) |
+| 57 | Dimanche 9.9.1894 | 18940909-25 | [25](<../README.md#25-family>) | [Dimanche 9.9.1894 - 18940909-25.md](<1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
+| 58 | Mardi 11.9.1894 | 18940911-25 | [25](<../README.md#25-family>) | [Mardi 11.9.1894 - 18940911-25.md](<1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
+| 59 | Dimanche 16.9.1894 | 18940916-25 | [25](<../README.md#25-family>) | [Dimanche 16.9.1894 - 18940916-25.md](<1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
+| 60 | Jeudi 20.9.1894 | 18940920-25 | [25](<../README.md#25-family>) | [Jeudi 20.9.1894 - 18940920-25.md](<1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
+| 61 | Mercredi 3.10.1894 | 18941003-25 | [25](<../README.md#25-family>) | [Mercredi 3.10.1894 - 18941003-25.md](<1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
+| 62 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 2.7.1898 - 18980702-2.md](<1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
+| 63 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](<../README.md#2-family-1898>) | [Dimanche 16.10.1898 - 18981016-2.md](<1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
+| 64 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 22.10.1898 - 18981022-2.md](<1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
+| 65 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](<../README.md#simple-keys>) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |

@@ -38,6 +38,6 @@ Source: https://apprendre-en-ligne.net/crypto/Figaro/1890/18901101-222.jpg (list
 
 - `14kg25q` decrypts to *aolheur*: *malheur* with the A and M symbols swapped. `1c42` is *adoe*, *adore* without the R.
 - The last word, `1193ms` (*aarint*), is unclear.
-- One of 2 ads headed *222*, October-November 1890, with this key. It is the mirror image of the key of the *Lili* ads of 1889-1890 (vowels as digits, other letters shifted forward by one).
+- One of 3 ads with this key: 2 headed *222* (October-November 1890) and 1 headed *Bob 24* (October 1893). It is the mirror image of the key of the *Lili* ads of 1889-1890 (vowels as digits, other letters shifted forward by one).
 
 Solved by Daniel Navarro (dnl) - 06/12/2026
