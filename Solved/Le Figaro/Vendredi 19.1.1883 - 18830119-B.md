@@ -7,3 +7,33 @@ Source: https://apprendre-en-ligne.net/crypto/Figaro/1883/18830119-B.jpg (listed
 **Ciphertext**
 
 B c9046g7 t6d947 26b573t7 5627d8 b685745
+
+---
+
+## Solution
+
+**Cipher method:** Partial substitution with digits: the five most common French consonants and the five vowels become digits (L M N R S = 1 2 3 4 5, A E I O U = 6 7 8 9 0) and every other letter is left as it is. The header *B.* (the addressee) and, from 1884, the signature *A.* are in clear.
+
+**Key:** L M N R S A E I O U → 1 2 3 4 5 6 7 8 9 0, other letters unchanged
+
+| Plain | L | M | N | R | S | A | E | I | O | U | all other letters |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | unchanged |
+
+**Raw decryption**
+
+> B courage tadore mabsente samedi baisers
+
+**Plaintext (French)**
+
+> B. Courage, t'adore. M'absente samedi. Baisers.
+
+**English translation**
+
+> B. Courage, I adore you. I will be away on Saturday. Kisses.
+
+**Notes**
+
+- One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
+
+Solved by Daniel Navarro (dnl) - 06/12/2026
