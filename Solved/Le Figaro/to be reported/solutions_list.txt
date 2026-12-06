@@ -26,7 +26,12 @@
 18811119-ZZ - "ZZ. — Ai lettre, merci, mais écris l[ettre] secrète ou [par] des a[m]is(?). T'adore, s'ennuie(?)... Je baise tes lèvres, ma chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain)
 18820601-5 - "5. — Pourquoi pas écrire ? Fat[igu]é(e)s(?). Grand peine, amie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain)
 18820701-5 - "5. — Aime-moi un peu, je t'aime et désire tant te baiser." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
+18821111-CH - "C. H. — Suis bien triste. Pense toujours à vous. Écrivez longuement. Serai ici journée du dix-sept." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W
 18821224-5 - "5. — Triste d'adieu si froid. T'aime quand même, te désire follemen[t], te baise partout, ma Berthe chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
+18840331-CH - "C. H. Très touché de v[otre] lettre. Comptez sur moi. Imprud[ent] de v[ous] écr[ire]. Causerons jeudi. Prie[z], priez pour moi." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W (reading partly uncertain)
+18840730-CH - "C. H. — V[otre] lettre et v[otre] résolut[ion] m'ont prof[ondément] touché. Ne dout[ez] pas de mon affect[ion] et souv. en vout. f. z. s. d. ... ce que j'ai fait ... [n]otre enfant(?). Écr[ivez] proj[ets] bient[ôt]." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W (reading partly uncertain)
+18840805-CH - "C. H. — Je pars. Espère encore v[ous] voir chez moi." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W
+18860629-CH - "C. H. Tâchez [d']éviter sans refuse[r]. Tac[t](?). Le huit. ct. s. m." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W (reading partly uncertain)
 18880812-97 - "97. — Regr[ette] bavar[dage]. Aie confi[ance]. V. t. b. Si mal l[e] dir[e](?)... T'emb[rasse] par[tout](?)." - Caesar +11 (reading partly uncertain)
 18891019-CHERY - "CHERY. Suis [à] Rome : désire nouvelles : écris, amie : pense à toi seule, femme adorée." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25
 18891101-VE3 - "V. E. 3. Serai huit, quatorze, vingt-deux, pas 15." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W

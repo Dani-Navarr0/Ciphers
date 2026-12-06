@@ -2,7 +2,7 @@
 
 6 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
 
-🚩 Not reported yet. 6 ads headed *V. E. 3*, November 1889 - July 1892, arranging meetings and news (*Suis en Italie, absent un mois*; *Lundi, pas avant 6 1/2*). Only some words are enciphered, with a Vigenère cipher on the 25-letter alphabet without W and the key *CEAD* (shifts 2, 4, 0, 3), which starts again at C in each enciphered passage.
+🚩 Not reported yet. 6 ads headed *V. E. 3*, November 1889 - July 1892, arranging meetings and news (*Suis en Italie, absent un mois*; *Lundi, pas avant 6 1/2*). Only some words are enciphered, with a Vigenère cipher on the 25-letter alphabet without W and the key *CEAD* (shifts 2, 4, 0, 3), which starts again at C in each enciphered passage. The [C. H.](<../1882-1886 C. H. family/README.md>) ads of 1882-1886 use the same key.
 
 | Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | X | Y | Z |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
