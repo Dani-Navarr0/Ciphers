@@ -7,3 +7,34 @@ Source: https://apprendre-en-ligne.net/crypto/Figaro/1884/18840227-E.jpg (listed
 **Ciphertext**
 
 E 36 tr5e 7p 170 b6ct6 7 8r5 87 26886 n6 f7586 b7tt.
+
+---
+
+## Solution
+
+**Cipher method:** Monoalphabetic substitution mixing digits and letters: nine letters become digits (A=7, B=1, C=3, D=4, E=6, F=2, I=5, L=0, M=8) and the other seventeen become scrambled letters. The same key is used in about 170 ads of 1881-1887 that carry different initials (E, T, N, R, D, I …; numbers 1-9 in 1887): one writer, a husband (*ton mari*) writing to his wife (*ma femme*, *ma Tilly*), half in French and half in English, often between Paris, Boulogne, Nice and England. The leading initial or number is in clear. The key was found by annealing all the ads together with the CCT substitution engine and French 5-grams.
+
+**Key:** plain → cipher, shown in the table below
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 7 | 1 | 3 | 4 | 6 | 2 | a | m | 5 | n | d | 0 | 8 | c | r | b | s | e | t | f | p | j | h | l | g | k |
+
+**Raw decryption**
+
+> E ce soir au bal pense a moi ma femme je taime pass.
+
+**Plaintext (French)**
+
+> E. — Ce soir au bal pense à moi, ma femme. Je t'aime pass[ionnément].
+
+**English translation**
+
+> E. — Tonight at the ball think of me, my wife. I love you passionately.
+
+**Notes**
+
+- Words are cut to their first letters; brackets [ ] restore them and (?) marks an uncertain reading.
+- The cipher letter `l` stands for X in some words (*mieux*, *heureux*, *next*) and for O in others (*voudr.*, *adoration*, *you*); `o` is a misprint of the digit `0` (= L).
+
+Solved by Daniel Navarro (dnl) - 06/12/2026
