@@ -18,7 +18,9 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 
 ### One writer, 1881-1887
 
-171 ads, many headed by initials or by a number (1-9 in 1887): a husband writing to his wife in French and English. They are in [1881-1887 one writer](<1881-1887 one writer>). The 1881-1882 ads use an early variant of the key in which a few symbols differ, and the printer sometimes set the letter o for the digit 0.
+171 ads, many headed by initials or by a number (1-9 in 1887): a husband writing to his wife in French and English. The 1881-1882 ads use an early variant of the key in which a few symbols differ, and the printer sometimes set the letter o for the digit 0.
+
+The ads and their scans are in [1881-1887 one writer](<1881-1887 one writer/README.md>).
 
 | Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,6 +30,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 
 11 ads to *B.*, 1882-1886: a love affair that turns formal and ends with *Adieu* on New Year's Day 1886. The vowels and the consonants L M N R S become digits; every other letter is left as it is.
 
+The ads and their scans are in [1882-1886 B family](<1882-1886 B family/README.md>).
+
 | Plain | L | M | N | R | S | A | E | I | O | U | other letters |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | unchanged |
@@ -35,6 +39,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 ### L. R. G. family
 
 11 ads, 1879-1882. In 1879-1880 a woman writes to *L. R. G.* from Arcachon, where she takes sea baths on doctor's orders; the 1882 ads use the same digits with 8 and 9 swapped. The ten most frequent French letters become digits, every other letter is left as it is, and the words are run together. Q is written with the digit for U, and two 1879 ads use 0 for M.
+
+The ads and their scans are in [1879-1882 L. R. G. family](<1879-1882 L. R. G. family/README.md>).
 
 | Cipher | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | other letters |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -45,6 +51,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 
 22 ads, 1879-1889, apparently one couple. The 1879 ads are signed 47, 74, 4718, 8471 or 1847 (the digits of A, S, M, I: *AS, SA, ASMI, IASM, MIAS*); from 1881 most ads are headed *2 F.* or *2 Fév.* in clear. One ad (18790810) is in English. Ten letters become digits and the others become other letters; the word breaks are kept, but many words are abbreviated, telegram style, so some later readings are partly uncertain. The printer often set the letter o for the digit 0 (R).
 
+The ads and their scans are in [1879-1889 47 and 2 F. family](<1879-1889 47 and 2 F. family/README.md>).
+
 | Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Cipher | 4 | 6 | z | 3 | m | y | n | l | 8 | h | j | 5 | 1 | b | 2 | g | i | 0 | 7 | v | 9 | k | kk | s | x | q |
@@ -53,46 +61,48 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 
 17 ads with keys of their own: Caesar shifts (some on the 25-letter alphabet without W), Atbash and variants, and a vowel substitution. The key of each ad is in the table below.
 
+The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/README.md>).
+
 ## Ads
 
 | # | Date | Reference | Family | Key | File |
 |---|---|---|---|---|---|
-| 1 | Dimanche 9.3.1879 | 18790309b | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 9.3.1879 - 18790309b.md](<Dimanche 9.3.1879 - 18790309b.md>) |
-| 2 | Mardi 11.3.1879 | 18790311b | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 11.3.1879 - 18790311b.md](<Mardi 11.3.1879 - 18790311b.md>) |
-| 3 | Mardi 18.3.1879 | 18790318 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Mardi 18.3.1879 - 18790318.md](<Mardi 18.3.1879 - 18790318.md>) |
-| 4 | Jeudi 10.4.1879 | 18790410 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Jeudi 10.4.1879 - 18790410.md](<Jeudi 10.4.1879 - 18790410.md>) |
-| 5 | Vendredi 8.8.1879 | 18790808-LGR | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Vendredi 8.8.1879 - 18790808-LGR.md](<Vendredi 8.8.1879 - 18790808-LGR.md>) |
-| 6 | Dimanche 10.8.1879 | 18790810 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 10.8.1879 - 18790810.md](<Dimanche 10.8.1879 - 18790810.md>) |
-| 7 | Samedi 16.8.1879 | 18790816-LRG | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Samedi 16.8.1879 - 18790816-LRG.md](<Samedi 16.8.1879 - 18790816-LRG.md>) |
-| 8 | Vendredi 29.8.1879 | 18790829-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Vendredi 29.8.1879 - 18790829-LRG.md](<Vendredi 29.8.1879 - 18790829-LRG.md>) |
-| 9 | Mardi 2.9.1879 | 18790902-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Mardi 2.9.1879 - 18790902-LRG.md](<Mardi 2.9.1879 - 18790902-LRG.md>) |
-| 10 | Lundi 15.9.1879 | 18790915-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 15.9.1879 - 18790915-LRG.md](<Lundi 15.9.1879 - 18790915-LRG.md>) |
-| 11 | Jeudi 25.9.1879 | 18790925-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Jeudi 25.9.1879 - 18790925-LRG.md](<Jeudi 25.9.1879 - 18790925-LRG.md>) |
-| 12 | Dimanche 5.10.1879 | 18791005-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Dimanche 5.10.1879 - 18791005-LRG.md](<Dimanche 5.10.1879 - 18791005-LRG.md>) |
-| 13 | Mercredi 15.10.1879 | 18791015 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 15.10.1879 - 18791015.md](<Mercredi 15.10.1879 - 18791015.md>) |
-| 14 | Mercredi 3.12.1879 | 18791203 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 3.12.1879 - 18791203.md](<Mercredi 3.12.1879 - 18791203.md>) |
-| 15 | Mardi 30.12.1879 | 18791230-4 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 30.12.1879 - 18791230-4.md](<Mardi 30.12.1879 - 18791230-4.md>) |
-| 16 | Lundi 5.7.1880 | 18800705-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 5.7.1880 - 18800705-LRG.md](<Lundi 5.7.1880 - 18800705-LRG.md>) |
-| 17 | Vendredi 3.12.1880 | 18801203-EFGH | [Simple key](#simple-keys) | Atbash on 25-letter alphabet without W | [Vendredi 3.12.1880 - 18801203-EFGH.md](<Vendredi 3.12.1880 - 18801203-EFGH.md>) |
-| 18 | Mercredi 2.2.1881 | 18810202 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 2.2.1881 - 18810202.md](<Mercredi 2.2.1881 - 18810202.md>) |
+| 1 | Dimanche 9.3.1879 | 18790309b | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 9.3.1879 - 18790309b.md](<1879-1889 47 and 2 F. family/Dimanche 9.3.1879 - 18790309b.md>) |
+| 2 | Mardi 11.3.1879 | 18790311b | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 11.3.1879 - 18790311b.md](<1879-1889 47 and 2 F. family/Mardi 11.3.1879 - 18790311b.md>) |
+| 3 | Mardi 18.3.1879 | 18790318 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Mardi 18.3.1879 - 18790318.md](<1879-1889 47 and 2 F. family/Mardi 18.3.1879 - 18790318.md>) |
+| 4 | Jeudi 10.4.1879 | 18790410 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Jeudi 10.4.1879 - 18790410.md](<1879-1889 47 and 2 F. family/Jeudi 10.4.1879 - 18790410.md>) |
+| 5 | Vendredi 8.8.1879 | 18790808-LGR | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Vendredi 8.8.1879 - 18790808-LGR.md](<1879-1882 L. R. G. family/Vendredi 8.8.1879 - 18790808-LGR.md>) |
+| 6 | Dimanche 10.8.1879 | 18790810 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 10.8.1879 - 18790810.md](<1879-1889 47 and 2 F. family/Dimanche 10.8.1879 - 18790810.md>) |
+| 7 | Samedi 16.8.1879 | 18790816-LRG | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Samedi 16.8.1879 - 18790816-LRG.md](<1879-1882 L. R. G. family/Samedi 16.8.1879 - 18790816-LRG.md>) |
+| 8 | Vendredi 29.8.1879 | 18790829-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Vendredi 29.8.1879 - 18790829-LRG.md](<1879-1882 L. R. G. family/Vendredi 29.8.1879 - 18790829-LRG.md>) |
+| 9 | Mardi 2.9.1879 | 18790902-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Mardi 2.9.1879 - 18790902-LRG.md](<1879-1882 L. R. G. family/Mardi 2.9.1879 - 18790902-LRG.md>) |
+| 10 | Lundi 15.9.1879 | 18790915-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 15.9.1879 - 18790915-LRG.md](<1879-1882 L. R. G. family/Lundi 15.9.1879 - 18790915-LRG.md>) |
+| 11 | Jeudi 25.9.1879 | 18790925-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Jeudi 25.9.1879 - 18790925-LRG.md](<1879-1882 L. R. G. family/Jeudi 25.9.1879 - 18790925-LRG.md>) |
+| 12 | Dimanche 5.10.1879 | 18791005-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Dimanche 5.10.1879 - 18791005-LRG.md](<1879-1882 L. R. G. family/Dimanche 5.10.1879 - 18791005-LRG.md>) |
+| 13 | Mercredi 15.10.1879 | 18791015 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 15.10.1879 - 18791015.md](<1879-1889 47 and 2 F. family/Mercredi 15.10.1879 - 18791015.md>) |
+| 14 | Mercredi 3.12.1879 | 18791203 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 3.12.1879 - 18791203.md](<1879-1889 47 and 2 F. family/Mercredi 3.12.1879 - 18791203.md>) |
+| 15 | Mardi 30.12.1879 | 18791230-4 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 30.12.1879 - 18791230-4.md](<1879-1889 47 and 2 F. family/Mardi 30.12.1879 - 18791230-4.md>) |
+| 16 | Lundi 5.7.1880 | 18800705-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 5.7.1880 - 18800705-LRG.md](<1879-1882 L. R. G. family/Lundi 5.7.1880 - 18800705-LRG.md>) |
+| 17 | Vendredi 3.12.1880 | 18801203-EFGH | [Simple key](#simple-keys) | Atbash on 25-letter alphabet without W | [Vendredi 3.12.1880 - 18801203-EFGH.md](<1880-1899 simple keys/Vendredi 3.12.1880 - 18801203-EFGH.md>) |
+| 18 | Mercredi 2.2.1881 | 18810202 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 2.2.1881 - 18810202.md](<1879-1889 47 and 2 F. family/Mercredi 2.2.1881 - 18810202.md>) |
 | 19 | Jeudi 9.6.1881 | 18810609-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Jeudi 9.6.1881 - 18810609-8.md](<1881-1887 one writer/Jeudi 9.6.1881 - 18810609-8.md>) |
-| 20 | Dimanche 31.7.1881 | 18810731-LB48 | [Simple key](#simple-keys) | Atbash | [Dimanche 31.7.1881 - 18810731-LB48.md](<Dimanche 31.7.1881 - 18810731-LB48.md>) |
-| 21 | Lundi 7.11.1881 | 18811107 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Lundi 7.11.1881 - 18811107.md](<Lundi 7.11.1881 - 18811107.md>) |
+| 20 | Dimanche 31.7.1881 | 18810731-LB48 | [Simple key](#simple-keys) | Atbash | [Dimanche 31.7.1881 - 18810731-LB48.md](<1880-1899 simple keys/Dimanche 31.7.1881 - 18810731-LB48.md>) |
+| 21 | Lundi 7.11.1881 | 18811107 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Lundi 7.11.1881 - 18811107.md](<1879-1889 47 and 2 F. family/Lundi 7.11.1881 - 18811107.md>) |
 | 22 | Jeudi 9.3.1882 | 18820309-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 9.3.1882 - 18820309-7.md](<1881-1887 one writer/Jeudi 9.3.1882 - 18820309-7.md>) |
 | 23 | Samedi 11.3.1882 | 18820311-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Samedi 11.3.1882 - 18820311-7.md](<1881-1887 one writer/Samedi 11.3.1882 - 18820311-7.md>) |
 | 24 | Samedi 6.5.1882 | 18820506-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Samedi 6.5.1882 - 18820506-7.md](<1881-1887 one writer/Samedi 6.5.1882 - 18820506-7.md>) |
-| 25 | Samedi 20.5.1882 | 18820520 | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 20.5.1882 - 18820520.md](<Samedi 20.5.1882 - 18820520.md>) |
-| 26 | Dimanche 4.6.1882 | 18820604-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 4.6.1882 - 18820604-B.md](<Dimanche 4.6.1882 - 18820604-B.md>) |
+| 25 | Samedi 20.5.1882 | 18820520 | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 20.5.1882 - 18820520.md](<1882-1886 B family/Samedi 20.5.1882 - 18820520.md>) |
+| 26 | Dimanche 4.6.1882 | 18820604-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 4.6.1882 - 18820604-B.md](<1882-1886 B family/Dimanche 4.6.1882 - 18820604-B.md>) |
 | 27 | Mardi 13.6.1882 | 18820613-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Mardi 13.6.1882 - 18820613-7.md](<1881-1887 one writer/Mardi 13.6.1882 - 18820613-7.md>) |
 | 28 | Jeudi 15.6.1882 | 18820615-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 15.6.1882 - 18820615-7.md](<1881-1887 one writer/Jeudi 15.6.1882 - 18820615-7.md>) |
-| 29 | Samedi 8.7.1882 | 18820708-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 8.7.1882 - 18820708-B.md](<Samedi 8.7.1882 - 18820708-B.md>) |
-| 30 | Vendredi 14.7.1882 | 18820714-M | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Vendredi 14.7.1882 - 18820714-M.md](<Vendredi 14.7.1882 - 18820714-M.md>) |
-| 31 | Mardi 18.7.1882 | 18820718 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Mardi 18.7.1882 - 18820718.md](<Mardi 18.7.1882 - 18820718.md>) |
-| 32 | Samedi 22.7.1882 | 18820722 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Samedi 22.7.1882 - 18820722.md](<Samedi 22.7.1882 - 18820722.md>) |
-| 33 | Mardi 22.8.1882 | 18820822-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 22.8.1882 - 18820822-B.md](<Mardi 22.8.1882 - 18820822-B.md>) |
-| 34 | Vendredi 8.9.1882 | 18820908-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 8.9.1882 - 18820908-B.md](<Vendredi 8.9.1882 - 18820908-B.md>) |
-| 35 | Lundi 1.1.1883 | 18830101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Lundi 1.1.1883 - 18830101-B.md](<Lundi 1.1.1883 - 18830101-B.md>) |
-| 36 | Vendredi 19.1.1883 | 18830119-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 19.1.1883 - 18830119-B.md](<Vendredi 19.1.1883 - 18830119-B.md>) |
+| 29 | Samedi 8.7.1882 | 18820708-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 8.7.1882 - 18820708-B.md](<1882-1886 B family/Samedi 8.7.1882 - 18820708-B.md>) |
+| 30 | Vendredi 14.7.1882 | 18820714-M | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Vendredi 14.7.1882 - 18820714-M.md](<1879-1882 L. R. G. family/Vendredi 14.7.1882 - 18820714-M.md>) |
+| 31 | Mardi 18.7.1882 | 18820718 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Mardi 18.7.1882 - 18820718.md](<1879-1882 L. R. G. family/Mardi 18.7.1882 - 18820718.md>) |
+| 32 | Samedi 22.7.1882 | 18820722 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Samedi 22.7.1882 - 18820722.md](<1879-1882 L. R. G. family/Samedi 22.7.1882 - 18820722.md>) |
+| 33 | Mardi 22.8.1882 | 18820822-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 22.8.1882 - 18820822-B.md](<1882-1886 B family/Mardi 22.8.1882 - 18820822-B.md>) |
+| 34 | Vendredi 8.9.1882 | 18820908-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 8.9.1882 - 18820908-B.md](<1882-1886 B family/Vendredi 8.9.1882 - 18820908-B.md>) |
+| 35 | Lundi 1.1.1883 | 18830101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Lundi 1.1.1883 - 18830101-B.md](<1882-1886 B family/Lundi 1.1.1883 - 18830101-B.md>) |
+| 36 | Vendredi 19.1.1883 | 18830119-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 19.1.1883 - 18830119-B.md](<1882-1886 B family/Vendredi 19.1.1883 - 18830119-B.md>) |
 | 37 | Mardi 20.2.1883 | 18830220-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 20.2.1883 - 18830220-7.md](<1881-1887 one writer/Mardi 20.2.1883 - 18830220-7.md>) |
 | 38 | Samedi 24.2.1883 | 18830224-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 24.2.1883 - 18830224-8.md](<1881-1887 one writer/Samedi 24.2.1883 - 18830224-8.md>) |
 | 39 | Dimanche 25.2.1883 | 18830225-YOU | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 25.2.1883 - 18830225-YOU.md](<1881-1887 one writer/Dimanche 25.2.1883 - 18830225-YOU.md>) |
@@ -113,13 +123,13 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 54 | Mercredi 26.12.1883 | 18831226-J | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mercredi 26.12.1883 - 18831226-J.md](<1881-1887 one writer/Mercredi 26.12.1883 - 18831226-J.md>) |
 | 55 | Vendredi 28.12.1883 | 18831228-A | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Vendredi 28.12.1883 - 18831228-A.md](<1881-1887 one writer/Vendredi 28.12.1883 - 18831228-A.md>) |
 | 56 | Dimanche 30.12.1883 | 18831230-R | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 30.12.1883 - 18831230-R.md](<1881-1887 one writer/Dimanche 30.12.1883 - 18831230-R.md>) |
-| 57 | Mardi 1.1.1884 | 18840101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 1.1.1884 - 18840101-B.md](<Mardi 1.1.1884 - 18840101-B.md>) |
+| 57 | Mardi 1.1.1884 | 18840101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 1.1.1884 - 18840101-B.md](<1882-1886 B family/Mardi 1.1.1884 - 18840101-B.md>) |
 | 58 | Samedi 5.1.1884 | 18840105-D | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 5.1.1884 - 18840105-D.md](<1881-1887 one writer/Samedi 5.1.1884 - 18840105-D.md>) |
 | 59 | Mardi 8.1.1884 | 18840108-I | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 8.1.1884 - 18840108-I.md](<1881-1887 one writer/Mardi 8.1.1884 - 18840108-I.md>) |
 | 60 | Mercredi 9.1.1884 | 18840109-N | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mercredi 9.1.1884 - 18840109-N.md](<1881-1887 one writer/Mercredi 9.1.1884 - 18840109-N.md>) |
 | 61 | Samedi 12.1.1884 | 18840112-D | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 12.1.1884 - 18840112-D.md](<1881-1887 one writer/Samedi 12.1.1884 - 18840112-D.md>) |
 | 62 | Samedi 12.1.1884 | 18840112-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 12.1.1884 - 18840112-E.md](<1881-1887 one writer/Samedi 12.1.1884 - 18840112-E.md>) |
-| 63 | Dimanche 13.1.1884 | 18840113-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 13.1.1884 - 18840113-B.md](<Dimanche 13.1.1884 - 18840113-B.md>) |
+| 63 | Dimanche 13.1.1884 | 18840113-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Dimanche 13.1.1884 - 18840113-B.md](<1882-1886 B family/Dimanche 13.1.1884 - 18840113-B.md>) |
 | 64 | Dimanche 13.1.1884 | 18840113-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 13.1.1884 - 18840113-E.md](<1881-1887 one writer/Dimanche 13.1.1884 - 18840113-E.md>) |
 | 65 | Mardi 15.1.1884 | 18840115-S | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 15.1.1884 - 18840115-S.md](<1881-1887 one writer/Mardi 15.1.1884 - 18840115-S.md>) |
 | 66 | Mercredi 16.1.1884 | 18840116-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mercredi 16.1.1884 - 18840116-T.md](<1881-1887 one writer/Mercredi 16.1.1884 - 18840116-T.md>) |
@@ -167,8 +177,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 108 | Jeudi 12.6.1884 | 18840612-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 12.6.1884 - 18840612-T.md](<1881-1887 one writer/Jeudi 12.6.1884 - 18840612-T.md>) |
 | 109 | Vendredi 13.6.1884 | 18840613-U | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Vendredi 13.6.1884 - 18840613-U.md](<1881-1887 one writer/Vendredi 13.6.1884 - 18840613-U.md>) |
 | 110 | Dimanche 5.10.1884 | 18841005-J | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 5.10.1884 - 18841005-J.md](<1881-1887 one writer/Dimanche 5.10.1884 - 18841005-J.md>) |
-| 111 | Jeudi 6.11.1884 | 18841106 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Jeudi 6.11.1884 - 18841106.md](<Jeudi 6.11.1884 - 18841106.md>) |
-| 112 | Jeudi 13.11.1884 | 18841113-78 | [Simple key](#simple-keys) | Caesar -2 | [Jeudi 13.11.1884 - 18841113-78.md](<Jeudi 13.11.1884 - 18841113-78.md>) |
+| 111 | Jeudi 6.11.1884 | 18841106 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Jeudi 6.11.1884 - 18841106.md](<1879-1889 47 and 2 F. family/Jeudi 6.11.1884 - 18841106.md>) |
+| 112 | Jeudi 13.11.1884 | 18841113-78 | [Simple key](#simple-keys) | Caesar -2 | [Jeudi 13.11.1884 - 18841113-78.md](<1880-1899 simple keys/Jeudi 13.11.1884 - 18841113-78.md>) |
 | 113 | Dimanche 14.12.1884 | 18841214 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 14.12.1884 - 18841214.md](<1881-1887 one writer/Dimanche 14.12.1884 - 18841214.md>) |
 | 114 | Mardi 16.12.1884 | 18841216-R | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 16.12.1884 - 18841216-R.md](<1881-1887 one writer/Mardi 16.12.1884 - 18841216-R.md>) |
 | 115 | Samedi 20.12.1884 | 18841220-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 20.12.1884 - 18841220-E.md](<1881-1887 one writer/Samedi 20.12.1884 - 18841220-E.md>) |
@@ -209,14 +219,14 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 150 | Dimanche 21.6.1885 | 18850621-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 21.6.1885 - 18850621-E.md](<1881-1887 one writer/Dimanche 21.6.1885 - 18850621-E.md>) |
 | 151 | Mardi 23.6.1885 | 18850623-J | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 23.6.1885 - 18850623-J.md](<1881-1887 one writer/Mardi 23.6.1885 - 18850623-J.md>) |
 | 152 | Jeudi 25.6.1885 | 18850625-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 25.6.1885 - 18850625-E.md](<1881-1887 one writer/Jeudi 25.6.1885 - 18850625-E.md>) |
-| 153 | Vendredi 3.7.1885 | 18850703-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 3.7.1885 - 18850703-B.md](<Vendredi 3.7.1885 - 18850703-B.md>) |
-| 154 | Mardi 20.10.1885 | 18851020-22 | [Simple key](#simple-keys) | Caesar -2 | [Mardi 20.10.1885 - 18851020-22.md](<Mardi 20.10.1885 - 18851020-22.md>) |
+| 153 | Vendredi 3.7.1885 | 18850703-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 3.7.1885 - 18850703-B.md](<1882-1886 B family/Vendredi 3.7.1885 - 18850703-B.md>) |
+| 154 | Mardi 20.10.1885 | 18851020-22 | [Simple key](#simple-keys) | Caesar -2 | [Mardi 20.10.1885 - 18851020-22.md](<1880-1899 simple keys/Mardi 20.10.1885 - 18851020-22.md>) |
 | 155 | Samedi 28.11.1885 | 18851128-P | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 28.11.1885 - 18851128-P.md](<1881-1887 one writer/Samedi 28.11.1885 - 18851128-P.md>) |
 | 156 | Lundi 30.11.1885 | 18851130-O | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Lundi 30.11.1885 - 18851130-O.md](<1881-1887 one writer/Lundi 30.11.1885 - 18851130-O.md>) |
 | 157 | Mardi 1.12.1885 | 18851201-S | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 1.12.1885 - 18851201-S.md](<1881-1887 one writer/Mardi 1.12.1885 - 18851201-S.md>) |
 | 158 | Jeudi 3.12.1885 | 18851203-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 3.12.1885 - 18851203-T.md](<1881-1887 one writer/Jeudi 3.12.1885 - 18851203-T.md>) |
 | 159 | Samedi 5.12.1885 | 18851205-R | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 5.12.1885 - 18851205-R.md](<1881-1887 one writer/Samedi 5.12.1885 - 18851205-R.md>) |
-| 160 | Vendredi 1.1.1886 | 18860101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 1.1.1886 - 18860101-B.md](<Vendredi 1.1.1886 - 18860101-B.md>) |
+| 160 | Vendredi 1.1.1886 | 18860101-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 1.1.1886 - 18860101-B.md](<1882-1886 B family/Vendredi 1.1.1886 - 18860101-B.md>) |
 | 161 | Dimanche 3.1.1886 | 18860103-R | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 3.1.1886 - 18860103-R.md](<1881-1887 one writer/Dimanche 3.1.1886 - 18860103-R.md>) |
 | 162 | Lundi 4.1.1886 | 18860104-D | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Lundi 4.1.1886 - 18860104-D.md](<1881-1887 one writer/Lundi 4.1.1886 - 18860104-D.md>) |
 | 163 | Vendredi 8.1.1886 | 18860108-I | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Vendredi 8.1.1886 - 18860108-I.md](<1881-1887 one writer/Vendredi 8.1.1886 - 18860108-I.md>) |
@@ -224,12 +234,12 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 165 | Lundi 18.1.1886 | 18860118-D | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Lundi 18.1.1886 - 18860118-D.md](<1881-1887 one writer/Lundi 18.1.1886 - 18860118-D.md>) |
 | 166 | Jeudi 21.1.1886 | 18860121-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Jeudi 21.1.1886 - 18860121-E.md](<1881-1887 one writer/Jeudi 21.1.1886 - 18860121-E.md>) |
 | 167 | Vendredi 22.1.1886 | 18860122-S | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Vendredi 22.1.1886 - 18860122-S.md](<1881-1887 one writer/Vendredi 22.1.1886 - 18860122-S.md>) |
-| 168 | Vendredi 22.1.1886 | 18860122-2Fev | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Vendredi 22.1.1886 - 18860122-2Fev.md](<Vendredi 22.1.1886 - 18860122-2Fev.md>) |
+| 168 | Vendredi 22.1.1886 | 18860122-2Fev | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Vendredi 22.1.1886 - 18860122-2Fev.md](<1879-1889 47 and 2 F. family/Vendredi 22.1.1886 - 18860122-2Fev.md>) |
 | 169 | Dimanche 24.1.1886 | 18860124-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 24.1.1886 - 18860124-T.md](<1881-1887 one writer/Dimanche 24.1.1886 - 18860124-T.md>) |
 | 170 | Jeudi 28.1.1886 | 18860128-I | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 28.1.1886 - 18860128-I.md](<1881-1887 one writer/Jeudi 28.1.1886 - 18860128-I.md>) |
 | 171 | Samedi 30.1.1886 | 18860130-L | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 30.1.1886 - 18860130-L.md](<1881-1887 one writer/Samedi 30.1.1886 - 18860130-L.md>) |
 | 172 | Mardi 2.2.1886 | 18860202-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 2.2.1886 - 18860202-E.md](<1881-1887 one writer/Mardi 2.2.1886 - 18860202-E.md>) |
-| 173 | Dimanche 7.3.1886 | 18860307-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 7.3.1886 - 18860307-2F.md](<Dimanche 7.3.1886 - 18860307-2F.md>) |
+| 173 | Dimanche 7.3.1886 | 18860307-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 7.3.1886 - 18860307-2F.md](<1879-1889 47 and 2 F. family/Dimanche 7.3.1886 - 18860307-2F.md>) |
 | 174 | Dimanche 28.3.1886 | 18860328-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 28.3.1886 - 18860328-T.md](<1881-1887 one writer/Dimanche 28.3.1886 - 18860328-T.md>) |
 | 175 | Mardi 30.3.1886 | 18860330-A | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 30.3.1886 - 18860330-A.md](<1881-1887 one writer/Mardi 30.3.1886 - 18860330-A.md>) |
 | 176 | Jeudi 1.4.1886 | 18860401-B | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Jeudi 1.4.1886 - 18860401-B.md](<1881-1887 one writer/Jeudi 1.4.1886 - 18860401-B.md>) |
@@ -238,8 +248,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 179 | Mardi 6.4.1886 | 18860406-A | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 6.4.1886 - 18860406-A.md](<1881-1887 one writer/Mardi 6.4.1886 - 18860406-A.md>) |
 | 180 | Jeudi 8.4.1886 | 18860408-U | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 8.4.1886 - 18860408-U.md](<1881-1887 one writer/Jeudi 8.4.1886 - 18860408-U.md>) |
 | 181 | Samedi 10.4.1886 | 18860410-S | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 10.4.1886 - 18860410-S.md](<1881-1887 one writer/Samedi 10.4.1886 - 18860410-S.md>) |
-| 182 | Samedi 8.5.1886 | 18860508-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Samedi 8.5.1886 - 18860508-2F.md](<Samedi 8.5.1886 - 18860508-2F.md>) |
-| 183 | Samedi 15.5.1886 | 18860515-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Samedi 15.5.1886 - 18860515-2F.md](<Samedi 15.5.1886 - 18860515-2F.md>) |
+| 182 | Samedi 8.5.1886 | 18860508-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Samedi 8.5.1886 - 18860508-2F.md](<1879-1889 47 and 2 F. family/Samedi 8.5.1886 - 18860508-2F.md>) |
+| 183 | Samedi 15.5.1886 | 18860515-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Samedi 15.5.1886 - 18860515-2F.md](<1879-1889 47 and 2 F. family/Samedi 15.5.1886 - 18860515-2F.md>) |
 | 184 | Samedi 29.5.1886 | 18860529-P | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 29.5.1886 - 18860529-P.md](<1881-1887 one writer/Samedi 29.5.1886 - 18860529-P.md>) |
 | 185 | Lundi 31.5.1886 | 18860531-E | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Lundi 31.5.1886 - 18860531-E.md](<1881-1887 one writer/Lundi 31.5.1886 - 18860531-E.md>) |
 | 186 | Mercredi 2.6.1886 | 18860602-T | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mercredi 2.6.1886 - 18860602-T.md](<1881-1887 one writer/Mercredi 2.6.1886 - 18860602-T.md>) |
@@ -262,7 +272,7 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 203 | Jeudi 30.12.1886 | 18861230-1 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Jeudi 30.12.1886 - 18861230-1.md](<1881-1887 one writer/Jeudi 30.12.1886 - 18861230-1.md>) |
 | 204 | Samedi 1.1.1887 | 18870101-2 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Samedi 1.1.1887 - 18870101-2.md](<1881-1887 one writer/Samedi 1.1.1887 - 18870101-2.md>) |
 | 205 | Mardi 4.1.1887 | 18870104-3 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 4.1.1887 - 18870104-3.md](<1881-1887 one writer/Mardi 4.1.1887 - 18870104-3.md>) |
-| 206 | Vendredi 7.1.1887 | 18870107-F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Vendredi 7.1.1887 - 18870107-F.md](<Vendredi 7.1.1887 - 18870107-F.md>) |
+| 206 | Vendredi 7.1.1887 | 18870107-F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Vendredi 7.1.1887 - 18870107-F.md](<1879-1889 47 and 2 F. family/Vendredi 7.1.1887 - 18870107-F.md>) |
 | 207 | Samedi 8.1.1887 | 18870108-4 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Samedi 8.1.1887 - 18870108-4.md](<1881-1887 one writer/Samedi 8.1.1887 - 18870108-4.md>) |
 | 208 | Mardi 11.1.1887 | 18870111-5 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 11.1.1887 - 18870111-5.md](<1881-1887 one writer/Mardi 11.1.1887 - 18870111-5.md>) |
 | 209 | Jeudi 13.1.1887 | 18870113-6 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 13.1.1887 - 18870113-6.md](<1881-1887 one writer/Jeudi 13.1.1887 - 18870113-6.md>) |
@@ -270,22 +280,22 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | 211 | Jeudi 20.1.1887 | 18870120-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 20.1.1887 - 18870120-8.md](<1881-1887 one writer/Jeudi 20.1.1887 - 18870120-8.md>) |
 | 212 | Vendredi 21.1.1887 | 18870121-9 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Vendredi 21.1.1887 - 18870121-9.md](<1881-1887 one writer/Vendredi 21.1.1887 - 18870121-9.md>) |
 | 213 | Dimanche 23.1.1887 | 18870123-1 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 23.1.1887 - 18870123-1.md](<1881-1887 one writer/Dimanche 23.1.1887 - 18870123-1.md>) |
-| 214 | Mardi 25.1.1887 | 18870125-2 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Mardi 25.1.1887 - 18870125-2.md](<Mardi 25.1.1887 - 18870125-2.md>) |
-| 215 | Mardi 25.1.1887 | 18870125-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 25.1.1887 - 18870125-2F.md](<Mardi 25.1.1887 - 18870125-2F.md>) |
-| 216 | Vendredi 20.4.1888 | 18880420-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Vendredi 20.4.1888 - 18880420-2F.md](<Vendredi 20.4.1888 - 18880420-2F.md>) |
-| 217 | Vendredi 3.8.1888 | 18880803-930 | [Simple key](#simple-keys) | Caesar +11 (reading partly uncertain) | [Vendredi 3.8.1888 - 18880803-930.md](<Vendredi 3.8.1888 - 18880803-930.md>) |
-| 218 | Dimanche 28.10.1888 | 18881028-Fin | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Dimanche 28.10.1888 - 18881028-Fin.md](<Dimanche 28.10.1888 - 18881028-Fin.md>) |
-| 219 | Dimanche 6.1.1889 | 18890106 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 6.1.1889 - 18890106.md](<Dimanche 6.1.1889 - 18890106.md>) |
-| 220 | Mercredi 9.1.1889 | 18890109-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 9.1.1889 - 18890109-2F.md](<Mercredi 9.1.1889 - 18890109-2F.md>) |
-| 221 | Jeudi 6.6.1889 | 18890606-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Jeudi 6.6.1889 - 18890606-2F.md](<Jeudi 6.6.1889 - 18890606-2F.md>) |
-| 222 | Samedi 4.10.1890 | 18901004-MH | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W (reading partly uncertain) | [Samedi 4.10.1890 - 18901004-MH.md](<Samedi 4.10.1890 - 18901004-MH.md>) |
-| 223 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<Samedi 30.7.1892 - 18920730-H.md>) |
-| 224 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<Jeudi 4.8.1892 - 18920804.md>) |
-| 225 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<Jeudi 2.8.1894 - 18940802-GO.md>) |
-| 226 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<Jeudi 11.7.1895 - 18950711-AF.md>) |
-| 227 | Mercredi 15.7.1896 | 18960715 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 15.7.1896 - 18960715.md](<Mercredi 15.7.1896 - 18960715.md>) |
-| 228 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<Lundi 17.8.1896 - 18960817.md>) |
-| 229 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<Dimanche 23.8.1896 - 18960823.md>) |
-| 230 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<Samedi 19.12.1896 - 18961219-Pierre.md>) |
-| 231 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<Mercredi 11.5.1898 - 18980511.md>) |
-| 232 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<Samedi 14.10.1899 - 18991014-P.md>) |
+| 214 | Mardi 25.1.1887 | 18870125-2 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Mardi 25.1.1887 - 18870125-2.md](<1879-1889 47 and 2 F. family/Mardi 25.1.1887 - 18870125-2.md>) |
+| 215 | Mardi 25.1.1887 | 18870125-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 25.1.1887 - 18870125-2F.md](<1879-1889 47 and 2 F. family/Mardi 25.1.1887 - 18870125-2F.md>) |
+| 216 | Vendredi 20.4.1888 | 18880420-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Vendredi 20.4.1888 - 18880420-2F.md](<1879-1889 47 and 2 F. family/Vendredi 20.4.1888 - 18880420-2F.md>) |
+| 217 | Vendredi 3.8.1888 | 18880803-930 | [Simple key](#simple-keys) | Caesar +11 (reading partly uncertain) | [Vendredi 3.8.1888 - 18880803-930.md](<1880-1899 simple keys/Vendredi 3.8.1888 - 18880803-930.md>) |
+| 218 | Dimanche 28.10.1888 | 18881028-Fin | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Dimanche 28.10.1888 - 18881028-Fin.md](<1880-1899 simple keys/Dimanche 28.10.1888 - 18881028-Fin.md>) |
+| 219 | Dimanche 6.1.1889 | 18890106 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 6.1.1889 - 18890106.md](<1879-1889 47 and 2 F. family/Dimanche 6.1.1889 - 18890106.md>) |
+| 220 | Mercredi 9.1.1889 | 18890109-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 9.1.1889 - 18890109-2F.md](<1879-1889 47 and 2 F. family/Mercredi 9.1.1889 - 18890109-2F.md>) |
+| 221 | Jeudi 6.6.1889 | 18890606-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Jeudi 6.6.1889 - 18890606-2F.md](<1879-1889 47 and 2 F. family/Jeudi 6.6.1889 - 18890606-2F.md>) |
+| 222 | Samedi 4.10.1890 | 18901004-MH | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W (reading partly uncertain) | [Samedi 4.10.1890 - 18901004-MH.md](<1880-1899 simple keys/Samedi 4.10.1890 - 18901004-MH.md>) |
+| 223 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<1880-1899 simple keys/Samedi 30.7.1892 - 18920730-H.md>) |
+| 224 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<1880-1899 simple keys/Jeudi 4.8.1892 - 18920804.md>) |
+| 225 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<1880-1899 simple keys/Jeudi 2.8.1894 - 18940802-GO.md>) |
+| 226 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<1880-1899 simple keys/Jeudi 11.7.1895 - 18950711-AF.md>) |
+| 227 | Mercredi 15.7.1896 | 18960715 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 15.7.1896 - 18960715.md](<1880-1899 simple keys/Mercredi 15.7.1896 - 18960715.md>) |
+| 228 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<1880-1899 simple keys/Lundi 17.8.1896 - 18960817.md>) |
+| 229 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<1880-1899 simple keys/Dimanche 23.8.1896 - 18960823.md>) |
+| 230 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1880-1899 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
+| 231 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1880-1899 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
+| 232 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1880-1899 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
