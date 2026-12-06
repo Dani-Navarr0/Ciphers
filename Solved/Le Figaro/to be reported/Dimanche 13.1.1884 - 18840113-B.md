@@ -1,5 +1,7 @@
 # Dimanche 13.1.1884 — 18840113-B
 
+> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
+
 ![18840113-B](images/18840113-B.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1884/18840113-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

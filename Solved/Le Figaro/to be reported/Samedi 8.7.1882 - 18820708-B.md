@@ -1,12 +1,14 @@
-# Dimanche 4.6.1882 — 18820604-B
+# Samedi 8.7.1882 — 18820708-B
 
-![18820604-B](images/18820604-B.jpg)
+> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
 
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820604-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+![18820708-B](images/18820708-B.jpg)
+
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820708-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B. 274c8 b9337 176647 7t685 d757sp747 57468 t7446557 d8263ch7 t73v987 t90t 298 d635 b68574 f90.
+B. 7c485 v8t7 t93 58173c7 27 d75917 t6d947.
 
 ---
 
@@ -22,19 +24,18 @@ B. 274c8 b9337 176647 7t685 d757sp747 57468 t7446557 d8263ch7 t73v987 t90t 298 d
 
 **Raw decryption**
 
-> B. merci bonne leaare etais desespere serai terrasse dimanche tenvoie tout moi dans baiser fou.
+> B. ecris vite ton silence me desole tadore.
 
 **Plaintext (French)**
 
-> B. Merci [de ta] bonne lettre, étais désespéré. Serai [à la] terrasse dimanche. T'envoie tout moi dans [un] baiser fou.
+> B. Écris vite, ton silence me désole. T'adore.
 
 **English translation**
 
-> B. Thank you for your kind letter; I was in despair. I will be on the terrace on Sunday. I send you all of myself in a mad kiss.
+> B. Write quickly; your silence grieves me. I adore you.
 
 **Notes**
 
-- The word printed `1'6647` (transcribed `176647`, *leaare*) is garbled in the print; the context reads *lettre* (`177t47`).
 - One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
 
 Solved by Daniel Navarro (dnl) - 06/12/2026

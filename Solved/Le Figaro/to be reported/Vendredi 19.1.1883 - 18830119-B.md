@@ -1,12 +1,14 @@
-# Vendredi 3.7.1885 — 18850703-B
+# Vendredi 19.1.1883 — 18830119-B
 
-![18850703-B](images/18850703-B.jpg)
+> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
 
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1885/18850703-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+![18830119-B](images/18830119-B.jpg)
+
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1883/18830119-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B. 58173c7 d75917 73v987 590h68t5 b685745. A.
+B c9046g7 t6d947 26b573t7 5627d8 b685745
 
 ---
 
@@ -22,15 +24,15 @@ B. 58173c7 d75917 73v987 590h68t5 b685745. A.
 
 **Raw decryption**
 
-> B. silence desole envoie souhaits baisers. A.
+> B courage tadore mabsente samedi baisers
 
 **Plaintext (French)**
 
-> B. Silence désole. Envoie souhaits, baisers. A.
+> B. Courage, t'adore. M'absente samedi. Baisers.
 
 **English translation**
 
-> B. [Your] silence grieves [me]. Sending wishes and kisses. A.
+> B. Courage, I adore you. I will be away on Saturday. Kisses.
 
 **Notes**
 

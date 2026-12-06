@@ -1,12 +1,14 @@
-# Samedi 20.5.1882 — 18820520
+# Dimanche 4.6.1882 — 18820604-B
 
-![18820520](images/18820520.jpg)
+> **🚩 To be reported** — solved 06/12/2026, not yet reported to apprendre-en-ligne.net.
 
-Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820520.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+![18820604-B](images/18820604-B.jpg)
+
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820604-B.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
 
 **Ciphertext**
 
-B d75917 p65 t7 v984 p645 103d8 5984 p904 c839 j9045 t73v987 p735775 c64475575 b685745.
+B. 274c8 b9337 176647 7t685 d757sp747 57468 t7446557 d8263ch7 t73v987 t90t 298 d635 b68574 f90.
 
 ---
 
@@ -22,20 +24,19 @@ B d75917 p65 t7 v984 p645 103d8 5984 p904 c839 j9045 t73v987 p735775 c64475575 b
 
 **Raw decryption**
 
-> B desole pas te voir pars lundi soir pour cino jours tenvoie pensees carresses baisers.
+> B. merci bonne leaare etais desespere serai terrasse dimanche tenvoie tout moi dans baiser fou.
 
 **Plaintext (French)**
 
-> B. Désolé [de ne] pas te voir. Pars lundi soir pour cinq jours. T'envoie pensées, caresses, baisers.
+> B. Merci [de ta] bonne lettre, étais désespéré. Serai [à la] terrasse dimanche. T'envoie tout moi dans [un] baiser fou.
 
 **English translation**
 
-> B. Sorry not to see you. Leaving on Monday evening for five days. I send you thoughts, caresses, kisses.
+> B. Thank you for your kind letter; I was in despair. I will be on the terrace on Sunday. I send you all of myself in a mad kiss.
 
 **Notes**
 
-- `c839` decrypts to *cino*: the encoder wrote `9` (O) where the Q of *cinq* belongs; Q has no digit in this key.
-- *Carresses* is spelled with a double R in the original.
+- The word printed `1'6647` (transcribed `176647`, *leaare*) is garbled in the print; the context reads *lettre* (`177t47`).
 - One of 11 ads (1882-1886) addressed to *B.* with this key. They read as a story: in 1882-1883 the writer says *tu* (*t'adore*, *baiser fou*); from 1884 the ads are signed *A.* and use the formal *vous*, and the last one, on New Year's Day 1886, ends with *Adieu*.
 
 Solved by Daniel Navarro (dnl) - 06/12/2026
