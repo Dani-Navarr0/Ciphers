@@ -1,10 +1,10 @@
 # Le Figaro — Solved cipher ads
 
-285 personal-column cipher ads from *Le Figaro* that are listed as not decrypted on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php), solved by Daniel Navarro (dnl) on 06/12/2026 with the [Cipher Cracker Toolkit](https://github.com/Dani-Navarr0/Cipher-Cracker-Toolkit-CCT-).
+291 personal-column cipher ads from *Le Figaro* that are listed as not decrypted on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php), solved by Daniel Navarro (dnl) on 06/12/2026 with the [Cipher Cracker Toolkit](https://github.com/Dani-Navarr0/Cipher-Cracker-Toolkit-CCT-).
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every reported solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt). The 53 ads marked 🚩 are solved but not reported yet; they are in [to be reported](<to be reported/README.md>), with their own list.
+A one-line summary of every reported solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt). The 59 ads marked 🚩 are solved but not reported yet; they are in [to be reported](<to be reported/README.md>), with their own list.
 
 ## Families and keys
 
@@ -20,6 +20,7 @@ A one-line summary of every reported solution (`reference - "plaintext" - key`) 
 | 🚩 [Y7](#y7-family) | 1889 | 3 | Caesar +11 on the 25-letter alphabet without W | A-Z → `l m n o p q r s t u v x y z a b c d e f g h i j k` (no W), B also 3 |
 | 🚩 [CHERY](#chery-family) | 1889 | 2 | Caesar shift written in numbers, alphabet without W | A-N → `12-25`, O-Z (no W) → `1-11` |
 | 🚩 [222](#222-family) | 1890 | 2 | vowels become digits, other letters shifted back by one | A E I O U → `1 2 3 4 5`, other letters → the previous letter |
+| 🚩 [V. E. 3](#v-e-3-family) | 1889-1892 | 6 | Vigenère, key CEAD, alphabet without W; some words in clear | shifts +2 +4 +0 +3 in turn, from C in each passage |
 | 🚩 [MI](#mi-family) | 1893 | 4 | backward alphabet and digits; code names in clear | A-Q → `r q p o n m l k j i h g f e d c b`, R-Z → `9 8 7 6 5 4 3 2 1` |
 | 🚩 [Lili](#lili-family) | 1889-1890 | 3 | vowels and N become digits, other letters shifted by one | A E I O U N → `1 2 3 4 5 0`, other letters → the next letter |
 | 🚩 [25](#25-family) | 1894 | 5 | Vigenère, key CD, alphabet without W | shifts +2 and +3 alternately |
@@ -126,6 +127,19 @@ The ads are in [to be reported/1890 222 family](<to be reported/1890 222 family/
 | Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Cipher | 1 | a | b | c | 2 | e | f | g | 3 | i | j | k | l | m | 4 | o (0) | p | q (9) | r | s | 5 | u | v | w | x | y |
+
+### V. E. 3 family
+
+🚩 Not reported yet. 6 ads headed *V. E. 3*, November 1889 - July 1892, arranging meetings and news (*Suis en Italie, absent un mois*; *Lundi, pas avant 6 1/2*). Only some words are enciphered, with a Vigenère cipher on the 25-letter alphabet without W and the key *CEAD* (shifts 2, 4, 0, 3), which starts again at C in each enciphered passage.
+
+The ads are in [to be reported/1889-1892 V. E. 3 family](<to be reported/1889-1892 V. E. 3 family/README.md>).
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Key C (+2) | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z | a | b |
+| Key E (+4) | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z | a | b | c | d |
+| Key A (+0) | a | b | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z |
+| Key D (+3) | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | x | y | z | a | b | c |
 
 ### MI family
 
@@ -430,36 +444,42 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 250 | Mercredi 9.1.1889 | 18890109-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 9.1.1889 - 18890109-2F.md](<1879-1889 47 and 2 F. family/Mercredi 9.1.1889 - 18890109-2F.md>) |
 | 251 | Jeudi 6.6.1889 | 18890606-2F | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain) | [Jeudi 6.6.1889 - 18890606-2F.md](<1879-1889 47 and 2 F. family/Jeudi 6.6.1889 - 18890606-2F.md>) |
 | 252 | Samedi 19.10.1889 | 18891019-CHERY | 🚩 [CHERY](#chery-family) | alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 | [Samedi 19.10.1889 - 18891019-CHERY.md](<to be reported/1889 CHERY family/Samedi 19.10.1889 - 18891019-CHERY.md>) |
-| 253 | Vendredi 8.11.1889 | 18891108-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Vendredi 8.11.1889 - 18891108-Y7.md](<to be reported/1889 Y7 family/Vendredi 8.11.1889 - 18891108-Y7.md>) |
-| 254 | Vendredi 8.11.1889 | 18891108-CHERY | 🚩 [CHERY](#chery-family) | alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain) | [Vendredi 8.11.1889 - 18891108-CHERY.md](<to be reported/1889 CHERY family/Vendredi 8.11.1889 - 18891108-CHERY.md>) |
-| 255 | Lundi 11.11.1889 | 18891111-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Lundi 11.11.1889 - 18891111-Y7.md](<to be reported/1889 Y7 family/Lundi 11.11.1889 - 18891111-Y7.md>) |
-| 256 | Vendredi 15.11.1889 | 18891115-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Vendredi 15.11.1889 - 18891115-Y7.md](<to be reported/1889 Y7 family/Vendredi 15.11.1889 - 18891115-Y7.md>) |
-| 257 | Mercredi 11.12.1889 | 18891211-LILI | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Mercredi 11.12.1889 - 18891211-LILI.md](<to be reported/1889-1890 Lili family/Mercredi 11.12.1889 - 18891211-LILI.md>) |
-| 258 | Dimanche 26.1.1890 | 18900126-Lili2 | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Dimanche 26.1.1890 - 18900126-Lili2.md](<to be reported/1889-1890 Lili family/Dimanche 26.1.1890 - 18900126-Lili2.md>) |
-| 259 | Lundi 3.2.1890 | 18900203-LILI | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Lundi 3.2.1890 - 18900203-LILI.md](<to be reported/1889-1890 Lili family/Lundi 3.2.1890 - 18900203-LILI.md>) |
-| 260 | Samedi 4.10.1890 | 18901004-MH | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W (reading partly uncertain) | [Samedi 4.10.1890 - 18901004-MH.md](<1880-1899 simple keys/Samedi 4.10.1890 - 18901004-MH.md>) |
-| 261 | Samedi 18.10.1890 | 18901018-222 | 🚩 [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain) | [Samedi 18.10.1890 - 18901018-222.md](<to be reported/1890 222 family/Samedi 18.10.1890 - 18901018-222.md>) |
-| 262 | Samedi 1.11.1890 | 18901101-222 | 🚩 [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain) | [Samedi 1.11.1890 - 18901101-222.md](<to be reported/1890 222 family/Samedi 1.11.1890 - 18901101-222.md>) |
-| 263 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<1880-1899 simple keys/Samedi 30.7.1892 - 18920730-H.md>) |
-| 264 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<1880-1899 simple keys/Jeudi 4.8.1892 - 18920804.md>) |
-| 265 | Jeudi 14.9.1893 | 18930914-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 | [Jeudi 14.9.1893 - 18930914-MI.md](<to be reported/1893 MI family/Jeudi 14.9.1893 - 18930914-MI.md>) |
-| 266 | Samedi 23.9.1893 | 18930923-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Samedi 23.9.1893 - 18930923-MI.md](<to be reported/1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
-| 267 | Vendredi 29.9.1893 | 18930929-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Vendredi 29.9.1893 - 18930929-MI.md](<to be reported/1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
-| 268 | Mercredi 4.10.1893 | 18931004-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Mercredi 4.10.1893 - 18931004-MI.md](<to be reported/1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
-| 269 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<1880-1899 simple keys/Jeudi 2.8.1894 - 18940802-GO.md>) |
-| 270 | Dimanche 9.9.1894 | 18940909-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 9.9.1894 - 18940909-25.md](<to be reported/1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
-| 271 | Mardi 11.9.1894 | 18940911-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 11.9.1894 - 18940911-25.md](<to be reported/1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
-| 272 | Dimanche 16.9.1894 | 18940916-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 16.9.1894 - 18940916-25.md](<to be reported/1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
-| 273 | Jeudi 20.9.1894 | 18940920-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W | [Jeudi 20.9.1894 - 18940920-25.md](<to be reported/1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
-| 274 | Mercredi 3.10.1894 | 18941003-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 3.10.1894 - 18941003-25.md](<to be reported/1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
-| 275 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<1880-1899 simple keys/Jeudi 11.7.1895 - 18950711-AF.md>) |
-| 276 | Mercredi 15.7.1896 | 18960715 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 15.7.1896 - 18960715.md](<1880-1899 simple keys/Mercredi 15.7.1896 - 18960715.md>) |
-| 277 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<1880-1899 simple keys/Lundi 17.8.1896 - 18960817.md>) |
-| 278 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<1880-1899 simple keys/Dimanche 23.8.1896 - 18960823.md>) |
-| 279 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1880-1899 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
-| 280 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1880-1899 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
-| 281 | Samedi 2.7.1898 | 18980702-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<to be reported/1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
-| 282 | Dimanche 16.10.1898 | 18981016-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<to be reported/1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
-| 283 | Samedi 22.10.1898 | 18981022-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<to be reported/1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 284 | Mercredi 2.8.1899 | 18990802-SB26 | 🚩 [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<to be reported/1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
-| 285 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1880-1899 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
+| 253 | Vendredi 1.11.1889 | 18891101-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W | [Vendredi 1.11.1889 - 18891101-VE3.md](<to be reported/1889-1892 V. E. 3 family/Vendredi 1.11.1889 - 18891101-VE3.md>) |
+| 254 | Vendredi 8.11.1889 | 18891108-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Vendredi 8.11.1889 - 18891108-Y7.md](<to be reported/1889 Y7 family/Vendredi 8.11.1889 - 18891108-Y7.md>) |
+| 255 | Vendredi 8.11.1889 | 18891108-CHERY | 🚩 [CHERY](#chery-family) | alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain) | [Vendredi 8.11.1889 - 18891108-CHERY.md](<to be reported/1889 CHERY family/Vendredi 8.11.1889 - 18891108-CHERY.md>) |
+| 256 | Lundi 11.11.1889 | 18891111-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Lundi 11.11.1889 - 18891111-Y7.md](<to be reported/1889 Y7 family/Lundi 11.11.1889 - 18891111-Y7.md>) |
+| 257 | Vendredi 15.11.1889 | 18891115-Y7 | 🚩 [Y7](#y7-family) | Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain) | [Vendredi 15.11.1889 - 18891115-Y7.md](<to be reported/1889 Y7 family/Vendredi 15.11.1889 - 18891115-Y7.md>) |
+| 258 | Mercredi 11.12.1889 | 18891211-LILI | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Mercredi 11.12.1889 - 18891211-LILI.md](<to be reported/1889-1890 Lili family/Mercredi 11.12.1889 - 18891211-LILI.md>) |
+| 259 | Dimanche 26.1.1890 | 18900126-Lili2 | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Dimanche 26.1.1890 - 18900126-Lili2.md](<to be reported/1889-1890 Lili family/Dimanche 26.1.1890 - 18900126-Lili2.md>) |
+| 260 | Lundi 3.2.1890 | 18900203-LILI | 🚩 [Lili](#lili-family) | A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain) | [Lundi 3.2.1890 - 18900203-LILI.md](<to be reported/1889-1890 Lili family/Lundi 3.2.1890 - 18900203-LILI.md>) |
+| 261 | Mardi 1.7.1890 | 18900701-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W | [Mardi 1.7.1890 - 18900701-VE3.md](<to be reported/1889-1892 V. E. 3 family/Mardi 1.7.1890 - 18900701-VE3.md>) |
+| 262 | Samedi 4.10.1890 | 18901004-MH | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W (reading partly uncertain) | [Samedi 4.10.1890 - 18901004-MH.md](<1880-1899 simple keys/Samedi 4.10.1890 - 18901004-MH.md>) |
+| 263 | Samedi 18.10.1890 | 18901018-222 | 🚩 [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain) | [Samedi 18.10.1890 - 18901018-222.md](<to be reported/1890 222 family/Samedi 18.10.1890 - 18901018-222.md>) |
+| 264 | Dimanche 26.10.1890 | 18901026-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W | [Dimanche 26.10.1890 - 18901026-VE3.md](<to be reported/1889-1892 V. E. 3 family/Dimanche 26.10.1890 - 18901026-VE3.md>) |
+| 265 | Samedi 1.11.1890 | 18901101-222 | 🚩 [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain) | [Samedi 1.11.1890 - 18901101-222.md](<to be reported/1890 222 family/Samedi 1.11.1890 - 18901101-222.md>) |
+| 266 | Jeudi 11.6.1891 | 18910611-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W | [Jeudi 11.6.1891 - 18910611-VE3.md](<to be reported/1889-1892 V. E. 3 family/Jeudi 11.6.1891 - 18910611-VE3.md>) |
+| 267 | Samedi 26.12.1891 | 18911226-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W (reading partly uncertain) | [Samedi 26.12.1891 - 18911226-VE3.md](<to be reported/1889-1892 V. E. 3 family/Samedi 26.12.1891 - 18911226-VE3.md>) |
+| 268 | Jeudi 21.7.1892 | 18920721-VE3 | 🚩 [V. E. 3](#v-e-3-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W | [Jeudi 21.7.1892 - 18920721-VE3.md](<to be reported/1889-1892 V. E. 3 family/Jeudi 21.7.1892 - 18920721-VE3.md>) |
+| 269 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<1880-1899 simple keys/Samedi 30.7.1892 - 18920730-H.md>) |
+| 270 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<1880-1899 simple keys/Jeudi 4.8.1892 - 18920804.md>) |
+| 271 | Jeudi 14.9.1893 | 18930914-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 | [Jeudi 14.9.1893 - 18930914-MI.md](<to be reported/1893 MI family/Jeudi 14.9.1893 - 18930914-MI.md>) |
+| 272 | Samedi 23.9.1893 | 18930923-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Samedi 23.9.1893 - 18930923-MI.md](<to be reported/1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
+| 273 | Vendredi 29.9.1893 | 18930929-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Vendredi 29.9.1893 - 18930929-MI.md](<to be reported/1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
+| 274 | Mercredi 4.10.1893 | 18931004-MI | 🚩 [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Mercredi 4.10.1893 - 18931004-MI.md](<to be reported/1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
+| 275 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<1880-1899 simple keys/Jeudi 2.8.1894 - 18940802-GO.md>) |
+| 276 | Dimanche 9.9.1894 | 18940909-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 9.9.1894 - 18940909-25.md](<to be reported/1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
+| 277 | Mardi 11.9.1894 | 18940911-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 11.9.1894 - 18940911-25.md](<to be reported/1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
+| 278 | Dimanche 16.9.1894 | 18940916-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 16.9.1894 - 18940916-25.md](<to be reported/1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
+| 279 | Jeudi 20.9.1894 | 18940920-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W | [Jeudi 20.9.1894 - 18940920-25.md](<to be reported/1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
+| 280 | Mercredi 3.10.1894 | 18941003-25 | 🚩 [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 3.10.1894 - 18941003-25.md](<to be reported/1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
+| 281 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<1880-1899 simple keys/Jeudi 11.7.1895 - 18950711-AF.md>) |
+| 282 | Mercredi 15.7.1896 | 18960715 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 15.7.1896 - 18960715.md](<1880-1899 simple keys/Mercredi 15.7.1896 - 18960715.md>) |
+| 283 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<1880-1899 simple keys/Lundi 17.8.1896 - 18960817.md>) |
+| 284 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<1880-1899 simple keys/Dimanche 23.8.1896 - 18960823.md>) |
+| 285 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1880-1899 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
+| 286 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1880-1899 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
+| 287 | Samedi 2.7.1898 | 18980702-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<to be reported/1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
+| 288 | Dimanche 16.10.1898 | 18981016-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<to be reported/1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
+| 289 | Samedi 22.10.1898 | 18981022-2 | 🚩 [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<to be reported/1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
+| 290 | Mercredi 2.8.1899 | 18990802-SB26 | 🚩 [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<to be reported/1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
+| 291 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1880-1899 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
