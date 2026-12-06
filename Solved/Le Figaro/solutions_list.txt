@@ -1,6 +1,24 @@
+18790309b - "Serai [à] Paris jeudi, deux h[eures] dix, avec [ma] mère. Ard[ents] b[aisers](?). — 1847 (*MIAS*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18790311b - "Impossible avant vendredi matin. Tend[res] car[esses]. — 8471 (*IASM*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18790318 - "Arriverai mercredi, une h[eure] ou tr[o]i[s](?). Plus tend[res] b[aisers]. — 4718 (*ASMI*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
+18790410 - "Courage, mon cœur vous suit(?). — 47 (*AS*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
+18790808-LGR - "L. G. R. — Vais bien malgré fatigue. Écris hôtel. T'aime, t'embrasse tendrement, pense toujour[s] à toi." - 0-9 = M T I S A N E R O U, other letters unchanged
+18790810 - "All your[s], Jack. All his wishes, all his kisses. — 47 (*AS*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18790816-LRG - "L. R. G. — M'a[s]-t[u] compris(?) Georges est avec moi, je m'ennuie beaucoup, vais pas très bien. T'embrasse avec amour." - 0-9 = M T I S A N E R O U, other letters unchanged
+18790829-LRG - "L. R. G. — Pars trente [pour] Arcachon prendre bains [de] mer chauds, ordre [du] médecin. T'aime, t'embrasse tendrement." - 0-9 = L T I S A N E R O U, other letters unchanged
+18790902-LRG - "L. R. G. — Rhume, [ne] pars que le trois. Écris Arcachon poste [restante]." - 0-9 = L T I S A N E R O U, other letters unchanged
+18790915-LRG - "L. R. G. — Merci bonne lettre. Bains font mal. Reste à cause [de] Georges. M'ennuie, t'aime, t'embrasse mille fois." - 0-9 = L T I S A N E R O U, other letters unchanged
+18790925-LRG - "L. R. G. — Très inquiète, pas reçu lettre depuis le huit, tremble [que] tu sois malade. Vais bien. Écris Arcachon." - 0-9 = L T I S A N E R O U, other letters unchanged
+18791005-LRG - "L. R. G. — Reçu lettres, vai[s] bien, écri[s] Paris. Mill[e] baisers." - 0-9 = L T I S A N E R O U, other letters unchanged
+18791015 - "[J']espère t'embras[ser] samedi trois heur[es]. Caress[es] et bais[ers]. — 74 (*SA*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18791203 - "Courag[e]. Bientô[t] nos caress[es], bais[ers], enlacem[ents]. T'ad[ore](?). — 74 (*SA*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18791230-4 - "À ma femme adorée, ma première pensée, mon cœur. Ma vie, mes souhaits, mes rêves de bonheur. — 47 (*AS*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18800705-LRG - "L. R. G. — Va chercher lettre poste restante." - 0-9 = L T I S A N E R O U, other letters unchanged
 18801203-EFGH - "E. F. G. H. — Cœur t[out] à toi, jamais rien autre : pen[sées] t[outes] à toi." - Atbash on 25-letter alphabet without W
+18810202 - "2 Fév. — Plus dou[x] souvenir et tendres baisers." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18810609-8 - "8. — With this kiss to accompany you in train tomorrow, my darling, think of me as much as I [do of you]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18810731-LB48 - "L. B. 48. St-Valery[-en-]Caux, rue du Havre, maison capitaine Rizher [Richer?]." - Atbash
+18811107 - "Doux souvenir, tendres baisers, my own. — 74 (*SA*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18820309-7 - "7. — Yes(?) alw[ays] with you, my dear loved wife. Miss you so much. My flowers not faded, kissed morning and night." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820311-7 - "7. — Long to see my dear face again, cannot live more sans toi, ma femme adorée. Back demain chalet." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820506-7 - "7. — News only hier, so miserable night. Augusta(?) a demandé revenir Boulogne 2 jours, à lundi. Adorée." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
@@ -9,6 +27,9 @@
 18820613-7 - "7. — Want you so much, don't forget me. Back as soon [as] possible, cannot force return, mais [ne] retiendrai pas." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820615-7 - "7. — Si gent[ille] lett[re]. Rev[iens] dim[anche]. So sorry [you] should suffer [from] me being away. Quelque(?)… c'est moi. Femme chérie, mon amour." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820708-B - "B. Écris vite, ton silence me désole. T'adore." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
+18820714-M - "Merci bonne lettre et billets. Je vais bien mais triste, triste de la séparation. Te baise mille fois." - 0-9 = L T I S A N E R U O, other letters unchanged
+18820718 - "Comment vas-tu, mon bon chéri ? Pense à celle qui t'aime. T'envoie son cœur dans ses baisers. Soigne-toi." - 0-9 = L T I S A N E R U O, other letters unchanged
+18820722 - "Serais inquiète de ton silence si je n'étais prévenue. Vais bien. T'envoie mon cœur tout entier." - 0-9 = L T I S A N E R U O, other letters unchanged
 18820822-B - "B. — Courage, t'adore, t'envoie long baiser." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18820908-B - "B. Serai samedi [au] train [du] Vésinet. T'aime follement." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18830101-B - "B. T'envoie pensées, baisers, tout mon amour." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
@@ -87,6 +108,7 @@
 18840612-T - "T. — Revi[ens] dem[ain] onze [h.] soir. Voudr[ais] pas te rev[oir] vend[redi] treize. Arr[ive] ven[dredi], sam[edi] ou mieux lund[i], cause(?) Fred. Âme." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840613-U - "U. — M'enn[uie], rev[iens] s[ans] te voir(?). Back Saturd[ay] chalet. Ad[ore], fe[mme]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18841005-J - "J. — [Je] ne t'oubl[ie] pas et t'ad[ore], ma pet[ite] femm[e]. Back samedi." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18841106 - "2 F. — Vou[s] [me] trompez cruel[le]men[t]. Adieu, désespér[é]. Bais[ers]." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18841113-78 - "78. Je t'adore. Te voir est mon seul bonheur." - Caesar -2
 18841214 - "T. — M'enn[uie] de toi, mon trésor, ta pens[ée] me suit part[out]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18841216-R - "R. — Bonj[our], ma peti[te] femm[e]. T'écr[is] long[ue] lett[re] et t'adore." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -143,10 +165,12 @@
 18860118-D - "D. — Av[ais] écr[it] hi[er], suis priv[é] auj[ourd'hui]. Je t'aime, ma femme ad[orée]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860121-E - "E. — Cert[ainement] lund[i] [à] Par[is]. Je t'ad[ore], ma femme, ne pense qu'à toi." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860122-S - "S. — [Ne] t'enn[uie] pas, fem[me], es tou[jours] près [de ma] pens[ée], près ou loin." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18860122-2Fev - "2 Fév. — Paris impossible. Veux vou[s] voir, indiquez jour [où] serez seule. Orléan[s]. Pitié ! Ai été surpris, suis aussi broyé que vou[s]. Cœur reste le même." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18860124-T - "T. — À bient[ôt] maint[enant], ma ché[rie]. T'aime autant, pl[us] que c[ent](?) fois." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860128-I - "I. — Am now close to you, T[il]ly. Know why how left her(?)." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860130-L - "L. — Back begin[ning] next week as obl[iged] [to] dine. Lev[ant] Sund[ay](?). Lov[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860202-E - "E. — Ba[ck] Wed[nesday] or Th[ursday]. Vi[ens] faire toilette(?) vend[redi] mat[in] ou apr[ès]-mid[i]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18860307-2F - "2 F. — [P]ardon de tout mon cœur brisé. Tendre bais[er]." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18860328-T - "T. — Arr[ivé] Par[is], trouv[é] lett[re]. T'emb[rasse] et t'aime [de] tout cœur." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860330-A - "A. — Parl[e] jam[ais] trop de toi. Peint all day hier. Lov[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860401-B - "B. — Mon bonj[our] aussi, ma fem[me] chér[ie], et tout mon amour." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -155,6 +179,8 @@
 18860406-A - "A. — Si gent[il] [de] m'env[oyer]… (?) Sage. Love you dearl[y]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860408-U - "U. — Back Sat[urday] chal[et]. Sors soir si… (?) Lund[i] soi[r]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860410-S - "S. — Cr[ains] êtr[e] pris lund[i]. Vi[ens] mard[i]. Rev[iens] sam[edi] ou dim[anche]. Love." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18860508-2F - "2 F. — Si heur[eux](?)... Vene[z] p[our] me trah[ir](?)... Dev. a[ba]n[d]on(?) par déses[poir](?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
+18860515-2F - "2 F. — Me dés[espère](?). P. réf. ven. Effr[ayé](?). Vérit[é]. P. R. N. Mad. ... cr[u]el(?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18860529-P - "P. — Te cherc[hé] [au] départ. M'enn[uie] tant de toi, ma fem[me] chér[ie]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860531-E - "E. — Env[oyé] plum[e] hi[er]. Aur[ais] voul[u] êtr[e] av[ec]… (?) T'ad[ore], ma fem[me] ché[rie]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860602-T - "T. — Merc[i] nouv[elles]. Ami chal[et] va guér[ir](?)… Ma T[il]l[y], ado[re]…" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -177,6 +203,7 @@
 18861230-1 - "1. — Ma prem[ière] pens[ée] pour toi, ma fem[me] ad[orée]. Je t'aime, ma Til[ly]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870101-2 - "2. — Ton mar[i] t'emb[rasse], cel[ui] de tous, tous, qui t'aim[e] le plus." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870104-3 - "3. — T'écr[is] ch[aque] jour moi, ma fem[me] ad[orée]… (?) let[tre] merc[i]. T'aime." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18870107-F - "F. — Prene[z] [ce]t(?). Post[e] res[tante], bur[e]au Mad[e]lain[e]. Initi[ales] F. K. S." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18870108-4 - "4. — Mon ad[orée], t'env[oie] ma prem[ière] pens[ée] du mat[in], ma Til[ly]… (?)" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870111-5 - "5. — Bonj[our] mad[ame] et chèr[e] épou[se]. Je v[ou]s aime à l'ad[oration], ma vie." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870113-6 - "6. — Ma pet[ite] fem[me], je t'em[brasse]… (?) mon ami chéri… (?) joli." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -184,8 +211,14 @@
 18870120-8 - "8. — Moth[er] ill. Si v[ois] pas rid[eau](?), pet[ite] rue ou continue port[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870121-9 - "9. — Imposs[ible] rev[enir]. Ser[ai] Boul[ogne] lund[i] soir. Ri[en] [de] grav[e]. Écr[is]. L[ove], ad[ore]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18870123-1 - "1. — My darling, I love you and sh[all] tell you so Tuesd[ay]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18870125-2 - "2 F. — Si ne trouv[e] prét[e]x[te] v[e]nir seul. Cher... Pro... ne l[e]! Amène... Larm[es]. Trahi. Cr[u]el ap[rès] long[ue] sép[aration]..." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
+18870125-2F - "2 F. — Cœur toujours [le] même. Irai vous voir, seul ou non, suivant possible. Reçu lettre. Tendr[e] souven[ir]." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18880420-2F - "2 F. — D. ... Sa n. Let[tre]. P[o]urq[uoi]... D. mal. Oub[li]. Der[nier]..." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18880803-930 - "930 P. — Cour[age](?). Sui[s] cont[ent], désir q[ue] t[e] parl[er]. Continu[er] imp[ossible], suiv[rai] cons[eil]. Aim[e] tro[p]. Dépar[t] 9 [heures]. Apr[ès] let[tre] reç[ue], éc[ris] Magd[eleine] … bese(?)." - Caesar +11
 18881028-Fin - "Fin — Sera imp[ossible] n[ou]s voir ap[rès] d[î]n[er] ; tâch[erai] [de] sortir [à] 6 h, serai devan[t le] 21. Ser[ai] aus[si] merc[redi] 10 h ru[e] D… En t[ou]s ca[s] 3 h pr[écises?]." - Caesar +1 on 25-letter alphabet without W
+18890106 - "2 T[sic]. — Dem[ande] expli[cation] timb[re] par Fig[aro]. Ré[v]oltée. Pas faute." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18890109-2F - "2 F. — Timbre mal mis par acciden[t]. Tendres baisers." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18890606-2F - "2 F. — V[eu]x(?) sup[plier] ven[ir] à V. mardi. Désir[e] cons[ulter](?)... direc[t](?)... import[ant](?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18901004-MH - "M. H. — Let[t]re trop tard. Marᵉ Décᵃ [?]. Don[n]ez rendez-vous." - Caesar +1 on 25-letter alphabet without W
 18920730-H - "H. — Rien que toi occupe [ma] pensée, désir hâte te voir." - Caesar +1 on 25-letter alphabet without W
 18920804 - "H. Souffre. Rentre samedi trois heures. T'aime [à la] folie." - Caesar +1 on 25-letter alphabet without W
