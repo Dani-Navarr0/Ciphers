@@ -65,6 +65,7 @@
 18810607-8 - "8. — Dentist Friday ten. Love(?) you dearly, little(?) wife. Samedi so far." - A-Z → 7 1 3 4 6 2 a m 5 n d 0 8 c r b s e t f p j h l g k; 1881 variant: O also 9 / l, U = i (reading partly uncertain)
 18810618-83 - "83. Capito. Bene, mia adorata Lucia. Compra sempre Figaro sabato e martedì. Ti mando un bacio. T." - A=8 B=0 C=7 D=2 E=4 F=1 G=6 I=3 L=5 M=b N=c O=g P=d R=e S=f T=h U=x
 18810701-ANONYME - "Anonyme. — Ne pui[s] lut[t]er avec vou[s], pa[s] [de] réponses. Demande : n'écri[s] plu[s]. Mensonge toujour[s]. Adieu. — A. 30. 12. — Plusieurs lettres t'attendent à la poste." - A=r C=n D=t E=l G=v I=d J=x L=s M=p N=e O=i P=b R=h S=a T=g U=j V=k (reading partly uncertain)
+18810729-TELLY - "TELLY. — C'est mal, aviez promis d'écrire. Je t'adore. Écris, je t'en supplie, ou [je] te dis adieu. T'aime." - Alternate letters from both ends: plain = c1 c67 c2 c66 ... c34
 18810818 - "Rab. Confiance, aime toujours." - A E I O U = 1 2 3 4 5, M N R = 7 8 9, other letters in clear
 18811016-J - "J. Où es-tu ? Très inq[uiet]. Pas compris. À toi toujours. — 33." - Atbash on the 25-letter alphabet without W
 18820211 - "Merci de la let[tre]. Moi aussi j'ad[ore], et je baise ma Dja." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls

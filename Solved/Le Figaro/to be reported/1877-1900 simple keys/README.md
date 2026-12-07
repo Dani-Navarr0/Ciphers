@@ -1,6 +1,6 @@
 # Le Figaro — Simple keys, to be reported
 
-22 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
+23 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
 
 🚩 Not reported yet. Ads read with a simple key of their own; the key of each ad is in the table below. Once reported, they join [1880-1899 simple keys](<../../1880-1899 simple keys/README.md>).
 
@@ -14,17 +14,18 @@
 | 6 | Jeudi 25.11.1880 | 18801125-7 | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Jeudi 25.11.1880 - 18801125-7.md](<Jeudi 25.11.1880 - 18801125-7.md>) |
 | 7 | Samedi 18.6.1881 | 18810618-83 | A=8 B=0 C=7 D=2 E=4 F=1 G=6 I=3 L=5 M=b N=c O=g P=d R=e S=f T=h U=x | [Samedi 18.6.1881 - 18810618-83.md](<Samedi 18.6.1881 - 18810618-83.md>) |
 | 8 | Vendredi 1.7.1881 | 18810701-ANONYME | A=r C=n D=t E=l G=v I=d J=x L=s M=p N=e O=i P=b R=h S=a T=g U=j V=k (reading partly uncertain) | [Vendredi 1.7.1881 - 18810701-ANONYME.md](<Vendredi 1.7.1881 - 18810701-ANONYME.md>) |
-| 9 | Jeudi 18.8.1881 | 18810818 | A E I O U = 1 2 3 4 5, M N R = 7 8 9, other letters in clear | [Jeudi 18.8.1881 - 18810818.md](<Jeudi 18.8.1881 - 18810818.md>) |
-| 10 | Dimanche 16.10.1881 | 18811016-J | Atbash on the 25-letter alphabet without W | [Dimanche 16.10.1881 - 18811016-J.md](<Dimanche 16.10.1881 - 18811016-J.md>) |
-| 11 | Jeudi 6.4.1882 | 18820406 | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Jeudi 6.4.1882 - 18820406.md](<Jeudi 6.4.1882 - 18820406.md>) |
-| 12 | Jeudi 13.4.1882 | 18820413 | Atbash on the 25-letter alphabet without W | [Jeudi 13.4.1882 - 18820413.md](<Jeudi 13.4.1882 - 18820413.md>) |
-| 13 | Mardi 18.4.1882 | 18820418 | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 18.4.1882 - 18820418.md](<Mardi 18.4.1882 - 18820418.md>) |
-| 14 | Mercredi 25.7.1883 | 18830725 | Caesar +4 on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 25.7.1883 - 18830725.md](<Mercredi 25.7.1883 - 18830725.md>) |
-| 15 | Lundi 7.4.1884 | 18840407-K2K | A E I O U = 3 5 2 4 7, all letters in clear (reading partly uncertain) | [Lundi 7.4.1884 - 18840407-K2K.md](<Lundi 7.4.1884 - 18840407-K2K.md>) |
-| 16 | Mardi 20.5.1884 | 18840520-AZ15 | Caesar −8 (= +17) on the 25-letter alphabet without W (A→r) | [Mardi 20.5.1884 - 18840520-AZ15.md](<Mardi 20.5.1884 - 18840520-AZ15.md>) |
-| 17 | Mercredi 6.8.1884 | 18840806-ArH | Caesar +1 on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 6.8.1884 - 18840806-ArH.md](<Mercredi 6.8.1884 - 18840806-ArH.md>) |
-| 18 | Jeudi 9.10.1884 | 18841009-K4 | A E I O U = 6 5 4 3 2, M = 7, R = 8, N = 0; every other letter → the next letter of the alphabet (reading partly uncertain) | [Jeudi 9.10.1884 - 18841009-K4.md](<Jeudi 9.10.1884 - 18841009-K4.md>) |
-| 19 | Lundi 3.9.1894 | 18940903-GO | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<Lundi 3.9.1894 - 18940903-GO.md>) |
-| 20 | Mercredi 9.9.1896 | 18960909-57E | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<Mercredi 9.9.1896 - 18960909-57E.md>) |
-| 21 | Dimanche 4.10.1896 | 18961004-LL | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<Dimanche 4.10.1896 - 18961004-LL.md>) |
-| 22 | Mardi 2.10.1900 | 19001002-ABM | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 9 | Vendredi 29.7.1881 | 18810729-TELLY | Alternate letters from both ends: plain = c1 c67 c2 c66 ... c34 | [Vendredi 29.7.1881 - 18810729-TELLY.md](<Vendredi 29.7.1881 - 18810729-TELLY.md>) |
+| 10 | Jeudi 18.8.1881 | 18810818 | A E I O U = 1 2 3 4 5, M N R = 7 8 9, other letters in clear | [Jeudi 18.8.1881 - 18810818.md](<Jeudi 18.8.1881 - 18810818.md>) |
+| 11 | Dimanche 16.10.1881 | 18811016-J | Atbash on the 25-letter alphabet without W | [Dimanche 16.10.1881 - 18811016-J.md](<Dimanche 16.10.1881 - 18811016-J.md>) |
+| 12 | Jeudi 6.4.1882 | 18820406 | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Jeudi 6.4.1882 - 18820406.md](<Jeudi 6.4.1882 - 18820406.md>) |
+| 13 | Jeudi 13.4.1882 | 18820413 | Atbash on the 25-letter alphabet without W | [Jeudi 13.4.1882 - 18820413.md](<Jeudi 13.4.1882 - 18820413.md>) |
+| 14 | Mardi 18.4.1882 | 18820418 | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 18.4.1882 - 18820418.md](<Mardi 18.4.1882 - 18820418.md>) |
+| 15 | Mercredi 25.7.1883 | 18830725 | Caesar +4 on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 25.7.1883 - 18830725.md](<Mercredi 25.7.1883 - 18830725.md>) |
+| 16 | Lundi 7.4.1884 | 18840407-K2K | A E I O U = 3 5 2 4 7, all letters in clear (reading partly uncertain) | [Lundi 7.4.1884 - 18840407-K2K.md](<Lundi 7.4.1884 - 18840407-K2K.md>) |
+| 17 | Mardi 20.5.1884 | 18840520-AZ15 | Caesar −8 (= +17) on the 25-letter alphabet without W (A→r) | [Mardi 20.5.1884 - 18840520-AZ15.md](<Mardi 20.5.1884 - 18840520-AZ15.md>) |
+| 18 | Mercredi 6.8.1884 | 18840806-ArH | Caesar +1 on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 6.8.1884 - 18840806-ArH.md](<Mercredi 6.8.1884 - 18840806-ArH.md>) |
+| 19 | Jeudi 9.10.1884 | 18841009-K4 | A E I O U = 6 5 4 3 2, M = 7, R = 8, N = 0; every other letter → the next letter of the alphabet (reading partly uncertain) | [Jeudi 9.10.1884 - 18841009-K4.md](<Jeudi 9.10.1884 - 18841009-K4.md>) |
+| 20 | Lundi 3.9.1894 | 18940903-GO | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<Lundi 3.9.1894 - 18940903-GO.md>) |
+| 21 | Mercredi 9.9.1896 | 18960909-57E | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<Mercredi 9.9.1896 - 18960909-57E.md>) |
+| 22 | Dimanche 4.10.1896 | 18961004-LL | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<Dimanche 4.10.1896 - 18961004-LL.md>) |
+| 23 | Mardi 2.10.1900 | 19001002-ABM | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<Mardi 2.10.1900 - 19001002-ABM.md>) |
