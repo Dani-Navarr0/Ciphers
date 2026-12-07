@@ -25,7 +25,7 @@ O9i5t. b6et75 f6 m75e 6c e6j6 f75n6 6c39e. znoxu.
 
 **Raw decryption**
 
-> LOUIS. PENSAI TE HAIR EN REVE TAIJE ENCOR. znoxu.
+> LOUIS. PE(N)SAI TE HAIR EN REVE TAIJE ENCOR. znoxu.
 
 **Plaintext (English and French)**
 

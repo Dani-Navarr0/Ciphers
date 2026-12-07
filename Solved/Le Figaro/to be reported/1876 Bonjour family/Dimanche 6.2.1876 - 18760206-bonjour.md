@@ -24,7 +24,7 @@ Bonjour. L5n83 92n2c. M1a83 13a2 9.C5 2 mi d3 j2 613b2 c c2 7h1am.
 
 **Raw decryption**
 
-> Bonjour. LUNDI FENET. MARDI LIRE(?) F. TU E MA VI JE BAISE T TE CHARM.
+> Bonjour. LUNDI FENET. MARDI (L)IRE(?) F. TU E M(A) VI JE BAISE T TE CHARM.
 
 **Plaintext (French)**
 

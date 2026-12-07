@@ -34,7 +34,7 @@ K, W, Y and Z are not attested; the single digit 4 never occurs as a letter.
 
 **Raw decryption**
 
-> JEUDI ST BRIEUC ET RENNES R.
+> JEUDI ST BRIEUC ET (R)ENNES R.
 
 **Plaintext (French)**
 

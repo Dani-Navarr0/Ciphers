@@ -34,7 +34,7 @@ K, W, Y and Z are not attested; the single digit 4 never occurs as a letter.
 
 **Raw decryption**
 
-> SERAI MARDI MIDI VIENS POTERNE SIX HEURES ECRIS BOURGES. R.
+> SERAI MARDI MIDI VIENS POTERNE SIX (H)EURES ECRIS BOURGES. R.
 
 **Plaintext (French)**
 

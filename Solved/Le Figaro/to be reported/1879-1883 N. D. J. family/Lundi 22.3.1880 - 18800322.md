@@ -30,7 +30,7 @@ Use counts in the 12 readings: 1 = E 74 / V 9; 2 = T 32 / L 15; 3 = N 11 / H 1; 
 
 **Raw decryption**
 
-> MAIMESTU B? MOIJ. ESUISTOUTAF, AITF, OUDEMADJA.
+> MAIMESTU B? MOIJ. ESUISTOUTAF, AITF, OUDEMA dja.
 
 **Plaintext (French)**
 
