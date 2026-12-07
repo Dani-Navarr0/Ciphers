@@ -374,6 +374,7 @@
 18931004-MI - "MI. Lu chois[eul](?) — navré, étant s[eu]l jusq[u'à] samedi — si quid(?) — mar[di](?)... 3 non 2 — où v. t. d. sil — and." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18931008-Bob24 - "Bob 24. — Objet pas à Rome. Gironde donne gratuitement. Ne pars pas, ville choléra. Je pense tout le temps à toi et suis très triste." - A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y)
 18940802-GO - "G. O. — Aime-moi, je souffre, mais à toi pour jamais." - reversed alphabet, cipher = 23 - plain (A written Z)
+18940903-GO - "G. O. Reçu 2 let[tres], envoy[é] 3. Pro[chaine]s, vais résumer dans … N'écris [pas] souvent (?). Je t'aime, voudrais te (p)rend(r)e (?)." - Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain)
 18940909-25 - "25. Af[faire] Flachat bien finie. T'aime, mille baisers." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
 18940911-25 - "25. — Tous bien. Vou[s] d[o]nne[nt](?) baisers que j'envoie." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
 18940916-25 - "25. Es-tu vraiment(?) sage(?) ? Tous bien, enfants superbes, je t'aime et t'envoie baisers." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
@@ -383,6 +384,8 @@
 18960715 - "Très reconnaissant de tout — vous attends toujours — où et comment envoyer bouquin désiré — répondez par *Annales* aimées — Rysck." - Caesar +1
 18960817 - "Imposs[ible] quitt[er] groupe, vais à Lucerne. Écris. Serai gare [d']Épinay le 21. Merci, amie. Rysck." - Caesar +1
 18960823 - "Rappelé à Mer, fam[ille] mal[ade] — pas machiavél[ique], indécis sur program[me], devoir impose le vôtre : l'amitié. RYSK." - Caesar +1
+18960909-57E - "57 E. Imposs[ible] acc[epter] rupture s[an]s explic[ation]. Écr[is] de s[uite]." - Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v)
+18961004-LL - "L. L. — T[u] va[s] b[ien]? — Enfreind[s] (?) pas 6.9. Com[…]-exc[…] (?). Mufl[e]-ador[é] (?)." - Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain)
 18961219-Pierre - "PIERRE. Indispensable te voir en personne, mais non pour d'Antin. Te supplie pour la troisième fois [de] fixer rendez-vous." - vowels only: A>B E>F I>K O>P U>X
 18980511 - "MA. — [Le] Fig[aro] n[e] m'emp[êche] p[as de] dir[e] q[ue] je dés[ire] jouir d[an]s t[es] bras. T. à l[…]" - Caesar +1
 18980512 - "130.68. — Tend[re] let[tre] caus[e] gr[ande] joie. T[ou]j[ou]rs trist[e] s[an]s t[oi]. Craintes semb[lent] vain[es] apr[ès] (?) av[oir] vu mari auj[ourd'hui]. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain)
