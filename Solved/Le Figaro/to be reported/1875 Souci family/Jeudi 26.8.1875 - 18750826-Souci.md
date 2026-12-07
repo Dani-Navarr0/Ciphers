@@ -1,6 +1,6 @@
 # Jeudi 26.8.1875 — 18750826-Souci
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18750826-Souci](images/18750826-Souci.jpg)
 

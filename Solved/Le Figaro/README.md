@@ -4,7 +4,7 @@
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 78 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 4 ads marked verification pending are added to both lists once their checks pass.
+A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 82 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list.
 
 ## Families and keys
 
@@ -338,8 +338,8 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 
 | # | Date | Reference | Family | Key | File |
 |---|---|---|---|---|---|
-| 1 | Jeudi 26.8.1875 | 18750826-Souci | 🚩 [Souci](#souci-family) | R=0 E=1 M=2 U=3 A=4 S=5 I=7 T=8 N=9 P=11 V=13 Q=17 C=20 D=24 (6, 28, 57 unresolved) (reading partly uncertain) — verification pending | [Jeudi 26.8.1875 - 18750826-Souci.md](<to be reported/1875 Souci family/Jeudi 26.8.1875 - 18750826-Souci.md>) |
-| 2 | Jeudi 23.9.1875 | 18750923-5 | 🚩 [Souci](#souci-family) | R=0 E=1 M=2 U=3 A=4 S=5 I=7 T=8 N=9 P=11 V=13 Q=17 C=20 D=24 (6, 28, 57 unresolved) (reading partly uncertain) — verification pending | [Jeudi 23.9.1875 - 18750923-5.md](<to be reported/1875 Souci family/Jeudi 23.9.1875 - 18750923-5.md>) |
+| 1 | Jeudi 26.8.1875 | 18750826-Souci | 🚩 [Souci](#souci-family) | R=0 E=1 M=2 U=3 A=4 S=5 I=7 T=8 N=9 P=11 V=13 Q=17 C=20 D=24 (6, 28, 57 unresolved) (reading partly uncertain) | [Jeudi 26.8.1875 - 18750826-Souci.md](<to be reported/1875 Souci family/Jeudi 26.8.1875 - 18750826-Souci.md>) |
+| 2 | Jeudi 23.9.1875 | 18750923-5 | 🚩 [Souci](#souci-family) | R=0 E=1 M=2 U=3 A=4 S=5 I=7 T=8 N=9 P=11 V=13 Q=17 C=20 D=24 (6, 28, 57 unresolved) (reading partly uncertain) | [Jeudi 23.9.1875 - 18750923-5.md](<to be reported/1875 Souci family/Jeudi 23.9.1875 - 18750923-5.md>) |
 | 3 | Dimanche 6.2.1876 | 18760206-bonjour | 🚩 [Bonjour](#bonjour-family) | A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain) | [Dimanche 6.2.1876 - 18760206-bonjour.md](<to be reported/1876 Bonjour family/Dimanche 6.2.1876 - 18760206-bonjour.md>) |
 | 4 | Dimanche 13.2.1876 | 18760213-bonjour | 🚩 [Bonjour](#bonjour-family) | A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain) | [Dimanche 13.2.1876 - 18760213-bonjour.md](<to be reported/1876 Bonjour family/Dimanche 13.2.1876 - 18760213-bonjour.md>) |
 | 5 | Jeudi 21.6.1877 | 18770621-LABUNOW | 🚩 [Simple key](#simple-keys) | Reciprocal letter pairs M-A G-E R-O L-I P-U T-Y (key word = the signature MA-GE-RO-LI-PU-TY), other letters unchanged | [Jeudi 21.6.1877 - 18770621-LABUNOW.md](<to be reported/1877-1900 simple keys/Jeudi 21.6.1877 - 18770621-LABUNOW.md>) |
@@ -713,10 +713,10 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 373 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1880-1899 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
 | 374 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1880-1899 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
 | 375 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<1898 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
-| 376 | Samedi 17.9.1898 | 18980917 | 🚩 [2 (1898)](#2-family-1898) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) — verification pending | [Samedi 17.9.1898 - 18980917.md](<to be reported/1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
+| 376 | Samedi 17.9.1898 | 18980917 | 🚩 [2 (1898)](#2-family-1898) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) | [Samedi 17.9.1898 - 18980917.md](<to be reported/1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
 | 377 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
 | 378 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 379 | Jeudi 23.2.1899 | 18990223 | 🚩 [2 (1898)](#2-family-1898) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) — verification pending | [Jeudi 23.2.1899 - 18990223.md](<to be reported/1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
+| 379 | Jeudi 23.2.1899 | 18990223 | 🚩 [2 (1898)](#2-family-1898) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<to be reported/1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
 | 380 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1880-1899 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
 | 381 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1880-1899 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
 | 382 | Mardi 2.10.1900 | 19001002-ABM | 🚩 [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<to be reported/1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |

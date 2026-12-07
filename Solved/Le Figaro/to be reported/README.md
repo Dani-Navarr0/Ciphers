@@ -2,8 +2,6 @@
 
 82 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the Simple keys ads join its *1880-1899 simple keys* folder; the One writer ads join its *1881-1887 one writer* folder; the Louis ads join its *1884 Louis family* folder; the 2 (1898) ads join its *1898 2 family* folder).
 
-**Verification pending** for 4 of them (marked in the tables): independent checks of these readings are still running; do not report them yet.
-
 One-line summaries of all of them (`reference - "plaintext" - key`) are in [solutions_list.txt](solutions_list.txt).
 
 | Family | Ads | Folder |
@@ -24,8 +22,8 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 
 | # | Date | Reference | Family | File |
 |---|---|---|---|---|
-| 1 | Jeudi 26.8.1875 | 18750826-Souci | [Souci (verification pending)](<../README.md#souci-family>) | [Jeudi 26.8.1875 - 18750826-Souci.md](<1875 Souci family/Jeudi 26.8.1875 - 18750826-Souci.md>) |
-| 2 | Jeudi 23.9.1875 | 18750923-5 | [Souci (verification pending)](<../README.md#souci-family>) | [Jeudi 23.9.1875 - 18750923-5.md](<1875 Souci family/Jeudi 23.9.1875 - 18750923-5.md>) |
+| 1 | Jeudi 26.8.1875 | 18750826-Souci | [Souci](<../README.md#souci-family>) | [Jeudi 26.8.1875 - 18750826-Souci.md](<1875 Souci family/Jeudi 26.8.1875 - 18750826-Souci.md>) |
+| 2 | Jeudi 23.9.1875 | 18750923-5 | [Souci](<../README.md#souci-family>) | [Jeudi 23.9.1875 - 18750923-5.md](<1875 Souci family/Jeudi 23.9.1875 - 18750923-5.md>) |
 | 3 | Dimanche 6.2.1876 | 18760206-bonjour | [Bonjour](<../README.md#bonjour-family>) | [Dimanche 6.2.1876 - 18760206-bonjour.md](<1876 Bonjour family/Dimanche 6.2.1876 - 18760206-bonjour.md>) |
 | 4 | Dimanche 13.2.1876 | 18760213-bonjour | [Bonjour](<../README.md#bonjour-family>) | [Dimanche 13.2.1876 - 18760213-bonjour.md](<1876 Bonjour family/Dimanche 13.2.1876 - 18760213-bonjour.md>) |
 | 5 | Jeudi 21.6.1877 | 18770621-LABUNOW | [Simple keys](<../README.md#simple-keys>) | [Jeudi 21.6.1877 - 18770621-LABUNOW.md](<1877-1900 simple keys/Jeudi 21.6.1877 - 18770621-LABUNOW.md>) |
@@ -103,6 +101,6 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | 77 | Jeudi 15.1.1885 | 18850115-LEON | [Louis](<../README.md#louis-family>) | [Jeudi 15.1.1885 - 18850115-LEON.md](<1884 Louis family/Jeudi 15.1.1885 - 18850115-LEON.md>) |
 | 78 | Lundi 6.9.1886 | 18860906-Jane | [Jane](<../README.md#jane-family>) | [Lundi 6.9.1886 - 18860906-Jane.md](<1886 Jane family/Lundi 6.9.1886 - 18860906-Jane.md>) |
 | 79 | Mercredi 8.9.1886 | 18860908-Jane | [Jane](<../README.md#jane-family>) | [Mercredi 8.9.1886 - 18860908-Jane.md](<1886 Jane family/Mercredi 8.9.1886 - 18860908-Jane.md>) |
-| 80 | Samedi 17.9.1898 | 18980917 | [2 (1898) (verification pending)](<../README.md#2-family-1898>) | [Samedi 17.9.1898 - 18980917.md](<1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
-| 81 | Jeudi 23.2.1899 | 18990223 | [2 (1898) (verification pending)](<../README.md#2-family-1898>) | [Jeudi 23.2.1899 - 18990223.md](<1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
+| 80 | Samedi 17.9.1898 | 18980917 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 17.9.1898 - 18980917.md](<1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
+| 81 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](<../README.md#2-family-1898>) | [Jeudi 23.2.1899 - 18990223.md](<1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
 | 82 | Mardi 2.10.1900 | 19001002-ABM | [Simple keys](<../README.md#simple-keys>) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |

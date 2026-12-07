@@ -1,6 +1,6 @@
 # Jeudi 23.9.1875 — 18750923-5
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18750923-5](images/18750923-5.jpg)
 
