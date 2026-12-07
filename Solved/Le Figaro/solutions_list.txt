@@ -357,23 +357,28 @@
 18891211-LILI - "LILI. — Retrouv[é](?). P. M'aie(?)... Tr[ès] trist[e], imp[atien]ce, voud[rais] v[ous] [voir](?)." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
 18900126-Lili2 - "Lili. — Erreur Fig[aro] : « ai » au l[i]eu [de] « ae »(?). Pr[ochain](?)... je serai [au] rend[ez-vous] v... lundi. Voud[rais]... près [de] mon Lili chéri. Sup[plie] v[ous] [d'être] exac[t]." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
 18900203-LILI - "LILI. — Comme je voud[rais] être touj[ours] près de v[ous] ! Comme je... les(?) meilleur[s]... v[ous] m'aimer, v[ous] aime trop. J'appel[le] Lili touj[ours]. Été, seul bonh[eur]. Je t'ai[me]." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
+18900619-GEO - "Geo. I[l] y a un an ! 19 follement. Je t'atte[n]ds. Toute à toi." - Caesar +9 on the 25-letter alphabet without W (A→j, B→k ... F→o ... Z→i); decrypt = cipher − 9 (reading partly uncertain)
 18900701-VE3 - "V. E. 3 — Heur[eux] de bonne nouv[elle]. Esp[ère] v[ous] voir bientôt. Penserai [à] v[ous] [le] quatre — courage et confiance." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18901004-MH - "M. H. — Let[t]re trop tard. Marᵉ Décᵃ [?]. Don[n]ez rendez-vous." - Caesar +1 on 25-letter alphabet without W
 18901007-AVRIL - "Avril. M[on] c[œur] e[st] à (?) v[ous] de p[rès] c[omme] d[e] l[oin]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
 18901018-222 - "222. — Moquez[-]v[ous], riez [de] moi, je pleure nuit et jour, espère au moins [que] v[ous] obtenez même sag...(?)." - A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
 18901026-VE3 - "V. E. 3 — Suis en Italie, absent un mois. Amit[iés]." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18901101-222 - "222. — V[ous] ne pouv[ez] comprend[re] comme je suis malheur[eux], car v[ous] ne savez pas comme je v[ous] ado[r]e ...(?)." - A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
+18910605-243S - "243 S. Trist[e] voyage. T[ou]j[ou]rs peur [d']oubli. Esp[è]r[e] b[ien]tôt l[e]t[t]r[e]. Brûle [d']impa[tien]ce (?). Écr[ive]z (?). On veut éviter n[o]t[re] rencontr[e] ici. V[ou]dr[ai]s tant couvrir [de] baisers vous (?) partout. Quels so[u]v[enir]s ! Pensez (?)-v[ou]s souvent ?" - homophonic substitution: A=w E=x I=0/o O=y/i U=z C=7 L=9 M=3(?) N=4 Q=8 S=1 V=5/6(?) Z=2(?), B G P R T in clear (reading partly uncertain)
 18910611-VE3 - "V. E. 3. Lundi, pas avant 6 1/2." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
+18911030-COCO - "Coco. Rétabl[i] d[e] bronchite grave. Sera[i](?) d[e](?) Rome ?qudne? me soigne. 2 ?vitre? t'ad[o]re, chérie." - Caesar +15 on the 25-letter alphabet without W (A→p, B→q ... J→z, K→a ... Z→o); decrypt = cipher − 15 (reading partly uncertain)
 18911226-VE3 - "V. E. 3. Esp[ère] sept(?), six heures, sinon lendem[ain] à 10 A." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W (reading partly uncertain)
 18920721-VE3 - "V. E. 3. — J'écr[is] poste rest[ante] imposs[ible] fix[er] jour. Écriv[ez] nouvelles jusque vingt-huit." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18920730-H - "H. — Rien que toi occupe [ma] pensée, désir hâte te voir." - Caesar +1 on 25-letter alphabet without W
 18920804 - "H. Souffre. Rentre samedi trois heures. T'aime [à la] folie." - Caesar +1 on 25-letter alphabet without W
 18930101-AVRIL - "Avril. M[on] c[œur] e[st] t[out] (?) à t[oi]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
+18930805-DOS - "DOS. Imp[ossible] al[ler] [à] B. Vais [à] Royat, Vichy, 1 m[ois]. Reg." - Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2
 18930914-MI - "MI — and — Je t'embr[asse] de la tête aux pieds, av[ec] long arrêt à deux stations qui m'o[nt](?) manq[ué] beauc[oup]." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1
 18930923-MI - "MI — Bar — Dra de sam — Esp[ère] nouv[elles]. — Let[tre]. — Bran." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18930929-MI - "Mi. Dra sam — Coal 2 — Q... Bon. Te ret[rouver](?)... — Ru[e](?)... vi[t](?)." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18931004-MI - "MI. Lu chois[eul](?) — navré, étant s[eu]l jusq[u'à] samedi — si quid(?) — mar[di](?)... 3 non 2 — où v. t. d. sil — and." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
 18931008-Bob24 - "Bob 24. — Objet pas à Rome. Gironde donne gratuitement. Ne pars pas, ville choléra. Je pense tout le temps à toi et suis très triste." - A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y)
+18931013-JT - "J. T. Viens, tu auras récomp[ense]. Sois p[a]s trist[e]. Donne[-]m[oi] cour[age]. Me garde des moucherons p[ou]r toi, ch[éri(e)]. Jal." - Atbash on the 26-letter alphabet (A↔Z, B↔Y ... M↔N)
 18940802-GO - "G. O. — Aime-moi, je souffre, mais à toi pour jamais." - reversed alphabet, cipher = 23 - plain (A written Z)
 18940903-GO - "G. O. Reçu 2 let[tres], envoy[é] 3. Pro[chaine]s, vais résumer dans … N'écris [pas] souvent (?). Je t'aime, voudrais te (p)rend(r)e (?)." - Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain)
 18940909-25 - "25. Af[faire] Flachat bien finie. T'aime, mille baisers." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
@@ -382,6 +387,7 @@
 18940920-25 - "25. Espère dîner avec toi, ou serai très peinée." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W
 18941003-25 - "25. Comme tu voudras, moi reste Paris(?) vendredi." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
 18950711-AF - "A. F. — Let[tre] m[e] rend f[ou] de joie. Ai en(?) désir… t[e]nd[res](?) bais[ers]." - Caesar -1 (I written K)
+18960622-Iy - "Iy. Te souviens-tu de la soirée du 22 juin ?" - vowels A E I O U = 1 2 3 4 5, consonants in clear
 18960715 - "Très reconnaissant de tout — vous attends toujours — où et comment envoyer bouquin désiré — répondez par *Annales* aimées — Rysck." - Caesar +1
 18960817 - "Imposs[ible] quitt[er] groupe, vais à Lucerne. Écris. Serai gare [d']Épinay le 21. Merci, amie. Rysck." - Caesar +1
 18960823 - "Rappelé à Mer, fam[ille] mal[ade] — pas machiavél[ique], indécis sur program[me], devoir impose le vôtre : l'amitié. RYSK." - Caesar +1

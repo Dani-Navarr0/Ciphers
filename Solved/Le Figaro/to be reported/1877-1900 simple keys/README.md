@@ -1,6 +1,6 @@
 # Le Figaro — Simple keys, to be reported
 
-23 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
+29 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
 
 🚩 Not reported yet. Ads read with a simple key of their own; the key of each ad is in the table below. Once reported, they join [1880-1899 simple keys](<../../1880-1899 simple keys/README.md>).
 
@@ -25,7 +25,13 @@
 | 17 | Mardi 20.5.1884 | 18840520-AZ15 | Caesar −8 (= +17) on the 25-letter alphabet without W (A→r) | [Mardi 20.5.1884 - 18840520-AZ15.md](<Mardi 20.5.1884 - 18840520-AZ15.md>) |
 | 18 | Mercredi 6.8.1884 | 18840806-ArH | Caesar +1 on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 6.8.1884 - 18840806-ArH.md](<Mercredi 6.8.1884 - 18840806-ArH.md>) |
 | 19 | Jeudi 9.10.1884 | 18841009-K4 | A E I O U = 6 5 4 3 2, M = 7, R = 8, N = 0; every other letter → the next letter of the alphabet (reading partly uncertain) | [Jeudi 9.10.1884 - 18841009-K4.md](<Jeudi 9.10.1884 - 18841009-K4.md>) |
-| 20 | Lundi 3.9.1894 | 18940903-GO | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<Lundi 3.9.1894 - 18940903-GO.md>) |
-| 21 | Mercredi 9.9.1896 | 18960909-57E | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<Mercredi 9.9.1896 - 18960909-57E.md>) |
-| 22 | Dimanche 4.10.1896 | 18961004-LL | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<Dimanche 4.10.1896 - 18961004-LL.md>) |
-| 23 | Mardi 2.10.1900 | 19001002-ABM | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 20 | Jeudi 19.6.1890 | 18900619-GEO | Caesar +9 on the 25-letter alphabet without W (A→j, B→k ... F→o ... Z→i); decrypt = cipher − 9 (reading partly uncertain) | [Jeudi 19.6.1890 - 18900619-GEO.md](<Jeudi 19.6.1890 - 18900619-GEO.md>) |
+| 21 | Vendredi 5.6.1891 | 18910605-243S | homophonic substitution: A=w E=x I=0/o O=y/i U=z C=7 L=9 M=3(?) N=4 Q=8 S=1 V=5/6(?) Z=2(?), B G P R T in clear (reading partly uncertain) | [Vendredi 5.6.1891 - 18910605-243S.md](<Vendredi 5.6.1891 - 18910605-243S.md>) |
+| 22 | Vendredi 30.10.1891 | 18911030-COCO | Caesar +15 on the 25-letter alphabet without W (A→p, B→q ... J→z, K→a ... Z→o); decrypt = cipher − 15 (reading partly uncertain) | [Vendredi 30.10.1891 - 18911030-COCO.md](<Vendredi 30.10.1891 - 18911030-COCO.md>) |
+| 23 | Samedi 5.8.1893 | 18930805-DOS | Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2 | [Samedi 5.8.1893 - 18930805-DOS.md](<Samedi 5.8.1893 - 18930805-DOS.md>) |
+| 24 | Vendredi 13.10.1893 | 18931013-JT | Atbash on the 26-letter alphabet (A↔Z, B↔Y ... M↔N) | [Vendredi 13.10.1893 - 18931013-JT.md](<Vendredi 13.10.1893 - 18931013-JT.md>) |
+| 25 | Lundi 3.9.1894 | 18940903-GO | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<Lundi 3.9.1894 - 18940903-GO.md>) |
+| 26 | Lundi 22.6.1896 | 18960622-Iy | vowels A E I O U = 1 2 3 4 5, consonants in clear | [Lundi 22.6.1896 - 18960622-Iy.md](<Lundi 22.6.1896 - 18960622-Iy.md>) |
+| 27 | Mercredi 9.9.1896 | 18960909-57E | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<Mercredi 9.9.1896 - 18960909-57E.md>) |
+| 28 | Dimanche 4.10.1896 | 18961004-LL | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<Dimanche 4.10.1896 - 18961004-LL.md>) |
+| 29 | Mardi 2.10.1900 | 19001002-ABM | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<Mardi 2.10.1900 - 19001002-ABM.md>) |
