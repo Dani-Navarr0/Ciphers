@@ -1,6 +1,6 @@
 # Dimanche 6.2.1876 — 18760206-bonjour
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18760206-bonjour](images/18760206-bonjour.jpg)
 

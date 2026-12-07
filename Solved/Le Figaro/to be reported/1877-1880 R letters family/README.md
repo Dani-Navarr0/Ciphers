@@ -12,6 +12,6 @@ Unread cipher letters: e (1877 and 1880), y (1877), and r in the 1877 ad (r = D 
 
 | # | Date | Reference | Key | File |
 |---|---|---|---|---|
-| 1 | Jeudi 8.11.1877 | 18771108-R | R key with P = k and x = G (reading partly uncertain) | [Jeudi 8.11.1877 - 18771108-R.md](<Jeudi 8.11.1877 - 18771108-R.md>) |
+| 1 | Jeudi 8.11.1877 | 18771108-R | R letters key, 1877 variant: P = k, x = G; cipher letters e, r, y unread (reading partly uncertain) | [Jeudi 8.11.1877 - 18771108-R.md](<Jeudi 8.11.1877 - 18771108-R.md>) |
 | 2 | Jeudi 14.8.1879 | 18790814-R | R key with P = j, x = X, r = D | [Jeudi 14.8.1879 - 18790814-R.md](<Jeudi 14.8.1879 - 18790814-R.md>) |
 | 3 | Vendredi 5.11.1880 | 18801105-R | R key with r = D (reading partly uncertain) | [Vendredi 5.11.1880 - 18801105-R.md](<Vendredi 5.11.1880 - 18801105-R.md>) |

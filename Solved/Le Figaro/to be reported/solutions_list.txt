@@ -1,5 +1,7 @@
+18760206-bonjour - "Bonjour. Lundi fenêt[re]. Mardi lire (?) F. (?) Tu e[s] ma vi[e], je baise t. tê. (?) charm[...] (?)." - A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain)
+18760213-bonjour - "Bonjour. Écr[is] vite à p. ami. Baisers partout (?). Je t'a[ime] toujour[s] ?m38m?." - A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain)
 18770621-LABUNOW - "Labunow. Posyłam mojej najdroższej żoneczce i dzieciulom (?) po gorącym buziaku. Listów wysłałem do Ciebie sześć. — Mageroliputy." - Reciprocal letter pairs M-A G-E R-O L-I P-U T-Y (key word = the signature MA-GE-RO-LI-PU-TY), other letters unchanged
-18771108-R - "R. 4. — Bonnes nouvelles. Voyage avec ?U?ES??TVENA?S? Portugal." - R key with P = k and x = G (reading partly uncertain)
+18771108-R - "R. 4. Bonnes nouvelles. Voyage avec ?…? Portugal." - R letters key, 1877 variant: P = k, x = G; cipher letters e, r, y unread (reading partly uncertain)
 18780201-VESPER - "Vesper. 3 déçu buff[et] (?). Reviens de suite, c'est la fin." - Digits 1-9 = L A N D R E C I S (keyword LANDRECIES, the town in the Nord). All other letters are in clear.
 18780223-KY - "K. Y. Amou[r] (?). Samedi, Pal[ais-]Roy[al], gal[erie] vitr[ée], ven[ez] si v[ous] m'a[imez], 4 h[eures]." - A=4, D=0, E=6, I=2, M=8, O=3, U=5 (?). All other letters (P L R Y G V T S) are in clear. (reading partly uncertain)
 18780525-SALAM - "Salam ! Hier, le rayon ; to-day, abs(c)ence ! Tenebrosity ! Whe[re] ar[e] 70 (?) ? Answ[er] imme[diate]ly, I will [send] news frequently." - Each enciphered word written backwards (hier -> Reih, d'étoile -> elioté'd); no substitution (reading partly uncertain)

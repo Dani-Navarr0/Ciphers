@@ -14,9 +14,9 @@ R. 4. Uml, lvclm, bfvn, nvcf, mdsxvsf, vt, Bevc, rygf, vlsy, ckmagbxsn.
 
 ## Solution
 
-**Cipher method:** Simple substitution of letters by letters (mixed alphabet, no rule found). The letters run on across the printed groups. One key serves all three ads, with two differences.
+**Cipher method:** Simple substitution of letters by letters (R letters mixed alphabet). The comma-separated groups are not word breaks; the letters run on. Capitals are ordinary cipher letters.
 
-**Key:** R key with P = k and x = G
+**Key:** R letters key, 1877 variant: P = k, x = G; cipher letters e, r, y unread
 
 | Plain | A | B | C | D | E | G | H | I | L | M | N | O | P | R | S | T | U | V | X | Y |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,16 +30,20 @@ Unread cipher letters: e (1877 and 1880), y (1877), and r in the 1877 ad (r = D 
 
 **Plaintext (French)**
 
-> R. 4. — Bonnes nouvelles. Voyage avec ?U?ES??TVENA?S? Portugal.
+> R. 4. Bonnes nouvelles. Voyage avec ?…? Portugal.
 
 **English translation**
 
-> R. 4. — Good news. Journey with [unread passage] Portugal.
+> R. 4. Good news. Journey with [unread passage] Portugal.
 
 **Notes**
 
-- Read: BONNES NOUVELLES VOYAGE AVEC ... PORTUGAL. The passage Bevc rygf vlsy (U?ES??TVENA?S) holds the unread cipher letters e, r, y. An exhaustive fill of e/r/y gave no convincing words (e.g. UNE SOIT VENAIS).
-- P is k here, but j in 1879. x is G (VOYAGE, PORTUGAL), but X in 1879.
-- The capital B of Bevc is the letter b (= U), and the capital U of Uml is u (= B).
+- Read: BONNES NOUVELLES, VOYAGE AVEC ... PORTUGAL. The unread passage is Bevc rygf vlsy (+ the c of ckmagbxsn) = U e E S r y T V E N A y S. e, r and y are the only cipher letters of the ad not fixed by a solved word.
+- Search 1: I filled e, r and y with all 26 letters each (17,576 keys) and ranked the results by word segmentation with the CCT French list (90,731 words, frequency-ranked) and by 5-gram score. The best are UNE SOIT VENAIS, UNE SAIT VENAIS and UNE SUIT VENAIS PORTUGAL. All of them need y = I, although i is already the cipher for I, and none makes sense.
+- Search 2: the capital B also free (in case of a misread capital), and e, r, y allowed to be nulls (about 531,000 combinations). Best: QUE SOIT VENAIS, TRES DIT VENAIS, LES DIT VENAIS. No convincing text.
+- Search 3: t also free, because t = C rests only on AVEC (about 457,000 combinations). Best: AVEZ UNE SOIT VENAIS, A VECU DE SOIT VENAIS. No convincing text. With r = D, as in the 1879-1880 ads, the passage gives U?ES D?T VENA?S, which reads as nothing either.
+- f = V is certain in this ad (nouVelles, les Voyage), so the passage really contains ...T V E N A..., i.e. a word ending in T followed by VENA?.
+- I checked the scan at 3x zoom: Bevc, rygf, vlsy and ckmagbxsn are printed as transcribed. The capital B and U are ordinary cipher letters (U = B in BON).
+- P is k here but j in 1879, and x is G here but X in 1879 (unchanged from the family entry).
 
 Solved by Daniel Navarro (dnl) - 07/12/2026
