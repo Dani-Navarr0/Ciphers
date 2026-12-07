@@ -1,0 +1,112 @@
+[run 1] Jane: 0 unsolved
+  18860906-Jane          Jane           solved   accepted  mech=confirmed skep=confirmed
+  18860908-Jane          Jane           solved   accepted  mech=confirmed skep=confirmed
+[run 1] LC15: 6 unsolved
+  18790809-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18790917-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18790924-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18791007-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18791015-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18791021-LC15          L. C. 15       partial  rejected  mech=confirmed skep=doubtful
+  18800828-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18800905-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18800912-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18800919-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18800926-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18801003-LC15          L. C. 15       solved   accepted  mech=confirmed skep=confirmed
+  18801010-LC15          L. C. 15       partial  rejected  mech=confirmed skep=doubtful
+  18801019-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18801026-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+  18810424-LC15          L. C. 15       partial  accepted  mech=confirmed skep=confirmed
+[run 1] NDJ: 1 unsolved
+  18790603-NDJ           N. D. J.       partial  accepted  mech=confirmed skep=confirmed
+  18790606-NDJ           N. D. J.       partial  accepted  mech=confirmed skep=confirmed
+  18800322               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18810414               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18810424               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18820211               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18820405               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18820407-2             N. D. J.       partial  accepted  mech=confirmed skep=confirmed
+  18820415               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18820812               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+  18830327               N. D. J.       partial  accepted  mech=confirmed skep=confirmed
+  18831115               N. D. J.       solved   accepted  mech=confirmed skep=confirmed
+[run 1] R1879: 1 unsolved
+  18790130               R              solved   accepted  mech=confirmed skep=confirmed
+  18790213               R              solved   accepted  mech=confirmed skep=confirmed
+  18790304               R              solved   accepted  mech=confirmed skep=confirmed
+  18790311a              R              solved   accepted  mech=confirmed skep=confirmed
+  18790313               R              solved   accepted  mech=confirmed skep=confirmed
+  18790320               R              solved   accepted  mech=confirmed skep=confirmed
+  18790328               R              solved   accepted  mech=confirmed skep=confirmed
+  18790406               R              solved   accepted  mech=confirmed skep=confirmed
+  18790424               R              solved   accepted  mech=confirmed skep=confirmed
+  18790502               R              solved   accepted  mech=confirmed skep=confirmed
+  18790516               R              solved   accepted  mech=confirmed skep=confirmed
+  18790625               R              solved   accepted  mech=confirmed skep=confirmed
+  18790727               R              solved   accepted  mech=confirmed skep=confirmed
+  18790812-SigneR        R              solved   accepted  mech=confirmed skep=confirmed
+  18790829-SigneR        R              solved   accepted  mech=confirmed skep=confirmed
+  18791005-SigneR        R              solved   accepted  mech=confirmed skep=confirmed
+  18790123-11            R              partial  accepted  mech=confirmed skep=confirmed
+  18790227-9             R              partial  accepted  mech=confirmed skep=confirmed
+  18790306               R              partial  accepted  mech=confirmed skep=confirmed
+[run 1] digits-1887: 11 unsolved
+[run 1] letters-1876-1881: 5 unsolved
+  18790915-OR            Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18801125-7             Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18811016-J             Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18770621-LABUNOW       Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18771108-R             R              partial  accepted  mech=confirmed skep=confirmed
+  18790814-R             R              solved   accepted  mech=confirmed skep=confirmed
+  18801105-R             R              solved   accepted  mech=confirmed skep=confirmed
+  18810701-ANONYME       ANONYME        solved   accepted  mech=confirmed skep=confirmed
+[run 1] letters-1882-1885: 9 unsolved
+  18820402               Alice          solved   accepted  mech=confirmed skep=confirmed
+  18820407-G             Alice          solved   accepted  mech=confirmed skep=confirmed
+  18820406               Simple keys    partial  accepted  mech=confirmed skep=confirmed
+  18820413               Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18820418               Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18840520-AZ15          Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18840806-ArH           Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18830725               Simple keys    partial  accepted  mech=confirmed skep=confirmed
+[run 1] reversed: 2 unsolved
+  18780525-SALAM         SALAM          solved   accepted  mech=confirmed skep=confirmed
+  18780611-SALAM         SALAM          partial  rejected  mech=confirmed skep=doubtful
+  18780628-SALAM         SALAM          partial  accepted  mech=confirmed skep=confirmed
+  19001002-ABM           Simple keys    partial  accepted  mech=confirmed skep=confirmed
+[run 1] vowel-digits-1876: 13 unsolved
+  18780201-VESPER        Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18780223-KY            Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18760206-bonjour       Bonjour        partial  accepted  mech=confirmed skep=confirmed
+  18760213-bonjour       Bonjour        partial  accepted  mech=confirmed skep=confirmed
+[run 2] LC15-late: 6 unsolved
+  18801010-LC15          L. C. 15       solved   pending   mech=confirmed skep=-
+  18791021-LC15          L. C. 15       partial  pending   mech=confirmed skep=-
+[run 2] digits-1878: 2 unsolved
+  18780928-MDG           M. D. G.       solved   pending   mech=- skep=-
+  18781109-MDG           M. D. G.       solved   pending   mech=- skep=-
+  18790510-GDM           M. D. G.       partial  pending   mech=- skep=-
+  18780608-GPM           M. D. G.       solved   pending   mech=- skep=-
+  18780707-GDMP          M. D. G.       solved   pending   mech=- skep=-
+  18781214               Gand           solved   pending   mech=confirmed skep=-
+  18781227               Gand           solved   pending   mech=confirmed skep=-
+  18790115               Gand           solved   pending   mech=confirmed skep=-
+[run 2] family-leftovers: 4 unsolved
+  18800229               Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18771108-R             R letters      partial  accepted  mech=confirmed skep=confirmed
+[run 2] mixed-1876-1886: 6 unsolved
+  18810607-8             One writer     solved   accepted  mech=confirmed skep=confirmed
+  18810517               One writer     partial  accepted  mech=confirmed skep=confirmed
+  18860127-U             One writer     partial  rejected  mech=confirmed skep=doubtful
+  18850115-LEON          Louis          solved   accepted  mech=confirmed skep=confirmed
+  18841009-K4            Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18840407-K2K           Simple keys    partial  accepted  mech=confirmed skep=confirmed
+  18810818               Simple keys    solved   accepted  mech=confirmed skep=confirmed
+  18810618-83            Simple keys    solved   accepted  mech=confirmed skep=confirmed
+[run 2] number-words: 11 unsolved
+  18980917               2 (1898)       solved   accepted  mech=confirmed skep=confirmed
+  18990223               2 (1898)       solved   accepted  mech=confirmed skep=confirmed
+  18750923-5             Souci          partial  accepted  mech=confirmed skep=confirmed
+  18750826-Souci         Souci          partial  accepted  mech=confirmed skep=confirmed
+accepted 82, pending 10, rejected 2, families 15; running agents: solve:P5P5, solve:letters-1889-1893, verify-mech:digits-1878:M. D. G., verify-skeptic:LC15-late:L. C. 15, verify-skeptic:digits-1878:Gand, verify-skeptic:digits-1878:M. D. G.

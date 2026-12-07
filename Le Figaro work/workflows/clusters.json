@@ -1,0 +1,584 @@
+{
+ "run 1": [
+  {
+   "name": "R1879",
+   "refs": [
+    "18790123-11",
+    "18790130",
+    "18790213",
+    "18790227-9",
+    "18790304",
+    "18790306",
+    "18790311a",
+    "18790313",
+    "18790320",
+    "18790328",
+    "18790406",
+    "18790424",
+    "18790502",
+    "18790516",
+    "18790625",
+    "18790727",
+    "18790812-SigneR",
+    "18790829-SigneR",
+    "18791005-SigneR",
+    "18781126"
+   ],
+   "hint": "Digits only, word breaks kept, signed R., French towns in clear (Caen, Cherbourg, Le Mans, Tours, Lille); '1000' may be clear ('1000 baisers'). It looks like a straddling-checkerboard-style code: single digits plus 0-prefixed pairs (maybe also 00x). Found: 9108709 = ECRIS (9=E 1=C 08=R 7=I 09=S); 910870837 = ECRIRAI (3=A); 370499 = AIMEE (04=M); 089103304909 = RECLAMES (03=L). The 11 22 44 66 55 88 99 77 runs at the start of some ads may be a heading/date code. 18781126 (a long unbroken digit string, 1878) may or may not belong."
+  },
+  {
+   "name": "LC15",
+   "refs": [
+    "18790809-LC15",
+    "18790917-LC15",
+    "18790924-LC15",
+    "18791007-LC15",
+    "18791015-LC15",
+    "18791021-LC15",
+    "18800828-LC15",
+    "18800905-LC15",
+    "18800912-LC15",
+    "18800919-LC15",
+    "18800926-LC15",
+    "18801003-LC15",
+    "18801010-LC15",
+    "18801019-LC15",
+    "18801026-LC15",
+    "18810424-LC15",
+    "18810816-LC15",
+    "18810830-LC15",
+    "18810918-LC15",
+    "18810928-LC15",
+    "18811018-LC15",
+    "18820702-LC15"
+   ],
+   "hint": "Heading 'L. C. 15.' (one reads 'L. G. 15'), 1879-1882. 1879-1881 texts are digits + lower-case letters with no spaces, with recurring endings (...93pt6m, ...5sys, s7mg93pt6m, 2m99): probably a substitution in which some letters become digits (compare the solved L. R. G. family 1879-1882: ten frequent letters -> digits, others unchanged, no spaces; and the B. family). Solve jointly. The 1881-1882 ads (e.g. 'r i a n v m g i t m r v 4 w 3 t r t i u i k; a o', 'Tigik? etmrec2peivghwia', 'w2o7l4t9b8eiv9otw4pasdde7btnte9vo') look different: maybe another key, or transposition/reversal on top."
+  },
+  {
+   "name": "reversed",
+   "refs": [
+    "18780525-SALAM",
+    "18780611-SALAM",
+    "18780628-SALAM",
+    "19001002-ABM",
+    "18820304-ABM",
+    "18830830-ABM"
+   ],
+   "hint": "SALAM 1878: words written backwards, mixed with clear words and some English: 'Reih el!' (hier le?), 'noyar' = rayon, 'ecnecsba' = absence (misspelt), 'Xuey' = yeux, 'tse'c' = c'est, 'etted' = dette, 'elioté'd' = d'étoile, 'orbénet' = ténèbres?. 19001002-ABM: reversed words too ('eur' = rue, 'etterol', 'serttel' = lettres, 'trofenarf'). 18820304-ABM '3an1821d10x42172u6329' and 18830830-ABM 'n4r1umea18s8n861a61803y' share the heading A B M: check whether they are reversed text with digits for some letters (try known family keys, vowel-digit schemes, then reversal)."
+  },
+  {
+   "name": "letters-1876-1881",
+   "refs": [
+    "18790915-OR",
+    "18801125-7",
+    "18760305-V",
+    "18770621-LABUNOW",
+    "18771108-R",
+    "18790814-R",
+    "18801105-R",
+    "18800722-FILS",
+    "18801016-J",
+    "18810701-ANONYME",
+    "18810523",
+    "18811007",
+    "18811016-J"
+   ],
+   "hint": "Letter ciphers in single ads (some with word breaks). A dictionary screen found: 18790915-OR = Caesar -9 on the 25-letter alphabet without W (Fyec=VOUS, myedn=DOUTE, jzbnc=APRES, xyec=NOUS, zyeb=POUR, mnbxrnbn=DERNIERE) — finish it. 18801125-7 = Atbash on the 25-letter alphabet without W (julgu=PENSE, nelvq=LUNDI, zttuxf=AFFECT...) — finish it. The three 'R.' ads (18771108-R 'R. 4.', 18790814-R 'R, 2,', 18801105-R 'R. 3, 8, 9,') may be one writer: the number after R may be a key/shift; try Caesar/Vigenère/Beaufort on 26 and 25 letters. Screen the others with Caesar, Atbash, affine, short Vigenere/Beaufort (keys up to 4-5, 25/26 letters), keyword alphabets, and substitution only when there is enough text."
+  },
+  {
+   "name": "NDJ",
+   "refs": [
+    "18790603-NDJ",
+    "18790606-NDJ",
+    "18800229",
+    "18800322",
+    "18810414",
+    "18810424",
+    "18820211",
+    "18820405",
+    "18820407-2",
+    "18820415",
+    "18820812",
+    "18830327",
+    "18831115"
+   ],
+   "hint": "1879-1883 ads written with digits plus a few letters (n, j, d, sometimes o, h, e, v, s, z), word breaks and commas/apostrophes kept: '19n5j' recurs (signature?), 'dn78', 'dn075', 'n' alone, \"2'n\", '0861', '8, 19062'. Probably one writer and one key: a substitution where most letters are digits (compare the solved B. family: L M N R S A E I O U -> 1-0, and L. R. G.). Solve jointly as a simple substitution of symbols with word breaks (French); 18800229 ('2v1h 5031, 98d9 s80 z80v1dh, ... T7jj') may be a variant."
+  },
+  {
+   "name": "Jane",
+   "refs": [
+    "18860906-Jane",
+    "18860908-Jane"
+   ],
+   "hint": "Two long ads signed Jane, Sept 1886, written in numbers 1-74: in 18860908 spaces separate words and dots separate letters, in 18860906 dashes separate words. A screen with numbers = alphabet position, A=0 (A=0 B=1 ... Z=25) read MON COEUR LES LES MON HOTEL, so it is likely position-from-0 with extra homophones above 25 (e.g. n+26? n+k?). Find the exact rule for the large numbers, decrypt both ads fully (French or English), check the scans."
+  },
+  {
+   "name": "vowel-digits-1876",
+   "refs": [
+    "18760206-bonjour",
+    "18760213-bonjour",
+    "18760706-2S",
+    "18760905-2S",
+    "18760915-2S",
+    "18761006-2S",
+    "18761007-2S",
+    "18761205-24J",
+    "18761220-24J",
+    "18770105-24J",
+    "18770110-24J",
+    "18770610-MA",
+    "18770620-MA",
+    "18770826-MA",
+    "18780418-MA",
+    "18780223-KY",
+    "18780201-VESPER"
+   ],
+   "hint": "1876-1878 ads, mostly clear abbreviated French with a few enciphered words mixing letters and digits 1-5 (vowels as digits?) and maybe shifted consonants: '613b2ab elac454', 'e4slno2sns2', 'Vezslel21', 'i21214vl354', 'Ll2epbl3p e213a2 el2 sn2 cglps Begn', 'dp egece3 a2gee3s4e', 'be3ps3', 'Uege pl3e4e4e l Al3n2ger', 'Epa2ge Ulge3r et E4lpa2er', 'Erue3l3p', 'Ra2 Rln2de n2g', 'Uhoe2 gt3ge2 oc2', 'Tlc2e2', 'gc2 e2oa3e2e2g', 'lngc2chc2', 'L5n83 92n2c. M1a83 13a2'. Groups by heading: 2 S./PAA, 24 J./13 O, MA/19 F, bonjour, K. Y., VESPER — possibly one writer with one key, possibly several. Compare the solved 222 and Lili families (vowels -> 1-5, consonants shifted by one). Solve jointly where keys agree; use the clear context as cribs (place names, days, 'lettre', 'demain')."
+  },
+  {
+   "name": "digits-1887",
+   "refs": [
+    "18870814",
+    "18870821",
+    "18870904",
+    "18870912",
+    "18870920",
+    "18880809",
+    "18880817",
+    "18880824",
+    "18880901",
+    "18880914",
+    "18880921"
+   ],
+   "hint": "1887-1888 ads written only in digits (one has 'g'), word breaks kept; '62761' ends many ads (signature or a word like 'adieu'?), '68201', '61', '08', '16', '6402', '632267' recur. With 10 digits, either several letters share a digit (lossy, needs word/n-gram decoding) or there are digit pairs (checkerboard-like, compare the 1879 'R' ads where 9=E 1=C 3=A 7=I and 08=R 09=S 04=M 03=L). Try both; solve jointly."
+  },
+  {
+   "name": "letters-1882-1885",
+   "refs": [
+    "18820402",
+    "18820407-G",
+    "18820406",
+    "18820413",
+    "18820418",
+    "18821023",
+    "18821030",
+    "18830226",
+    "18830304-X",
+    "18830720-GIVE",
+    "18830725",
+    "18840417",
+    "18840520-AZ15",
+    "18840806-ArH",
+    "18860415-ArH",
+    "18850716-KSV",
+    "18850718-12"
+   ],
+   "hint": "Letter ciphers 1882-1885. 18820402 and 18820407-G (both signed 'Anbie', word breaks and accents kept: 'macame' = madame?, 'cemaoce' = demande?) look like a partial/involutory letter swap — solve them jointly. 18821023, 18821030, 18830226, 18830304-X look like one writer (letters only, word breaks): solve jointly. 18840806-ArH: Caesar -1 gives 'bmmfs' = ALLER; check 'gpvx', 'nfsdsf' and the second ArH ad 18860415-ArH. 18830725 says 'Alberti' (Alberti disk / polyalphabetic hint). 18830720-GIVE is in 5-letter groups. Screen all with Caesar/Atbash/affine/short Vigenere-Beaufort on 26 and 25 letters, then substitution where there is enough text."
+  },
+  {
+   "name": "number-words",
+   "refs": [
+    "18750826-Souci",
+    "18750923-5",
+    "18761114-DEFG",
+    "18770412-OPQ",
+    "18771006-OPQ",
+    "18771009-OPQ",
+    "18790819-CHARLES",
+    "18800807-7",
+    "18821010-LINETTE",
+    "18930317-EG",
+    "18980917",
+    "18990223",
+    "19000625-2",
+    "19000715",
+    "18911202-21"
+   ],
+   "hint": "Words written as numbers: dots or commas join the letters of a word, dashes/spaces/colons separate words. 18750826-Souci and 18750923-5 share number words (24.3.9.1, 5.3.7) — one key. OPQ x3 one key. 18980917 and 18990223 use colons between words like the solved '2 family 1898' (A=2 ... Z=27) but probably another shift; 19000625-2 and 19000715 similar (7 is most frequent = E?). Also try the Jane rule (position from A=0 with vowel homophones by tens). Try alphabet position + k (26 and 25 letters, forward and backward) first, then simple substitution of numbers with word breaks (joint where keys agree)."
+  },
+  {
+   "name": "mixed-1876-1886",
+   "refs": [
+    "18760902-Jean",
+    "18800910-F5",
+    "18810409-Favte",
+    "18810517",
+    "18810607-8",
+    "18810618-83",
+    "18810818",
+    "18821026",
+    "18830607",
+    "18840407-K2K",
+    "18841009-K4",
+    "18850115-LEON",
+    "18860127-U",
+    "18860323-JUIN"
+   ],
+   "hint": "Single ads mixing digits and letters. 18810607-8 and 18860127-U probably use the solved 'One writer' key (A=7 B=1 C=3 D=4 E=6 F=2 G=a H=m I=5 J=n K=d L=0 M=8 N=c O=r P=b Q=s R=e S=t T=f U=p V=j W=h X=l Y=g Z=k; 1881-1882 ads use an early variant where a few symbols differ): 18810607-8 begins 4 6 c f 5 t f 2 e 5 4 7 G = DENTIST FRIDAY; 18860127-U has 6tf = EST, sp6 = QUE. 18760902-Jean states 'replace acute accent by f, grave by a'. 18840407-K2K and 18841009-K4 share the heading K. Try known family keys (incl. today's), vowel-digit schemes, then substitution."
+  },
+  {
+   "name": "P5P5",
+   "refs": [
+    "18761014-R",
+    "18761015-P",
+    "18761104-P",
+    "18761202-P5P5"
+   ],
+   "hint": "1876 ads headed 'R 5p5' / 'P 5p5' / 'P 5P5' (the first two are almost identical texts), letters + digits with word breaks: '1f6o3 v5pl4fa g8l1 eg81z3g3 p 85g 91nfi3co5o ... 1l2 p1u1o53o'. One key for all four; solve jointly as a substitution of symbols with word breaks (French)."
+  },
+  {
+   "name": "digits-1878",
+   "refs": [
+    "18780608-GPM",
+    "18780707-GDMP",
+    "18780928-MDG",
+    "18781109-MDG",
+    "18790510-GDM",
+    "18781214",
+    "18781227",
+    "18790115",
+    "18790724-DIA",
+    "18790730-DIA"
+   ],
+   "hint": "1878-1879 digit ads. M. D. G. / G. D. M. / G. P. M. / G. D. M. P.: digit words with breaks, '10' very frequent as a word, '110', '510', '30' (maybe a prefix code with 0 as SUFFIX, mirror of the 1879 R code). Signed 8471/4718/7184 ads (18781214, 18781227, 18790115) relate to the solved 47 family (key A=4 D=3 I=8 L=5 M=1 O=2 R=0 S=7 U=9 B=6) but are digits only. DIA ads use digits with ':' between groups. Test the 1879 R prefix code, its mirror (suffix 0), numbers-as-positions, and the 47 key."
+  },
+  {
+   "name": "letters-1889-1893",
+   "refs": [
+    "18900619-GEO",
+    "18900727-KET",
+    "18911030-COCO",
+    "18920908-43",
+    "18921103-Marion",
+    "18921216-Violette",
+    "18930608-EVA",
+    "18930610-Mimi",
+    "18930805-DOS",
+    "18930913-TRE",
+    "18930919-TRE",
+    "18931013-JT",
+    "18931030-JS",
+    "18900130-F21"
+   ],
+   "hint": "Letter ciphers 1890-1893. 18921103-Marion ('Korqtivg quiwort Pôle Nord nkdiq') and 18921216-Violette ('Tivg ce soir qwort au POLE NORD') share 'tivg' and 'qwort'/'quiwort' — probably one key (progressive or periodic?). 18930610-Mimi 'Kv givg ...' also has 'givg'. TRE x2 one writer. Screen with Caesar/Atbash/affine/Vigenere-Beaufort/progressive shifts on 26 and 25 letters, the solved Vigenère keys CEAD/CD of the V. E. 3 and 25 families, and keyword alphabets."
+  },
+  {
+   "name": "letters-1894-1900",
+   "refs": [
+    "18940706-NE",
+    "18950803-NE",
+    "18940903-GO",
+    "18951003-LF37",
+    "18960804-EC",
+    "18960909-57E",
+    "18961004-LL",
+    "18980512",
+    "18980903-FFCC",
+    "18980929-F",
+    "18981031-19",
+    "18990701-P",
+    "18960910-CRAD",
+    "18940611-I",
+    "18991007-DM",
+    "18991024-DM"
+   ],
+   "hint": "Letter ciphers 1894-1900 (mostly short enciphered words inside clear ads). NE x2 are 3-letter groups. 18960910-CRAD is long (groups preceded by numbers 1-34: maybe Vigenere/shift keyed by the number). DM x2 one writer. Screen with Caesar/Atbash/affine/Vigenere-Beaufort (25/26), keyed by the numbers where given; the solved 25 family (1894) used Vigenère CD without W."
+  },
+  {
+   "name": "mixed-1887-1900",
+   "refs": [
+    "18870726-4",
+    "18891022-JLX",
+    "18891023-PO",
+    "18900709-Po",
+    "18900724-Z",
+    "18910127-9",
+    "18910210-Fy",
+    "18910605-243S",
+    "18960509-AVZ",
+    "18960523-AVZ",
+    "18960613-AVZ",
+    "18960622-Iy",
+    "18961119-Irma",
+    "18930530-Chav",
+    "18930602-Chav",
+    "18930606-Chav",
+    "18990804-TiteLive",
+    "18990922-TITELIVE"
+   ],
+   "hint": "Ads mixing digits and letters 1887-1900. PO x2 one writer, AVZ x3 one writer, Chav x3 one writer (with ^m superscripts), TITE LIVE x2. 18910605-243S is long (~150 symbols) with clear abbreviations mixed in. Try known family keys (One writer, 47, Louis, MI, 222, Lili, B., L. R. G., and today's), vowel-digit schemes, then joint substitution."
+  },
+  {
+   "name": "transposition",
+   "refs": [
+    "18810729-TELLY",
+    "18930908-Mm",
+    "18930918-Mm",
+    "18960918-23",
+    "18940826",
+    "18750617-fleur"
+   ],
+   "hint": "Letter strings whose letter frequencies look like French (lots of e, i, a, r, s, t) — possibly transpositions: 18810729-TELLY (68 letters), 18930918-Mm 'Miappmoimrittjverrtuavdmoarje', 18960918-23 'rsatilmpe utnkinqaulelmpeonat', 18940826 'E.e.t.ugeen2scenevcfsunoerueuinarey'. 18930908-Mm 'Prvissnqorwgaettunijavxojkvdppr' may be substitution. Try rail fence, columnar (small widths), route, reversal, and letter-frequency tests first."
+  }
+ ],
+ "run 2": [
+  {
+   "name": "LC15-late",
+   "refs": [
+    "18791021-LC15",
+    "18801010-LC15",
+    "18810816-LC15",
+    "18810830-LC15",
+    "18810918-LC15",
+    "18810928-LC15",
+    "18811018-LC15",
+    "18820702-LC15"
+   ],
+   "hint": "The 1879-1881 L. C. 15 ads are SOLVED (key in the brief; 14 ads now in Solved\\Le Figaro\\to be reported\\1879-1881 L. C. 15 family\\, read their reports for the writers' vocabulary: T'ADORE, VAIS BIEN, RECU LETTRE, V. B. M. B., MIL BAIS, REV PAR). 18791021 ('Tgh2myt690d70012mh675mn5370s7mg ys') and 18801010 ('6m58365ssy32ro5ioyss9mgp93p9iu') read only partly with that key and were judged doubtful: improve them (check the scans, printer errors, abbreviations). The six ads of Aug 1881 - Jul 1882 use other symbols: 'r i a n v m g i t m r v 4 w 3 t r t i u i k; a o', 'Tigik? etmrec2peivghwia; ac9vo', 'Ont pn; zsq8eear9e25dw2?6ndtmeeivao', 'unpnz; tnzgitrianv? antdeivead4tao', 'w2o7l4t9b8eiv9otw4pasdde7btnte9vo', '5uadliutdtync8wyremdwytwia6ivste3w3t'. The groups 'eiv', 'tdeivea', 'eivao', 'eiv9o' recur. Same couple, so expect the same kind of message: try a new substitution key solved jointly, the old key plus reversal or a shift, transposition (rail fence, columnar) of the old-key plaintext, or a new key on reversed text."
+  },
+  {
+   "name": "family-leftovers",
+   "refs": [
+    "18780611-SALAM",
+    "18800229",
+    "18781126",
+    "18820304-ABM",
+    "18830830-ABM",
+    "18771108-R"
+   ],
+   "hint": "Ads close to solved families. 18780611-SALAM: same writer as the two SALAM ads (words reversed; Xuey = yeux) but its other tokens ('d. cœ. s. l. mei. q. émot reibe. cherc. cerb. mal!') are abbreviations; maybe some are reversed, some clear — read what can be justified. 18800229 ('2v1h 5031, 98d9 s80 z80v1dh, s5 i71, 5 zv10989. T7jj.') may be a variant of the N. D. J. polyphonic key (1=E/V 2=L/T 3=N/H 4=C 5=I 6=U/F 7=D/P 8=O/J 9=B/Q 0=R n=A d=M j=S) with extra letters (v h s z i T). 18781126 is a long unbroken digit string of Nov 1878 ('04509130010829582173216164029320261032818104590 2.') — test the 1879 R prefix code (0 escape digit) with all segmentations. 18820304-ABM '3an1821d10x42172u6329' and 18830830-ABM 'n4r1umea18s8n861a61803y' share the heading of the solved reversed-word ad 19001002-ABM (rue N.-D.-de-Lorette) — try reversal combined with digit keys (alphabet positions 1-26 with ambiguous 1/2-digit splits, vowel digits). 18771108-R ('R. 4. Uml, lvclm, bfvn, nvcf, mdsxvsf, vt, Bevc, rygf, vlsy, ckmagbxsn.') reads with the R letters key except the passage 'Bevc rygf vlsy' (cipher letters e, r, y unknown): finish it."
+  },
+  {
+   "name": "number-words",
+   "refs": [
+    "18750826-Souci",
+    "18750923-5",
+    "18761114-DEFG",
+    "18770412-OPQ",
+    "18771006-OPQ",
+    "18771009-OPQ",
+    "18790819-CHARLES",
+    "18800807-7",
+    "18821010-LINETTE",
+    "18930317-EG",
+    "18980917",
+    "18990223",
+    "19000625-2",
+    "19000715",
+    "18911202-21"
+   ],
+   "hint": "Words written as numbers: dots or commas join the letters of a word, dashes/spaces/colons separate words. 18750826-Souci and 18750923-5 share number words (24.3.9.1, 5.3.7) — one key. OPQ x3 one key. 18980917 and 18990223 use colons between words like the solved '2 family 1898' (A=2 ... Z=27) but probably another shift; 19000625-2 and 19000715 similar (7 is most frequent = E?). Also try the Jane rule (position from A=0 with vowel homophones by tens). Try alphabet position + k (26 and 25 letters, forward and backward) first, then simple substitution of numbers with word breaks (joint where keys agree)."
+  },
+  {
+   "name": "mixed-1876-1886",
+   "refs": [
+    "18760902-Jean",
+    "18800910-F5",
+    "18810409-Favte",
+    "18810517",
+    "18810607-8",
+    "18810618-83",
+    "18810818",
+    "18821026",
+    "18830607",
+    "18840407-K2K",
+    "18841009-K4",
+    "18850115-LEON",
+    "18860127-U",
+    "18860323-JUIN"
+   ],
+   "hint": "Single ads mixing digits and letters. 18810607-8 and 18860127-U probably use the solved 'One writer' key (A=7 B=1 C=3 D=4 E=6 F=2 G=a H=m I=5 J=n K=d L=0 M=8 N=c O=r P=b Q=s R=e S=t T=f U=p V=j W=h X=l Y=g Z=k; 1881-1882 ads use an early variant where a few symbols differ): 18810607-8 begins 4 6 c f 5 t f 2 e 5 4 7 G = DENTIST FRIDAY; 18860127-U has 6tf = EST, sp6 = QUE. 18760902-Jean states 'replace acute accent by f, grave by a'. 18840407-K2K and 18841009-K4 share the heading K. Try known family keys (incl. today's), vowel-digit schemes, then substitution."
+  },
+  {
+   "name": "P5P5",
+   "refs": [
+    "18761014-R",
+    "18761015-P",
+    "18761104-P",
+    "18761202-P5P5"
+   ],
+   "hint": "1876 ads headed 'R 5p5' / 'P 5p5' / 'P 5P5' (the first two are almost identical texts), letters + digits with word breaks: '1f6o3 v5pl4fa g8l1 eg81z3g3 p 85g 91nfi3co5o ... 1l2 p1u1o53o'. One key for all four; solve jointly as a substitution of symbols with word breaks (French)."
+  },
+  {
+   "name": "digits-1878",
+   "refs": [
+    "18780608-GPM",
+    "18780707-GDMP",
+    "18780928-MDG",
+    "18781109-MDG",
+    "18790510-GDM",
+    "18781214",
+    "18781227",
+    "18790115",
+    "18790724-DIA",
+    "18790730-DIA"
+   ],
+   "hint": "1878-1879 digit ads. M. D. G. / G. D. M. / G. P. M. / G. D. M. P.: digit words with breaks, '10' very frequent as a word, '110', '510', '30' (maybe a prefix code with 0 as SUFFIX, mirror of the 1879 R code). Signed 8471/4718/7184 ads (18781214, 18781227, 18790115) relate to the solved 47 family (key A=4 D=3 I=8 L=5 M=1 O=2 R=0 S=7 U=9 B=6) but are digits only. DIA ads use digits with ':' between groups. Test the 1879 R prefix code, its mirror (suffix 0), numbers-as-positions, and the 47 key."
+  },
+  {
+   "name": "letters-1889-1893",
+   "refs": [
+    "18900619-GEO",
+    "18900727-KET",
+    "18911030-COCO",
+    "18920908-43",
+    "18921103-Marion",
+    "18921216-Violette",
+    "18930608-EVA",
+    "18930610-Mimi",
+    "18930805-DOS",
+    "18930913-TRE",
+    "18930919-TRE",
+    "18931013-JT",
+    "18931030-JS",
+    "18900130-F21"
+   ],
+   "hint": "Letter ciphers 1890-1893. 18921103-Marion ('Korqtivg quiwort Pôle Nord nkdiq') and 18921216-Violette ('Tivg ce soir qwort au POLE NORD') share 'tivg' and 'qwort'/'quiwort' — probably one key (progressive or periodic?). 18930610-Mimi 'Kv givg ...' also has 'givg'. TRE x2 one writer. Screen with Caesar/Atbash/affine/Vigenere-Beaufort/progressive shifts on 26 and 25 letters, the solved Vigenère keys CEAD/CD of the V. E. 3 and 25 families, and keyword alphabets."
+  },
+  {
+   "name": "letters-1894-1900",
+   "refs": [
+    "18940706-NE",
+    "18950803-NE",
+    "18940903-GO",
+    "18951003-LF37",
+    "18960804-EC",
+    "18960909-57E",
+    "18961004-LL",
+    "18980512",
+    "18980903-FFCC",
+    "18980929-F",
+    "18981031-19",
+    "18990701-P",
+    "18960910-CRAD",
+    "18940611-I",
+    "18991007-DM",
+    "18991024-DM"
+   ],
+   "hint": "Letter ciphers 1894-1900 (mostly short enciphered words inside clear ads). NE x2 are 3-letter groups. 18960910-CRAD is long (groups preceded by numbers 1-34: maybe Vigenere/shift keyed by the number). DM x2 one writer. Screen with Caesar/Atbash/affine/Vigenere-Beaufort (25/26), keyed by the numbers where given; the solved 25 family (1894) used Vigenère CD without W."
+  },
+  {
+   "name": "mixed-1887-1900",
+   "refs": [
+    "18870726-4",
+    "18891022-JLX",
+    "18891023-PO",
+    "18900709-Po",
+    "18900724-Z",
+    "18910127-9",
+    "18910210-Fy",
+    "18910605-243S",
+    "18960509-AVZ",
+    "18960523-AVZ",
+    "18960613-AVZ",
+    "18960622-Iy",
+    "18961119-Irma",
+    "18930530-Chav",
+    "18930602-Chav",
+    "18930606-Chav",
+    "18990804-TiteLive",
+    "18990922-TITELIVE"
+   ],
+   "hint": "Ads mixing digits and letters 1887-1900. PO x2 one writer, AVZ x3 one writer, Chav x3 one writer (with ^m superscripts), TITE LIVE x2. 18910605-243S is long (~150 symbols) with clear abbreviations mixed in. Try known family keys (One writer, 47, Louis, MI, 222, Lili, B., L. R. G., and today's), vowel-digit schemes, then joint substitution."
+  },
+  {
+   "name": "transposition",
+   "refs": [
+    "18810729-TELLY",
+    "18930908-Mm",
+    "18930918-Mm",
+    "18960918-23",
+    "18940826",
+    "18750617-fleur"
+   ],
+   "hint": "Letter strings whose letter frequencies look like French (lots of e, i, a, r, s, t) — possibly transpositions: 18810729-TELLY (68 letters), 18930918-Mm 'Miappmoimrittjverrtuavdmoarje', 18960918-23 'rsatilmpe utnkinqaulelmpeonat', 18940826 'E.e.t.ugeen2scenevcfsunoerueuinarey'. 18930908-Mm 'Prvissnqorwgaettunijavxojkvdppr' may be substitution. Try rail fence, columnar (small widths), route, reversal, and letter-frequency tests first."
+  },
+  {
+   "name": "letters-singles-left",
+   "refs": [
+    "18760305-V",
+    "18800722-FILS",
+    "18801016-J",
+    "18810523",
+    "18811007",
+    "18820406",
+    "18820413",
+    "18820418",
+    "18840417",
+    "18840520-AZ15",
+    "18850718-12"
+   ],
+   "hint": "Short letter ciphers left unread by a first pass. 18801016-J: 39 letters with word breaks, IoC 0.081 (monoalphabetic; v = E?). 18810523 'Bonic do. a visol liblinis. car sav. nin tsigat do.' has no e or u: maybe a vowel permutation. 18811007 has the repeated trigram ivq-ivq. (18820406, 18820413, 18820418, 18840520-AZ15 were solved meanwhile by letters-1882-1885.) Try Atbash-25, Caesar without W, the R letters mixed alphabet, vowel permutations, keyword alphabets, Vigenère CEAD/CD without W."
+  },
+  {
+   "name": "13-family",
+   "refs": [
+    "18940624-13",
+    "18970212-13",
+    "18970302-13",
+    "18970320-13",
+    "18970502-13",
+    "18970513-13",
+    "18970731-13",
+    "18980120-13",
+    "18980208-13",
+    "18980306-13",
+    "18980330-13",
+    "18980503-13",
+    "18980602-13",
+    "18980622-13",
+    "18980722-13",
+    "18980811-13",
+    "18980827-13",
+    "18981026-13",
+    "18990222-13",
+    "18990308-13",
+    "18990402-13",
+    "18990417-13",
+    "18990510-13",
+    "18990529-13",
+    "18990623-13",
+    "18990824-13",
+    "18990916-13",
+    "18991003-13",
+    "18991020-13",
+    "18991111-13",
+    "18991202-13",
+    "18991218-13",
+    "18991226-13",
+    "18991231-13",
+    "19000218-13",
+    "19000404-13",
+    "19000523-13",
+    "19000609-13"
+   ],
+   "hint": "1894-1900 ads headed 13, mostly clear telegraphic French between lovers, with a few enciphered words: 'fjfrw', 'aftjqdr', 'jyfrfjfto assotjdqr', 'oattt', 'qdjcqdoaft', 'frfjot', 'qdrqdt', 'msnh', 'minctch', 'renh', 'by'/'yx' recurring. The enciphered words probably share one key (repeated groups qd, fj, ft). Collect every enciphered token, solve them jointly with a word-break-aware substitution, and read only what the key supports. Many ads are abbreviated clear text: not 'solutions' unless an enciphered part is read."
+  },
+  {
+   "name": "AVRIL",
+   "refs": [
+    "18870303-AVRIL",
+    "18870331-AVRIL",
+    "18870418-AVRIL",
+    "18870519-AVRIL",
+    "18870805-AVRIL",
+    "18871212-AVRIL",
+    "18880127-AVRIL",
+    "18880212-AVRIL",
+    "18880415-AVRIL",
+    "18880828-AVRIL",
+    "18890409-AVRIL",
+    "18890510-AVRIL",
+    "18890726-AVRIL",
+    "18891120-AVRIL",
+    "18901007-AVRIL",
+    "18910729-AVRIL",
+    "18910805-AVRIL",
+    "18920410-AVRIL",
+    "18921025-AVRIL",
+    "18930101-AVRIL"
+   ],
+   "hint": "1887-1893 ads headed AVRIL: numbers 1-22 mixed with clear words ('votre', 'ne', 'est', 'de', 'que', 'je', 'me', 'es', 'retour', 'Souvenir'). Decide whether each number is a letter (alphabet positions with offsets, 26/25 letters, forward/backward, joint substitution across all 20 ads) or a word from an agreed list (a code). If a code, say so."
+  }
+ ]
+}

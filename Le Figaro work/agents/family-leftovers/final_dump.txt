@@ -1,0 +1,291 @@
+===== {'name': 'N. D. J.', 'kind': 'new', 'description': "12 ads, June 1879 - November 1883. The first two are headed N. D. J. A couple write to each other in French. He is 'tout à fait fou de ma Dja'. She signs once as 'ta petite fem[me]'. The ads mention letters to Cambrai, 'je t'adore', 'je brûle de te revoir' and 'mille bais[ers]'. The cipher is a polyphonic substitution: only 13 symbols are used, the digits 1-9 and 0 and the letters n, d, j. Seven of them stand for two letters each (1 = E or V, 2 = L or T, 3 = N or H, 6 = U or F, 7 = D or P, 8 = O or J, 9 = B or Q), and the reader picks the letter that makes sense. Commas, spaces and full stops are put in at random and do not mark word breaks.", 'cipher_short': 'polyphonic substitution: 13 symbols, seven of which stand for two letters each; punctuation is random', 'key_short': '`1` E/V, `2` L/T, `3` N/H, `4` C, `5` I, `6` U/F, `7` D/P, `8` O/J, `9` B/Q, `0` R, `n` A, `d` M, `j` S', 'key_table_md': '| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Cipher | n | 9 | 4 | 7 | 1 | 6 | · | 3 (?) | 5 | 8 | · | 2 | d | 3 | 8 | 7 | 9 | 0 | j | 2 | 6 | 1 | · | · | · | · |\n\n| Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | n | d | j |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Plain | E, V | L, T | N, H (?) | C | I | U, F | D, P | O, J | B, Q | R | A | M | S |\n\nUse counts in the 12 readings: 1 = E 74 / V 9; 2 = T 32 / L 15; 3 = N 11 / H 1; 6 = U 21 / F 3; 7 = D 25 / P 10; 8 = O 18 / J 18; 9 = B 15 / Q 3; 0 = R 30; n = A 51; d = M 21; j = S 27; 4 = C 9; 5 = I 41. G, K, W, X, Y, Z do not occur.', 'title': 'N. D. J. family', 'years': '1879-1883', 'folder': '1879-1883 N. D. J. family'}
+{
+"ref": "18790603-NDJ",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "N. D. J. — PARLE B. TRISTE, ECRIS A CAMBRAI, RUE S. J,EAN MARDI ET, V,DRDI. J,E T,ADORE.",
+"plaintext": "N. D. J. — Parle(?), B.(?) Triste. Écris à Cambrai, rue S[aint]-Jean(?), mardi et v[en]dr[e]di. Je t'adore.",
+"language": "French",
+"translation": "N. D. J. — Speak(?), B.(?) Sad. Write to Cambrai, rue Saint-Jean(?), Tuesday and Friday. I adore you.",
+"notes": [
+"Read with certainty: TRISTE, ECRIS A CAMBRAI, RUE, JEAN, MARDI ET, JE T'ADORE.",
+"7n021 can be PARLE, PARTE, DARLE or DARTE (7 = D/P, 2 = L/T). The 5-gram model prefers PARLE, but this is not certain.",
+"An isolated 9 is read 'B.' (it could also be Q). The same abbreviation appears in 18790606-NDJ and 18800322. Its meaning is unknown (possibly bébé or bien).",
+"The capital 'J.' is read as the cipher symbol j = S, giving 'rue S[aint]-Jean'. I cannot confirm that this street exists in Cambrai.",
+"1,7075 = VDRDI, read as an abbreviation of vendredi.",
+"In the scan the 9 of '4nd90n5' is blurred, but CAMBRAI needs B = 9. The 'N.' at the start of line 2 is the second half of the two-line drop cap N, so the transcription '061 J.' is right."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18790606-NDJ",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "N. D. J. RIEN. B ?,?? ?, AIMERAINSI B, MOUBLIE?.",
+"plaintext": "N. D. J. Rien. B.(?) ?…? aimer ainsi. B.(?), m'oublie?…(?)",
+"language": "French",
+"translation": "N. D. J. Nothing. B.(?) ... to love like this. B.(?), [you] forget(?) me...",
+"notes": [
+"RIEN (0513), AIMER AINSI (n5d10n53j5) and M'OUBLIE (d869251) are read with certainty.",
+"'9 6,86 1' gives B/Q, U/F, O/J, U/F, E/V. No combination gave a convincing French reading, so it is left unread.",
+"The final 'i' is clearly a dotted i in the scan and is not a symbol of the key. It may be a misprint of j (= S, giving m'oublies) or a sign for a letter that is not attested (Z, giving m'oubliez)."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18800322",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "MAIMESTU B? MOIJ. ESUISTOUTAF, AITF, OUDEMADJA.",
+"plaintext": "M'aimes-tu, B.(?) ? Moi, je suis tout à fait fou de ma Dja.",
+"language": "French",
+"translation": "Do you love me, B.(?)? As for me, I am completely mad about my Dja.",
+"notes": [
+"The capital D at the start is the cipher symbol d = M.",
+"'DJA' at the end is printed in clear capitals. It is the pet name that is enciphered as dn78n = MA DJA in 18810414, 18820211 and 18820405.",
+"The isolated 9 is read as 'B.' (abbreviation, meaning unknown).",
+"The writer is a man here ('fou', masculine)."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18810414",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "COMMESIJ, ETAV, AISL, A, MADJ, A, TEV, OIS TAD TEBAISE.",
+"plaintext": "Comme si je t'avais là, ma Dja ! [Je] te vois, t'ad[ore], te baise.",
+"language": "French",
+"translation": "As if I had you here, my Dja! [I] see you, adore you, kiss you.",
+"notes": [
+"The commas fall inside words (COMMESIJ,ETAV,AISL,A), so they are random nulls.",
+"2n7 = T'AD, the abbreviation of t'adore, also found in 18820211 (j'ad.) and 18820407-2 (2'n 7 = T'AD)."
+],
+"uncertain": false,
+"pending": true
+}
+{
+"ref": "18810424",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "Q, UEL, ETEMP, SDURE L, OINDEMAJ, ADOREE! A L, DI 6h.",
+"plaintext": "Que le temps dure loin de ma J. adorée ! À l[un]di(?), 6 h.",
+"language": "French",
+"translation": "How time drags far from my adored J.! Until Monday(?), 6 o'clock.",
+"notes": [
+"dn8n78011 = MA J ADOREE. J is a single letter here (the heading N. D. J. contains a J), not the usual DJA.",
+"2,75 = LDI, read as an abbreviation of lundi. The ad is dated Sunday 24.4.1881.",
+"'6h' is taken as clear (6 heures): h is not a symbol of the key."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18820211",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "M ERCIDELAL; ET MOIAUSSIJ; AD ETJ, EBAISEMADJ, A.",
+"plaintext": "Merci de la let[tre]. Moi aussi j'ad[ore], et je baise ma Dja.",
+"language": "French",
+"translation": "Thank you for the letter. I too adore [you], and I kiss my Dja.",
+"notes": [
+"The first glyph is damaged. It is either a capital D (cipher for M, as in 18800322) or a clear M. Both give MERCI.",
+"8n7 = J'AD, the abbreviation of j'adore."
+],
+"uncertain": false,
+"pending": true
+}
+{
+"ref": "18820405",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "TUES TOUJ, MADJ, A TEL, AI J, E P, AS BIENP, ROUV, E J, EUDI.",
+"plaintext": "Tu es touj[ours] ma Dja. Te l'ai-je pas bien prouvé jeudi ?",
+"language": "French",
+"translation": "You are still my Dja. Didn't I prove it to you well on Thursday?",
+"notes": [
+"The polyphony is clear in this ad: 2 = T in TU, TOUJ and TE, and 2 = L in L'AI. 1 = V in PROUVE and 1 = E elsewhere. 8 = O in TOUJ and 8 = J in DJA, JE and JEUDI."
+],
+"uncertain": false,
+"pending": true
+}
+{
+"ref": "18820407-2",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "T A P, ETITEF, EM. T'A D. ET COUV, RE TA ?, ??. AIMEE D'ARD. BAIS.",
+"plaintext": "Ta petite fem[me] t'ad[ore] et couvre ta ?…? aimée d'ard[ents](?) bais[ers].",
+"language": "French",
+"translation": "Your little wife adores you and covers your beloved ?…? with ardent(?) kisses.",
+"notes": [
+"The drop-cap '2' is the first cipher symbol (T), not a clear heading.",
+"The lowercase 'o' in 'o1' and '7'no7' is read as the digit 0 (= R), a printer error. This gives COUVRE and D'ARD.",
+"'7,53' (D/P, I, N/H) is unread.",
+"The writer is the woman here ('ta petite femme')."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18820415",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "J, EBRUL, EDETEL, EP, ROUV, ERENC ACOUP, SDEBAIS.",
+"plaintext": "Je brûle de te le prouver enc[ore] à coups de bais[ers].",
+"language": "French",
+"translation": "I am burning to prove it to you again with kisses.",
+"notes": [
+"This ad opens with the same '8,19062' (JE BRULE) as 18831115."
+],
+"uncertain": false,
+"pending": true
+}
+{
+"ref": "18820812",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "J, EV, AISBIENJ, E. T'A...TROP, TEDESIREP, L, USENNCORE.",
+"plaintext": "Je vais bien. Je t'a[ime](?)… trop. Te désire plus en(n)core.",
+"language": "French",
+"translation": "I am well. I l[ove](?) you... too much. [I] desire you even more.",
+"notes": [
+"The ellipsis after T'A is printed. The word it cuts (aime or adore) is not written.",
+"'6j1334801' has a doubled 3 (ENNCORE), confirmed in the scan. It is a writer's or printer's error."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18830327",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "P, ARTIARE?? SANSTEREV, MARDI ? ? ?, MIL, L, EBAIS.",
+"plaintext": "Parti à re?…? sans te rev[oir](?). Mardi ?…? Mille bais[ers].",
+"language": "French",
+"translation": "Left for/at re…(?) without seeing you again(?). Tuesday ?…? A thousand kisses.",
+"notes": [
+"'eo' in n025n01eo is unread. The scan shows an e and an o with a bar (θ-like); neither is a symbol of the key.",
+"'3 7 3' after MARDI (N/H, D/P, N/H) is unread. It may be numbers in clear.",
+"SANS, MARDI and MILLE BAIS are certain."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18831115",
+"cipher_method": "Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.",
+"key_summary": "1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls",
+"key_table_md": "",
+"raw": "J, EBRUL, EDETEREV, OIR AH, Q, UEJ, ETAIME QUAND ECRIS.",
+"plaintext": "Je brûle de te revoir. Ah(?) ! Que je t'aime ! Quand écris[-tu](?) ?",
+"language": "French",
+"translation": "I am burning to see you again. Ah, how I love you! When [will you] write?",
+"notes": [
+"n3 = AH is the only attestation of 3 = H. The alternative AN makes no sense here.",
+"'Quand écris' could also be '…que je t'aime quand [j']écris'."
+],
+"uncertain": true,
+"pending": true
+}
+===== {'name': 'R letters', 'kind': 'new', 'description': "Three ads headed R. with one or more numbers: R. 4. (November 1877), R, 2, (August 1879) and R. 3, 8, 9, (November 1880). All are written in comma-separated letter groups that are not real word breaks. One substitution of letters by letters reads them: good news and a journey that mentions Portugal (1877); two sea baths, no friends and deadly boredom (1879); wishes, love, kisses and 't'adore' (1880). The key follows no rule that we found and differs in two places between the ads: P is k in 1877 and j in 1879, and x is G in 1877 but X in 1879.", 'cipher_short': 'simple substitution of letters by letters (mixed alphabet), in comma-separated groups', 'key_short': 'A-Y → `s u t r v · x h i · · n o l m k/j · a c g b f · x d` (P is k in 1877, j in 1879; x is G in 1877, X in 1879)', 'key_table_md': '| Plain | A | B | C | D | E | G | H | I | L | M | N | O | P | R | S | T | U | V | X | Y |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Cipher | s | u | t | r | v | x (1877) | h | i | n | o | l | m | k (1877), j (1879) | a | c | g | b | f | x (1879) | d |\n\nUnread cipher letters: e (1877 and 1880), y (1877), and r in the 1877 ad (r = D in 1879-1880).', 'title': 'R letters family', 'years': '1877-1880', 'folder': '1877-1880 R letters family'}
+{
+"ref": "18771108-R",
+"cipher_method": "Simple substitution of letters by letters (mixed alphabet, no rule found). The letters run on across the printed groups. One key serves all three ads, with two differences.",
+"key_summary": "R key with P = k and x = G",
+"key_table_md": "",
+"raw": "R. 4. BON, NESNO, UVEL, LESV, OYAGEAV, EC, U?ES, ??TV, ENA?, SPORTUGAL.",
+"plaintext": "R. 4. — Bonnes nouvelles. Voyage avec ?U?ES??TVENA?S? Portugal.",
+"language": "French",
+"translation": "R. 4. — Good news. Journey with [unread passage] Portugal.",
+"notes": [
+"Read: BONNES NOUVELLES VOYAGE AVEC ... PORTUGAL. The passage Bevc rygf vlsy (U?ES??TVENA?S) holds the unread cipher letters e, r, y. An exhaustive fill of e/r/y gave no convincing words (e.g. UNE SOIT VENAIS).",
+"P is k here, but j in 1879. x is G (VOYAGE, PORTUGAL), but X in 1879.",
+"The capital B of Bevc is the letter b (= U), and the capital U of Uml is u (= B)."
+],
+"uncertain": true,
+"pending": true
+}
+{
+"ref": "18790814-R",
+"cipher_method": "Simple substitution of letters by letters (mixed alphabet, no rule found). The letters run on across the printed groups. One key serves all three ads, with two differences.",
+"key_summary": "R key with P = j, x = X, r = D",
+"key_table_md": "",
+"raw": "R, 2, PRISD, EUXBA, INSBI, ENPAS, UNAMI, ENUIM, ORTEL.",
+"plaintext": "R, 2. — Pris deux bains, bien. Pas un ami. En[n]ui mortel.",
+"language": "French",
+"translation": "R, 2. — Took two baths, [I am] well. Not a single friend. Deadly boredom.",
+"notes": [
+"Seven 5-letter groups, read continuously.",
+"x stands for X here (DEUX), while x is G in 1877. The writer may have left X unenciphered.",
+"Ennui is written with one N."
+],
+"uncertain": false,
+"pending": true
+}
+{
+"ref": "18801105-R",
+"cipher_method": "Simple substitution of letters by letters (mixed alphabet, no rule found). The letters run on across the printed groups. One key serves all three ads, with two differences.",
+"key_summary": "R key with r = D",
+"key_table_md": "",
+"raw": "R. 3, 8, 9, SOUHA, IT?ET, AMOURS, ETEMI, LEBAI, SERS, TADORE.",
+"plaintext": "R. 3, 8, 9. — Souhait[s] (?) et amours, et (e)mil[l]e (?) baisers. T'adore.",
+"language": "French",
+"translation": "R. 3, 8, 9. — Wishes and love, and a thousand (?) kisses. [I] adore you.",
+"notes": [
+"The cipher letter e (in igevg) is unread: S, E or D all fit 'souhait? et'.",
+"ETEMILE is taken as a slip for ET MILLE (an extra e and one l). 'Et Émile' (a name) is also possible.",
+"r = D (T'ADORE), as in 1879."
+],
+"uncertain": true,
+"pending": true
+}
+===== {'name': 'SALAM', 'kind': 'new', 'description': "2 ads headed *Salam!*, May-June 1878, in a mix of French and English (*Hier, le rayon ; to-day, absence ! Tenebrosity !*; *C'est une dette !*). The enciphered words are simply written backwards (*Reih* = hier, *tse'c* = c'est, *elioté'd* = d'étoile); clear English words and French abbreviations are mixed in, so some abbreviations stay unread. A third Salam ad, 18780611 (*Xuey* = yeux), is too short to be read and stays unsolved.", 'cipher_short': 'words written backwards; French and English', 'key_short': 'each enciphered word reversed (*Reih* → hier)', 'key_table_md': "| Cipher | Reih | el | noyar | ecnecsba | ytis orbénet | Xuey | tse'c | etted | elioté'd |\n|---|---|---|---|---|---|---|---|---|---|\n| Plain | hier | le | rayon | abscence | tenébrosity | yeux | c'est | dette | d'étoile |", 'title': 'SALAM family', 'years': '1878', 'folder': '1878 SALAM family'}
+{
+"ref": "18780525-SALAM",
+"cipher_method": "Word reversal: each enciphered word is printed with its characters in reverse order. Clear words and abbreviations are mixed in and are not reversed.",
+"key_summary": "Each enciphered word written backwards (hier -> Reih, d'étoile -> elioté'd); no substitution",
+"key_table_md": "",
+"raw": "SALAM! HIER LE! RAYON-to-day, ABSCENCE! TENÉBROSITY-whe-ar-70? answ. immedly I will news frequently.",
+"plaintext": "Salam ! Hier, le rayon ; to-day, abs(c)ence ! Tenebrosity ! Whe[re] ar[e] 70 (?) ? Answ[er] imme[diate]ly, I will [send] news frequently.",
+"language": "French and English (mixed)",
+"translation": "Salam! Yesterday, the ray [of light]; today, absence! Darkness (tenebrosity)! Where are 70 (you?)? Answer immediately; I will [send] news frequently.",
+"notes": [
+"Every enciphered word is simply reversed: Reih el = hier le, noyar = rayon, ecnecsba = abscence (the writer's spelling of absence), ytis orbénet = tenébrosity (English 'tenebrosity' with a French accent, printed with an inner space; reversed as one word).",
+"'whe-ar-70?' is in clear English (whe[re] ar[e] ...). '70' is printed clearly as digits on the scan; reading it as 'you' (a handwritten 'yo' misread) is a guess (?).",
+"The '!' after 'el' is printed; the sense 'Yesterday the ray [of light], today absence, darkness' links to 'étoile' in 18780628-SALAM.",
+"All enciphered tokens checked on the scan; they match the transcription."
+],
+"uncertain": true,
+"pending": false
+}
+{
+"ref": "18780628-SALAM",
+"cipher_method": "Word reversal: each enciphered word is printed with its characters in reverse order. Clear words and abbreviations are mixed in and are not reversed.",
+"key_summary": "Each enciphered word written backwards (hier -> Reih, d'étoile -> elioté'd); no substitution",
+"key_table_md": "",
+"raw": "SALAM! taf. ch. J. d. t. croire! C'EST u. DETTE! D'ÉTOILE",
+"plaintext": "Salam ! ?taf.? ch[ère] (?). J[e] d[ois] t[e] croire (?) ! C'est u[ne] dette ! D'étoile (?).",
+"language": "French and English (mixed)",
+"translation": "Salam! [taf. unread] dear (?). I must believe you (?)! It is a debt! From Étoile / of a star (?).",
+"notes": [
+"tse'c = c'est, etted = dette, elioté'd = d'étoile are exact reversals, apostrophes included.",
+"'taf.' is unread: reversed it gives 'fat.' (fat[iguée]? a name such as Fat[ma]?). No reading is supported.",
+"The expansion of 'J. d. t. croire' (je dois te croire) and the meaning of 'd'étoile' (a signature 'from Étoile', or 'une dette d'étoile') are uncertain.",
+"Scan checked: 'ch.' (the h is slightly broken) and the other tokens match the transcription."
+],
+"uncertain": true,
+"pending": false
+}

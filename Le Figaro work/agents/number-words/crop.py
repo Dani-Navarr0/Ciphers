@@ -1,0 +1,9 @@
+import sys
+from PIL import Image
+src, out, x0, y0, x1, y1, scale = sys.argv[1], sys.argv[2], *map(float, sys.argv[3:8])
+im = Image.open(src)
+print(im.size)
+w, h = im.size
+c = im.crop((int(x0*w), int(y0*h), int(x1*w), int(y1*h)))
+c = c.resize((int(c.size[0]*scale), int(c.size[1]*scale)), Image.LANCZOS)
+c.save(out)
