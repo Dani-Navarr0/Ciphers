@@ -90,6 +90,8 @@
 18870418-AVRIL - "Avril. Les jours s[ont] (?) l[ongs] l[oin] d[e] v[ous]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
 18901007-AVRIL - "Avril. M[on] c[œur] e[st] à (?) v[ous] de p[rès] c[omme] d[e] l[oin]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
 18930101-AVRIL - "Avril. M[on] c[œur] e[st] t[out] (?) à t[oi]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
+18980512 - "130.68. — Tend[re] let[tre] caus[e] gr[ande] joie. T[ou]j[ou]rs trist[e] s[an]s t[oi]. Craintes semb[lent] vain[es] apr[ès] (?) av[oir] vu mari auj[ourd'hui]. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain)
+18980903-FFCC - "FFCC. Trist[e] s[an]s nouv[elles] de t[oi]. Pens[ée] te quit[te] pas. Libr[e] (?) 18. Paris. Rarécourt, Clermont-en-Argonne. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e
 18980917 - "5. T'oub[lier] me tue. Imp[ossible] [de] v[ivre] [a]insi." - A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain)
 18990223 - "3. Pleure av[ec] t[oi], ta chéri(t) (?) … sou[…] (?)" - A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain)
 19001002-ABM - "A. B. M. — Mon C. F. Rue N[otre]-D[ame]-de-Lorette, 65. Lettres. 2. Fran(e)fort [Francfort] (?). ?t.t. c.a. oppe.?" - Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain)

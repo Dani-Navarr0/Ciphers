@@ -1,6 +1,6 @@
 # Le Figaro — Unsolved cipher ads
 
-Personal-column cipher ads from *Le Figaro* that are marked as **not yet decrypted** on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) (801 ads). 300 ads solved on 06/12/2026 were moved to [Solved/Le Figaro](<../Solved/Le Figaro/README.md>). 95 more solved on 07/12/2026 are in [Solved/Le Figaro/to be reported](<../Solved/Le Figaro/to be reported/README.md>).
+Personal-column cipher ads from *Le Figaro* that are marked as **not yet decrypted** on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) (799 ads). 300 ads solved on 06/12/2026 were moved to [Solved/Le Figaro](<../Solved/Le Figaro/README.md>). 97 more solved on 07/12/2026 are in [Solved/Le Figaro/to be reported](<../Solved/Le Figaro/to be reported/README.md>).
 
 Each file is named `<Day date> - <reference>.md` and holds the original image plus a text transcription. The transcription was made by hand from the scans. `[?]` marks a character that could not be read with confidence; always check against the image.
 
@@ -769,41 +769,39 @@ Each file is named `<Day date> - <reference>.md` and holds the original image pl
 | 761 | Dimanche 6.3.1898 | 18980306-13 | [Dimanche 6.3.1898 - 18980306-13.md](<Dimanche 6.3.1898 - 18980306-13.md>) |
 | 762 | Mercredi 30.3.1898 | 18980330-13 | [Mercredi 30.3.1898 - 18980330-13.md](<Mercredi 30.3.1898 - 18980330-13.md>) |
 | 763 | Mardi 3.5.1898 | 18980503-13 | [Mardi 3.5.1898 - 18980503-13.md](<Mardi 3.5.1898 - 18980503-13.md>) |
-| 764 | Jeudi 12.5.1898 | 18980512 | [Jeudi 12.5.1898 - 18980512.md](<Jeudi 12.5.1898 - 18980512.md>) |
-| 765 | Jeudi 2.6.1898 | 18980602-13 | [Jeudi 2.6.1898 - 18980602-13.md](<Jeudi 2.6.1898 - 18980602-13.md>) |
-| 766 | Mercredi 22.6.1898 | 18980622-13 | [Mercredi 22.6.1898 - 18980622-13.md](<Mercredi 22.6.1898 - 18980622-13.md>) |
-| 767 | Vendredi 22.7.1898 | 18980722-13 | [Vendredi 22.7.1898 - 18980722-13.md](<Vendredi 22.7.1898 - 18980722-13.md>) |
-| 768 | Jeudi 11.8.1898 | 18980811-13 | [Jeudi 11.8.1898 - 18980811-13.md](<Jeudi 11.8.1898 - 18980811-13.md>) |
-| 769 | Samedi 27.8.1898 | 18980827-13 | [Samedi 27.8.1898 - 18980827-13.md](<Samedi 27.8.1898 - 18980827-13.md>) |
-| 770 | Samedi 3.9.1898 | 18980903-FFCC | [Samedi 3.9.1898 - 18980903-FFCC.md](<Samedi 3.9.1898 - 18980903-FFCC.md>) |
-| 771 | Jeudi 29.9.1898 | 18980929-F | [Jeudi 29.9.1898 - 18980929-F.md](<Jeudi 29.9.1898 - 18980929-F.md>) |
-| 772 | Mercredi 26.10.1898 | 18981026-13 | [Mercredi 26.10.1898 - 18981026-13.md](<Mercredi 26.10.1898 - 18981026-13.md>) |
-| 773 | Lundi 31.10.1898 | 18981031-19 | [Lundi 31.10.1898 - 18981031-19.md](<Lundi 31.10.1898 - 18981031-19.md>) |
-| 774 | Mercredi 22.2.1899 | 18990222-13 | [Mercredi 22.2.1899 - 18990222-13.md](<Mercredi 22.2.1899 - 18990222-13.md>) |
-| 775 | Mercredi 8.3.1899 | 18990308-13 | [Mercredi 8.3.1899 - 18990308-13.md](<Mercredi 8.3.1899 - 18990308-13.md>) |
-| 776 | Dimanche 2.4.1899 | 18990402-13 | [Dimanche 2.4.1899 - 18990402-13.md](<Dimanche 2.4.1899 - 18990402-13.md>) |
-| 777 | Lundi 17.4.1899 | 18990417-13 | [Lundi 17.4.1899 - 18990417-13.md](<Lundi 17.4.1899 - 18990417-13.md>) |
-| 778 | Mercredi 10.5.1899 | 18990510-13 | [Mercredi 10.5.1899 - 18990510-13.md](<Mercredi 10.5.1899 - 18990510-13.md>) |
-| 779 | Lundi 29.5.1899 | 18990529-13 | [Lundi 29.5.1899 - 18990529-13.md](<Lundi 29.5.1899 - 18990529-13.md>) |
-| 780 | Jeudi 22.6.1899 | 18990622-IDA | [Jeudi 22.6.1899 - 18990622-IDA.md](<Jeudi 22.6.1899 - 18990622-IDA.md>) |
-| 781 | Vendredi 23.6.1899 | 18990623-13 | [Vendredi 23.6.1899 - 18990623-13.md](<Vendredi 23.6.1899 - 18990623-13.md>) |
-| 782 | Samedi 1.7.1899 | 18990701-P | [Samedi 1.7.1899 - 18990701-P.md](<Samedi 1.7.1899 - 18990701-P.md>) |
-| 783 | Vendredi 4.8.1899 | 18990804-TiteLive | [Vendredi 4.8.1899 - 18990804-TiteLive.md](<Vendredi 4.8.1899 - 18990804-TiteLive.md>) |
-| 784 | Jeudi 24.8.1899 | 18990824-13 | [Jeudi 24.8.1899 - 18990824-13.md](<Jeudi 24.8.1899 - 18990824-13.md>) |
-| 785 | Samedi 16.9.1899 | 18990916-13 | [Samedi 16.9.1899 - 18990916-13.md](<Samedi 16.9.1899 - 18990916-13.md>) |
-| 786 | Vendredi 22.9.1899 | 18990922-TITELIVE | [Vendredi 22.9.1899 - 18990922-TITELIVE.md](<Vendredi 22.9.1899 - 18990922-TITELIVE.md>) |
-| 787 | Mardi 3.10.1899 | 18991003-13 | [Mardi 3.10.1899 - 18991003-13.md](<Mardi 3.10.1899 - 18991003-13.md>) |
-| 788 | Samedi 7.10.1899 | 18991007-DM | [Samedi 7.10.1899 - 18991007-DM.md](<Samedi 7.10.1899 - 18991007-DM.md>) |
-| 789 | Vendredi 20.10.1899 | 18991020-13 | [Vendredi 20.10.1899 - 18991020-13.md](<Vendredi 20.10.1899 - 18991020-13.md>) |
-| 790 | Mardi 24.10.1899 | 18991024-DM | [Mardi 24.10.1899 - 18991024-DM.md](<Mardi 24.10.1899 - 18991024-DM.md>) |
-| 791 | Samedi 11.11.1899 | 18991111-13 | [Samedi 11.11.1899 - 18991111-13.md](<Samedi 11.11.1899 - 18991111-13.md>) |
-| 792 | Samedi 2.12.1899 | 18991202-13 | [Samedi 2.12.1899 - 18991202-13.md](<Samedi 2.12.1899 - 18991202-13.md>) |
-| 793 | Lundi 18.12.1899 | 18991218-13 | [Lundi 18.12.1899 - 18991218-13.md](<Lundi 18.12.1899 - 18991218-13.md>) |
-| 794 | Mardi 26.12.1899 | 18991226-13 | [Mardi 26.12.1899 - 18991226-13.md](<Mardi 26.12.1899 - 18991226-13.md>) |
-| 795 | Dimanche 31.12.1899 | 18991231-13 | [Dimanche 31.12.1899 - 18991231-13.md](<Dimanche 31.12.1899 - 18991231-13.md>) |
-| 796 | Dimanche 18.2.1900 | 19000218-13 | [Dimanche 18.2.1900 - 19000218-13.md](<Dimanche 18.2.1900 - 19000218-13.md>) |
-| 797 | Mercredi 4.4.1900 | 19000404-13 | [Mercredi 4.4.1900 - 19000404-13.md](<Mercredi 4.4.1900 - 19000404-13.md>) |
-| 798 | Mercredi 23.5.1900 | 19000523-13 | [Mercredi 23.5.1900 - 19000523-13.md](<Mercredi 23.5.1900 - 19000523-13.md>) |
-| 799 | Samedi 9.6.1900 | 19000609-13 | [Samedi 9.6.1900 - 19000609-13.md](<Samedi 9.6.1900 - 19000609-13.md>) |
-| 800 | Mardi 26.6.1900 | 19000625-2 | [Mardi 26.6.1900 - 19000625-2.md](<Mardi 26.6.1900 - 19000625-2.md>) |
-| 801 | Dimanche 15.7.1900 | 19000715 | [Dimanche 15.7.1900 - 19000715.md](<Dimanche 15.7.1900 - 19000715.md>) |
+| 764 | Jeudi 2.6.1898 | 18980602-13 | [Jeudi 2.6.1898 - 18980602-13.md](<Jeudi 2.6.1898 - 18980602-13.md>) |
+| 765 | Mercredi 22.6.1898 | 18980622-13 | [Mercredi 22.6.1898 - 18980622-13.md](<Mercredi 22.6.1898 - 18980622-13.md>) |
+| 766 | Vendredi 22.7.1898 | 18980722-13 | [Vendredi 22.7.1898 - 18980722-13.md](<Vendredi 22.7.1898 - 18980722-13.md>) |
+| 767 | Jeudi 11.8.1898 | 18980811-13 | [Jeudi 11.8.1898 - 18980811-13.md](<Jeudi 11.8.1898 - 18980811-13.md>) |
+| 768 | Samedi 27.8.1898 | 18980827-13 | [Samedi 27.8.1898 - 18980827-13.md](<Samedi 27.8.1898 - 18980827-13.md>) |
+| 769 | Jeudi 29.9.1898 | 18980929-F | [Jeudi 29.9.1898 - 18980929-F.md](<Jeudi 29.9.1898 - 18980929-F.md>) |
+| 770 | Mercredi 26.10.1898 | 18981026-13 | [Mercredi 26.10.1898 - 18981026-13.md](<Mercredi 26.10.1898 - 18981026-13.md>) |
+| 771 | Lundi 31.10.1898 | 18981031-19 | [Lundi 31.10.1898 - 18981031-19.md](<Lundi 31.10.1898 - 18981031-19.md>) |
+| 772 | Mercredi 22.2.1899 | 18990222-13 | [Mercredi 22.2.1899 - 18990222-13.md](<Mercredi 22.2.1899 - 18990222-13.md>) |
+| 773 | Mercredi 8.3.1899 | 18990308-13 | [Mercredi 8.3.1899 - 18990308-13.md](<Mercredi 8.3.1899 - 18990308-13.md>) |
+| 774 | Dimanche 2.4.1899 | 18990402-13 | [Dimanche 2.4.1899 - 18990402-13.md](<Dimanche 2.4.1899 - 18990402-13.md>) |
+| 775 | Lundi 17.4.1899 | 18990417-13 | [Lundi 17.4.1899 - 18990417-13.md](<Lundi 17.4.1899 - 18990417-13.md>) |
+| 776 | Mercredi 10.5.1899 | 18990510-13 | [Mercredi 10.5.1899 - 18990510-13.md](<Mercredi 10.5.1899 - 18990510-13.md>) |
+| 777 | Lundi 29.5.1899 | 18990529-13 | [Lundi 29.5.1899 - 18990529-13.md](<Lundi 29.5.1899 - 18990529-13.md>) |
+| 778 | Jeudi 22.6.1899 | 18990622-IDA | [Jeudi 22.6.1899 - 18990622-IDA.md](<Jeudi 22.6.1899 - 18990622-IDA.md>) |
+| 779 | Vendredi 23.6.1899 | 18990623-13 | [Vendredi 23.6.1899 - 18990623-13.md](<Vendredi 23.6.1899 - 18990623-13.md>) |
+| 780 | Samedi 1.7.1899 | 18990701-P | [Samedi 1.7.1899 - 18990701-P.md](<Samedi 1.7.1899 - 18990701-P.md>) |
+| 781 | Vendredi 4.8.1899 | 18990804-TiteLive | [Vendredi 4.8.1899 - 18990804-TiteLive.md](<Vendredi 4.8.1899 - 18990804-TiteLive.md>) |
+| 782 | Jeudi 24.8.1899 | 18990824-13 | [Jeudi 24.8.1899 - 18990824-13.md](<Jeudi 24.8.1899 - 18990824-13.md>) |
+| 783 | Samedi 16.9.1899 | 18990916-13 | [Samedi 16.9.1899 - 18990916-13.md](<Samedi 16.9.1899 - 18990916-13.md>) |
+| 784 | Vendredi 22.9.1899 | 18990922-TITELIVE | [Vendredi 22.9.1899 - 18990922-TITELIVE.md](<Vendredi 22.9.1899 - 18990922-TITELIVE.md>) |
+| 785 | Mardi 3.10.1899 | 18991003-13 | [Mardi 3.10.1899 - 18991003-13.md](<Mardi 3.10.1899 - 18991003-13.md>) |
+| 786 | Samedi 7.10.1899 | 18991007-DM | [Samedi 7.10.1899 - 18991007-DM.md](<Samedi 7.10.1899 - 18991007-DM.md>) |
+| 787 | Vendredi 20.10.1899 | 18991020-13 | [Vendredi 20.10.1899 - 18991020-13.md](<Vendredi 20.10.1899 - 18991020-13.md>) |
+| 788 | Mardi 24.10.1899 | 18991024-DM | [Mardi 24.10.1899 - 18991024-DM.md](<Mardi 24.10.1899 - 18991024-DM.md>) |
+| 789 | Samedi 11.11.1899 | 18991111-13 | [Samedi 11.11.1899 - 18991111-13.md](<Samedi 11.11.1899 - 18991111-13.md>) |
+| 790 | Samedi 2.12.1899 | 18991202-13 | [Samedi 2.12.1899 - 18991202-13.md](<Samedi 2.12.1899 - 18991202-13.md>) |
+| 791 | Lundi 18.12.1899 | 18991218-13 | [Lundi 18.12.1899 - 18991218-13.md](<Lundi 18.12.1899 - 18991218-13.md>) |
+| 792 | Mardi 26.12.1899 | 18991226-13 | [Mardi 26.12.1899 - 18991226-13.md](<Mardi 26.12.1899 - 18991226-13.md>) |
+| 793 | Dimanche 31.12.1899 | 18991231-13 | [Dimanche 31.12.1899 - 18991231-13.md](<Dimanche 31.12.1899 - 18991231-13.md>) |
+| 794 | Dimanche 18.2.1900 | 19000218-13 | [Dimanche 18.2.1900 - 19000218-13.md](<Dimanche 18.2.1900 - 19000218-13.md>) |
+| 795 | Mercredi 4.4.1900 | 19000404-13 | [Mercredi 4.4.1900 - 19000404-13.md](<Mercredi 4.4.1900 - 19000404-13.md>) |
+| 796 | Mercredi 23.5.1900 | 19000523-13 | [Mercredi 23.5.1900 - 19000523-13.md](<Mercredi 23.5.1900 - 19000523-13.md>) |
+| 797 | Samedi 9.6.1900 | 19000609-13 | [Samedi 9.6.1900 - 19000609-13.md](<Samedi 9.6.1900 - 19000609-13.md>) |
+| 798 | Mardi 26.6.1900 | 19000625-2 | [Mardi 26.6.1900 - 19000625-2.md](<Mardi 26.6.1900 - 19000625-2.md>) |
+| 799 | Dimanche 15.7.1900 | 19000715 | [Dimanche 15.7.1900 - 19000715.md](<Dimanche 15.7.1900 - 19000715.md>) |

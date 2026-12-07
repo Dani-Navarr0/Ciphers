@@ -385,7 +385,9 @@
 18960823 - "Rappelé à Mer, fam[ille] mal[ade] — pas machiavél[ique], indécis sur program[me], devoir impose le vôtre : l'amitié. RYSK." - Caesar +1
 18961219-Pierre - "PIERRE. Indispensable te voir en personne, mais non pour d'Antin. Te supplie pour la troisième fois [de] fixer rendez-vous." - vowels only: A>B E>F I>K O>P U>X
 18980511 - "MA. — [Le] Fig[aro] n[e] m'emp[êche] p[as de] dir[e] q[ue] je dés[ire] jouir d[an]s t[es] bras. T. à l[…]" - Caesar +1
+18980512 - "130.68. — Tend[re] let[tre] caus[e] gr[ande] joie. T[ou]j[ou]rs trist[e] s[an]s t[oi]. Craintes semb[lent] vain[es] apr[ès] (?) av[oir] vu mari auj[ourd'hui]. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain)
 18980702-2 - "2. Souf[fre] at[rocement](?) : sup[plie] écr[ire] : t'[ai]m[e] fol[lement](?)." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain)
+18980903-FFCC - "FFCC. Trist[e] s[an]s nouv[elles] de t[oi]. Pens[ée] te quit[te] pas. Libr[e] (?) 18. Paris. Rarécourt, Clermont-en-Argonne. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e
 18980917 - "5. T'oub[lier] me tue. Imp[ossible] [de] v[ivre] [a]insi." - A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain)
 18981016-2 - "2. Di[s]-m[oi] ce q[ue] tu a[s]. P[ourquoi] me fai[s]-t[u] souf[frir] ?" - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
 18981022-2 - "2. Écoute, supr[ême] prière. Écri[s]." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
