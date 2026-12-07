@@ -1,6 +1,6 @@
 # Le Figaro — Solved, to be reported
 
-107 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the Simple keys ads join its *1880-1899 simple keys* folder; the One writer ads join its *1881-1887 one writer* folder; the Louis ads join its *1884 Louis family* folder; the 2 (1898) ads join its *1898 2 family* folder).
+108 solved ads that have not been reported to [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) yet, one folder per cipher family. Once reported, move each family folder to [Solved/Le Figaro](<../README.md>) (the Simple keys ads join its *1880-1899 simple keys* folder; the One writer ads join its *1881-1887 one writer* folder; the Louis ads join its *1884 Louis family* folder; the 2 (1898) ads join its *1898 2 family* folder).
 
 One-line summaries of all of them (`reference - "plaintext" - key`) are in [solutions_list.txt](solutions_list.txt).
 
@@ -8,7 +8,7 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 |---|---|---|
 | [Souci](<../README.md#souci-family>) | 2 | [1875 Souci family](<1875 Souci family/README.md>) |
 | [Bonjour](<../README.md#bonjour-family>) | 2 | [1876 Bonjour family](<1876 Bonjour family/README.md>) |
-| [Simple keys](<../README.md#simple-keys>) | 29 | [1877-1900 simple keys](<1877-1900 simple keys/README.md>) |
+| [Simple keys](<../README.md#simple-keys>) | 30 | [1877-1900 simple keys](<1877-1900 simple keys/README.md>) |
 | [R letters](<../README.md#r-letters-family>) | 3 | [1877-1880 R letters family](<1877-1880 R letters family/README.md>) |
 | [SALAM](<../README.md#salam-family>) | 2 | [1878 SALAM family](<1878 SALAM family/README.md>) |
 | [M. D. G.](<../README.md#m-d-g-family>) | 5 | [1878-1879 M. D. G. family](<1878-1879 M. D. G. family/README.md>) |
@@ -82,54 +82,55 @@ One-line summaries of all of them (`reference - "plaintext" - key`) are in [solu
 | 54 | Dimanche 26.9.1880 | 18800926-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Dimanche 26.9.1880 - 18800926-LC15.md](<1879-1881 L. C. 15 family/Dimanche 26.9.1880 - 18800926-LC15.md>) |
 | 55 | Dimanche 3.10.1880 | 18801003-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Dimanche 3.10.1880 - 18801003-LC15.md](<1879-1881 L. C. 15 family/Dimanche 3.10.1880 - 18801003-LC15.md>) |
 | 56 | Dimanche 10.10.1880 | 18801010-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Dimanche 10.10.1880 - 18801010-LC15.md](<1879-1881 L. C. 15 family/Dimanche 10.10.1880 - 18801010-LC15.md>) |
-| 57 | Mardi 19.10.1880 | 18801019-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Mardi 19.10.1880 - 18801019-LC15.md](<1879-1881 L. C. 15 family/Mardi 19.10.1880 - 18801019-LC15.md>) |
-| 58 | Mardi 26.10.1880 | 18801026-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Mardi 26.10.1880 - 18801026-LC15.md](<1879-1881 L. C. 15 family/Mardi 26.10.1880 - 18801026-LC15.md>) |
-| 59 | Vendredi 5.11.1880 | 18801105-R | [R letters](<../README.md#r-letters-family>) | [Vendredi 5.11.1880 - 18801105-R.md](<1877-1880 R letters family/Vendredi 5.11.1880 - 18801105-R.md>) |
-| 60 | Jeudi 25.11.1880 | 18801125-7 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 25.11.1880 - 18801125-7.md](<1877-1900 simple keys/Jeudi 25.11.1880 - 18801125-7.md>) |
-| 61 | Jeudi 14.4.1881 | 18810414 | [N. D. J.](<../README.md#n-d-j-family>) | [Jeudi 14.4.1881 - 18810414.md](<1879-1883 N. D. J. family/Jeudi 14.4.1881 - 18810414.md>) |
-| 62 | Dimanche 24.4.1881 | 18810424 | [N. D. J.](<../README.md#n-d-j-family>) | [Dimanche 24.4.1881 - 18810424.md](<1879-1883 N. D. J. family/Dimanche 24.4.1881 - 18810424.md>) |
-| 63 | Dimanche 24.4.1881 | 18810424-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Dimanche 24.4.1881 - 18810424-LC15.md](<1879-1881 L. C. 15 family/Dimanche 24.4.1881 - 18810424-LC15.md>) |
-| 64 | Mardi 17.5.1881 | 18810517 | [One writer](<../README.md#one-writer-1881-1887>) | [Mardi 17.5.1881 - 18810517.md](<1881-1887 one writer/Mardi 17.5.1881 - 18810517.md>) |
-| 65 | Mardi 7.6.1881 | 18810607-8 | [One writer](<../README.md#one-writer-1881-1887>) | [Mardi 7.6.1881 - 18810607-8.md](<1881-1887 one writer/Mardi 7.6.1881 - 18810607-8.md>) |
-| 66 | Samedi 18.6.1881 | 18810618-83 | [Simple keys](<../README.md#simple-keys>) | [Samedi 18.6.1881 - 18810618-83.md](<1877-1900 simple keys/Samedi 18.6.1881 - 18810618-83.md>) |
-| 67 | Vendredi 1.7.1881 | 18810701-ANONYME | [Simple keys](<../README.md#simple-keys>) | [Vendredi 1.7.1881 - 18810701-ANONYME.md](<1877-1900 simple keys/Vendredi 1.7.1881 - 18810701-ANONYME.md>) |
-| 68 | Vendredi 29.7.1881 | 18810729-TELLY | [Simple keys](<../README.md#simple-keys>) | [Vendredi 29.7.1881 - 18810729-TELLY.md](<1877-1900 simple keys/Vendredi 29.7.1881 - 18810729-TELLY.md>) |
-| 69 | Jeudi 18.8.1881 | 18810818 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 18.8.1881 - 18810818.md](<1877-1900 simple keys/Jeudi 18.8.1881 - 18810818.md>) |
-| 70 | Dimanche 16.10.1881 | 18811016-J | [Simple keys](<../README.md#simple-keys>) | [Dimanche 16.10.1881 - 18811016-J.md](<1877-1900 simple keys/Dimanche 16.10.1881 - 18811016-J.md>) |
-| 71 | Samedi 11.2.1882 | 18820211 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 11.2.1882 - 18820211.md](<1879-1883 N. D. J. family/Samedi 11.2.1882 - 18820211.md>) |
-| 72 | Dimanche 2.4.1882 | 18820402 | [Alice](<../README.md#alice-family>) | [Dimanche 2.4.1882 - 18820402.md](<1882 Alice family/Dimanche 2.4.1882 - 18820402.md>) |
-| 73 | Mercredi 5.4.1882 | 18820405 | [N. D. J.](<../README.md#n-d-j-family>) | [Mercredi 5.4.1882 - 18820405.md](<1879-1883 N. D. J. family/Mercredi 5.4.1882 - 18820405.md>) |
-| 74 | Jeudi 6.4.1882 | 18820406 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 6.4.1882 - 18820406.md](<1877-1900 simple keys/Jeudi 6.4.1882 - 18820406.md>) |
-| 75 | Vendredi 7.4.1882 | 18820407-2 | [N. D. J.](<../README.md#n-d-j-family>) | [Vendredi 7.4.1882 - 18820407-2.md](<1879-1883 N. D. J. family/Vendredi 7.4.1882 - 18820407-2.md>) |
-| 76 | Vendredi 7.4.1882 | 18820407-G | [Alice](<../README.md#alice-family>) | [Vendredi 7.4.1882 - 18820407-G.md](<1882 Alice family/Vendredi 7.4.1882 - 18820407-G.md>) |
-| 77 | Jeudi 13.4.1882 | 18820413 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 13.4.1882 - 18820413.md](<1877-1900 simple keys/Jeudi 13.4.1882 - 18820413.md>) |
-| 78 | Samedi 15.4.1882 | 18820415 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 15.4.1882 - 18820415.md](<1879-1883 N. D. J. family/Samedi 15.4.1882 - 18820415.md>) |
-| 79 | Mardi 18.4.1882 | 18820418 | [Simple keys](<../README.md#simple-keys>) | [Mardi 18.4.1882 - 18820418.md](<1877-1900 simple keys/Mardi 18.4.1882 - 18820418.md>) |
-| 80 | Samedi 12.8.1882 | 18820812 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 12.8.1882 - 18820812.md](<1879-1883 N. D. J. family/Samedi 12.8.1882 - 18820812.md>) |
-| 81 | Mardi 27.3.1883 | 18830327 | [N. D. J.](<../README.md#n-d-j-family>) | [Mardi 27.3.1883 - 18830327.md](<1879-1883 N. D. J. family/Mardi 27.3.1883 - 18830327.md>) |
-| 82 | Mercredi 25.7.1883 | 18830725 | [Simple keys](<../README.md#simple-keys>) | [Mercredi 25.7.1883 - 18830725.md](<1877-1900 simple keys/Mercredi 25.7.1883 - 18830725.md>) |
-| 83 | Jeudi 15.11.1883 | 18831115 | [N. D. J.](<../README.md#n-d-j-family>) | [Jeudi 15.11.1883 - 18831115.md](<1879-1883 N. D. J. family/Jeudi 15.11.1883 - 18831115.md>) |
-| 84 | Lundi 7.4.1884 | 18840407-K2K | [Simple keys](<../README.md#simple-keys>) | [Lundi 7.4.1884 - 18840407-K2K.md](<1877-1900 simple keys/Lundi 7.4.1884 - 18840407-K2K.md>) |
-| 85 | Mardi 20.5.1884 | 18840520-AZ15 | [Simple keys](<../README.md#simple-keys>) | [Mardi 20.5.1884 - 18840520-AZ15.md](<1877-1900 simple keys/Mardi 20.5.1884 - 18840520-AZ15.md>) |
-| 86 | Mercredi 6.8.1884 | 18840806-ArH | [Simple keys](<../README.md#simple-keys>) | [Mercredi 6.8.1884 - 18840806-ArH.md](<1877-1900 simple keys/Mercredi 6.8.1884 - 18840806-ArH.md>) |
-| 87 | Jeudi 9.10.1884 | 18841009-K4 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 9.10.1884 - 18841009-K4.md](<1877-1900 simple keys/Jeudi 9.10.1884 - 18841009-K4.md>) |
-| 88 | Jeudi 15.1.1885 | 18850115-LEON | [Louis](<../README.md#louis-family>) | [Jeudi 15.1.1885 - 18850115-LEON.md](<1884 Louis family/Jeudi 15.1.1885 - 18850115-LEON.md>) |
-| 89 | Lundi 6.9.1886 | 18860906-Jane | [Jane](<../README.md#jane-family>) | [Lundi 6.9.1886 - 18860906-Jane.md](<1886 Jane family/Lundi 6.9.1886 - 18860906-Jane.md>) |
-| 90 | Mercredi 8.9.1886 | 18860908-Jane | [Jane](<../README.md#jane-family>) | [Mercredi 8.9.1886 - 18860908-Jane.md](<1886 Jane family/Mercredi 8.9.1886 - 18860908-Jane.md>) |
-| 91 | Lundi 18.4.1887 | 18870418-AVRIL | [AVRIL](<../README.md#avril-family>) | [Lundi 18.4.1887 - 18870418-AVRIL.md](<1887-1893 AVRIL family/Lundi 18.4.1887 - 18870418-AVRIL.md>) |
-| 92 | Jeudi 19.6.1890 | 18900619-GEO | [Simple keys](<../README.md#simple-keys>) | [Jeudi 19.6.1890 - 18900619-GEO.md](<1877-1900 simple keys/Jeudi 19.6.1890 - 18900619-GEO.md>) |
-| 93 | Mardi 7.10.1890 | 18901007-AVRIL | [AVRIL](<../README.md#avril-family>) | [Mardi 7.10.1890 - 18901007-AVRIL.md](<1887-1893 AVRIL family/Mardi 7.10.1890 - 18901007-AVRIL.md>) |
-| 94 | Vendredi 5.6.1891 | 18910605-243S | [Simple keys](<../README.md#simple-keys>) | [Vendredi 5.6.1891 - 18910605-243S.md](<1877-1900 simple keys/Vendredi 5.6.1891 - 18910605-243S.md>) |
-| 95 | Vendredi 30.10.1891 | 18911030-COCO | [Simple keys](<../README.md#simple-keys>) | [Vendredi 30.10.1891 - 18911030-COCO.md](<1877-1900 simple keys/Vendredi 30.10.1891 - 18911030-COCO.md>) |
-| 96 | Dimanche 1.1.1893 | 18930101-AVRIL | [AVRIL](<../README.md#avril-family>) | [Dimanche 1.1.1893 - 18930101-AVRIL.md](<1887-1893 AVRIL family/Dimanche 1.1.1893 - 18930101-AVRIL.md>) |
-| 97 | Samedi 5.8.1893 | 18930805-DOS | [Simple keys](<../README.md#simple-keys>) | [Samedi 5.8.1893 - 18930805-DOS.md](<1877-1900 simple keys/Samedi 5.8.1893 - 18930805-DOS.md>) |
-| 98 | Vendredi 13.10.1893 | 18931013-JT | [Simple keys](<../README.md#simple-keys>) | [Vendredi 13.10.1893 - 18931013-JT.md](<1877-1900 simple keys/Vendredi 13.10.1893 - 18931013-JT.md>) |
-| 99 | Lundi 3.9.1894 | 18940903-GO | [Simple keys](<../README.md#simple-keys>) | [Lundi 3.9.1894 - 18940903-GO.md](<1877-1900 simple keys/Lundi 3.9.1894 - 18940903-GO.md>) |
-| 100 | Lundi 22.6.1896 | 18960622-Iy | [Simple keys](<../README.md#simple-keys>) | [Lundi 22.6.1896 - 18960622-Iy.md](<1877-1900 simple keys/Lundi 22.6.1896 - 18960622-Iy.md>) |
-| 101 | Mercredi 9.9.1896 | 18960909-57E | [Simple keys](<../README.md#simple-keys>) | [Mercredi 9.9.1896 - 18960909-57E.md](<1877-1900 simple keys/Mercredi 9.9.1896 - 18960909-57E.md>) |
-| 102 | Dimanche 4.10.1896 | 18961004-LL | [Simple keys](<../README.md#simple-keys>) | [Dimanche 4.10.1896 - 18961004-LL.md](<1877-1900 simple keys/Dimanche 4.10.1896 - 18961004-LL.md>) |
-| 103 | Jeudi 12.5.1898 | 18980512 | [FFCC](<../README.md#ffcc-family>) | [Jeudi 12.5.1898 - 18980512.md](<1898 FFCC family/Jeudi 12.5.1898 - 18980512.md>) |
-| 104 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](<../README.md#ffcc-family>) | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
-| 105 | Samedi 17.9.1898 | 18980917 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 17.9.1898 - 18980917.md](<1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
-| 106 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](<../README.md#2-family-1898>) | [Jeudi 23.2.1899 - 18990223.md](<1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
-| 107 | Mardi 2.10.1900 | 19001002-ABM | [Simple keys](<../README.md#simple-keys>) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 57 | Samedi 16.10.1880 | 18801016-J | [Simple keys](<../README.md#simple-keys>) | [Samedi 16.10.1880 - 18801016-J.md](<1877-1900 simple keys/Samedi 16.10.1880 - 18801016-J.md>) |
+| 58 | Mardi 19.10.1880 | 18801019-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Mardi 19.10.1880 - 18801019-LC15.md](<1879-1881 L. C. 15 family/Mardi 19.10.1880 - 18801019-LC15.md>) |
+| 59 | Mardi 26.10.1880 | 18801026-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Mardi 26.10.1880 - 18801026-LC15.md](<1879-1881 L. C. 15 family/Mardi 26.10.1880 - 18801026-LC15.md>) |
+| 60 | Vendredi 5.11.1880 | 18801105-R | [R letters](<../README.md#r-letters-family>) | [Vendredi 5.11.1880 - 18801105-R.md](<1877-1880 R letters family/Vendredi 5.11.1880 - 18801105-R.md>) |
+| 61 | Jeudi 25.11.1880 | 18801125-7 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 25.11.1880 - 18801125-7.md](<1877-1900 simple keys/Jeudi 25.11.1880 - 18801125-7.md>) |
+| 62 | Jeudi 14.4.1881 | 18810414 | [N. D. J.](<../README.md#n-d-j-family>) | [Jeudi 14.4.1881 - 18810414.md](<1879-1883 N. D. J. family/Jeudi 14.4.1881 - 18810414.md>) |
+| 63 | Dimanche 24.4.1881 | 18810424 | [N. D. J.](<../README.md#n-d-j-family>) | [Dimanche 24.4.1881 - 18810424.md](<1879-1883 N. D. J. family/Dimanche 24.4.1881 - 18810424.md>) |
+| 64 | Dimanche 24.4.1881 | 18810424-LC15 | [L. C. 15](<../README.md#l-c-15-family>) | [Dimanche 24.4.1881 - 18810424-LC15.md](<1879-1881 L. C. 15 family/Dimanche 24.4.1881 - 18810424-LC15.md>) |
+| 65 | Mardi 17.5.1881 | 18810517 | [One writer](<../README.md#one-writer-1881-1887>) | [Mardi 17.5.1881 - 18810517.md](<1881-1887 one writer/Mardi 17.5.1881 - 18810517.md>) |
+| 66 | Mardi 7.6.1881 | 18810607-8 | [One writer](<../README.md#one-writer-1881-1887>) | [Mardi 7.6.1881 - 18810607-8.md](<1881-1887 one writer/Mardi 7.6.1881 - 18810607-8.md>) |
+| 67 | Samedi 18.6.1881 | 18810618-83 | [Simple keys](<../README.md#simple-keys>) | [Samedi 18.6.1881 - 18810618-83.md](<1877-1900 simple keys/Samedi 18.6.1881 - 18810618-83.md>) |
+| 68 | Vendredi 1.7.1881 | 18810701-ANONYME | [Simple keys](<../README.md#simple-keys>) | [Vendredi 1.7.1881 - 18810701-ANONYME.md](<1877-1900 simple keys/Vendredi 1.7.1881 - 18810701-ANONYME.md>) |
+| 69 | Vendredi 29.7.1881 | 18810729-TELLY | [Simple keys](<../README.md#simple-keys>) | [Vendredi 29.7.1881 - 18810729-TELLY.md](<1877-1900 simple keys/Vendredi 29.7.1881 - 18810729-TELLY.md>) |
+| 70 | Jeudi 18.8.1881 | 18810818 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 18.8.1881 - 18810818.md](<1877-1900 simple keys/Jeudi 18.8.1881 - 18810818.md>) |
+| 71 | Dimanche 16.10.1881 | 18811016-J | [Simple keys](<../README.md#simple-keys>) | [Dimanche 16.10.1881 - 18811016-J.md](<1877-1900 simple keys/Dimanche 16.10.1881 - 18811016-J.md>) |
+| 72 | Samedi 11.2.1882 | 18820211 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 11.2.1882 - 18820211.md](<1879-1883 N. D. J. family/Samedi 11.2.1882 - 18820211.md>) |
+| 73 | Dimanche 2.4.1882 | 18820402 | [Alice](<../README.md#alice-family>) | [Dimanche 2.4.1882 - 18820402.md](<1882 Alice family/Dimanche 2.4.1882 - 18820402.md>) |
+| 74 | Mercredi 5.4.1882 | 18820405 | [N. D. J.](<../README.md#n-d-j-family>) | [Mercredi 5.4.1882 - 18820405.md](<1879-1883 N. D. J. family/Mercredi 5.4.1882 - 18820405.md>) |
+| 75 | Jeudi 6.4.1882 | 18820406 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 6.4.1882 - 18820406.md](<1877-1900 simple keys/Jeudi 6.4.1882 - 18820406.md>) |
+| 76 | Vendredi 7.4.1882 | 18820407-2 | [N. D. J.](<../README.md#n-d-j-family>) | [Vendredi 7.4.1882 - 18820407-2.md](<1879-1883 N. D. J. family/Vendredi 7.4.1882 - 18820407-2.md>) |
+| 77 | Vendredi 7.4.1882 | 18820407-G | [Alice](<../README.md#alice-family>) | [Vendredi 7.4.1882 - 18820407-G.md](<1882 Alice family/Vendredi 7.4.1882 - 18820407-G.md>) |
+| 78 | Jeudi 13.4.1882 | 18820413 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 13.4.1882 - 18820413.md](<1877-1900 simple keys/Jeudi 13.4.1882 - 18820413.md>) |
+| 79 | Samedi 15.4.1882 | 18820415 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 15.4.1882 - 18820415.md](<1879-1883 N. D. J. family/Samedi 15.4.1882 - 18820415.md>) |
+| 80 | Mardi 18.4.1882 | 18820418 | [Simple keys](<../README.md#simple-keys>) | [Mardi 18.4.1882 - 18820418.md](<1877-1900 simple keys/Mardi 18.4.1882 - 18820418.md>) |
+| 81 | Samedi 12.8.1882 | 18820812 | [N. D. J.](<../README.md#n-d-j-family>) | [Samedi 12.8.1882 - 18820812.md](<1879-1883 N. D. J. family/Samedi 12.8.1882 - 18820812.md>) |
+| 82 | Mardi 27.3.1883 | 18830327 | [N. D. J.](<../README.md#n-d-j-family>) | [Mardi 27.3.1883 - 18830327.md](<1879-1883 N. D. J. family/Mardi 27.3.1883 - 18830327.md>) |
+| 83 | Mercredi 25.7.1883 | 18830725 | [Simple keys](<../README.md#simple-keys>) | [Mercredi 25.7.1883 - 18830725.md](<1877-1900 simple keys/Mercredi 25.7.1883 - 18830725.md>) |
+| 84 | Jeudi 15.11.1883 | 18831115 | [N. D. J.](<../README.md#n-d-j-family>) | [Jeudi 15.11.1883 - 18831115.md](<1879-1883 N. D. J. family/Jeudi 15.11.1883 - 18831115.md>) |
+| 85 | Lundi 7.4.1884 | 18840407-K2K | [Simple keys](<../README.md#simple-keys>) | [Lundi 7.4.1884 - 18840407-K2K.md](<1877-1900 simple keys/Lundi 7.4.1884 - 18840407-K2K.md>) |
+| 86 | Mardi 20.5.1884 | 18840520-AZ15 | [Simple keys](<../README.md#simple-keys>) | [Mardi 20.5.1884 - 18840520-AZ15.md](<1877-1900 simple keys/Mardi 20.5.1884 - 18840520-AZ15.md>) |
+| 87 | Mercredi 6.8.1884 | 18840806-ArH | [Simple keys](<../README.md#simple-keys>) | [Mercredi 6.8.1884 - 18840806-ArH.md](<1877-1900 simple keys/Mercredi 6.8.1884 - 18840806-ArH.md>) |
+| 88 | Jeudi 9.10.1884 | 18841009-K4 | [Simple keys](<../README.md#simple-keys>) | [Jeudi 9.10.1884 - 18841009-K4.md](<1877-1900 simple keys/Jeudi 9.10.1884 - 18841009-K4.md>) |
+| 89 | Jeudi 15.1.1885 | 18850115-LEON | [Louis](<../README.md#louis-family>) | [Jeudi 15.1.1885 - 18850115-LEON.md](<1884 Louis family/Jeudi 15.1.1885 - 18850115-LEON.md>) |
+| 90 | Lundi 6.9.1886 | 18860906-Jane | [Jane](<../README.md#jane-family>) | [Lundi 6.9.1886 - 18860906-Jane.md](<1886 Jane family/Lundi 6.9.1886 - 18860906-Jane.md>) |
+| 91 | Mercredi 8.9.1886 | 18860908-Jane | [Jane](<../README.md#jane-family>) | [Mercredi 8.9.1886 - 18860908-Jane.md](<1886 Jane family/Mercredi 8.9.1886 - 18860908-Jane.md>) |
+| 92 | Lundi 18.4.1887 | 18870418-AVRIL | [AVRIL](<../README.md#avril-family>) | [Lundi 18.4.1887 - 18870418-AVRIL.md](<1887-1893 AVRIL family/Lundi 18.4.1887 - 18870418-AVRIL.md>) |
+| 93 | Jeudi 19.6.1890 | 18900619-GEO | [Simple keys](<../README.md#simple-keys>) | [Jeudi 19.6.1890 - 18900619-GEO.md](<1877-1900 simple keys/Jeudi 19.6.1890 - 18900619-GEO.md>) |
+| 94 | Mardi 7.10.1890 | 18901007-AVRIL | [AVRIL](<../README.md#avril-family>) | [Mardi 7.10.1890 - 18901007-AVRIL.md](<1887-1893 AVRIL family/Mardi 7.10.1890 - 18901007-AVRIL.md>) |
+| 95 | Vendredi 5.6.1891 | 18910605-243S | [Simple keys](<../README.md#simple-keys>) | [Vendredi 5.6.1891 - 18910605-243S.md](<1877-1900 simple keys/Vendredi 5.6.1891 - 18910605-243S.md>) |
+| 96 | Vendredi 30.10.1891 | 18911030-COCO | [Simple keys](<../README.md#simple-keys>) | [Vendredi 30.10.1891 - 18911030-COCO.md](<1877-1900 simple keys/Vendredi 30.10.1891 - 18911030-COCO.md>) |
+| 97 | Dimanche 1.1.1893 | 18930101-AVRIL | [AVRIL](<../README.md#avril-family>) | [Dimanche 1.1.1893 - 18930101-AVRIL.md](<1887-1893 AVRIL family/Dimanche 1.1.1893 - 18930101-AVRIL.md>) |
+| 98 | Samedi 5.8.1893 | 18930805-DOS | [Simple keys](<../README.md#simple-keys>) | [Samedi 5.8.1893 - 18930805-DOS.md](<1877-1900 simple keys/Samedi 5.8.1893 - 18930805-DOS.md>) |
+| 99 | Vendredi 13.10.1893 | 18931013-JT | [Simple keys](<../README.md#simple-keys>) | [Vendredi 13.10.1893 - 18931013-JT.md](<1877-1900 simple keys/Vendredi 13.10.1893 - 18931013-JT.md>) |
+| 100 | Lundi 3.9.1894 | 18940903-GO | [Simple keys](<../README.md#simple-keys>) | [Lundi 3.9.1894 - 18940903-GO.md](<1877-1900 simple keys/Lundi 3.9.1894 - 18940903-GO.md>) |
+| 101 | Lundi 22.6.1896 | 18960622-Iy | [Simple keys](<../README.md#simple-keys>) | [Lundi 22.6.1896 - 18960622-Iy.md](<1877-1900 simple keys/Lundi 22.6.1896 - 18960622-Iy.md>) |
+| 102 | Mercredi 9.9.1896 | 18960909-57E | [Simple keys](<../README.md#simple-keys>) | [Mercredi 9.9.1896 - 18960909-57E.md](<1877-1900 simple keys/Mercredi 9.9.1896 - 18960909-57E.md>) |
+| 103 | Dimanche 4.10.1896 | 18961004-LL | [Simple keys](<../README.md#simple-keys>) | [Dimanche 4.10.1896 - 18961004-LL.md](<1877-1900 simple keys/Dimanche 4.10.1896 - 18961004-LL.md>) |
+| 104 | Jeudi 12.5.1898 | 18980512 | [FFCC](<../README.md#ffcc-family>) | [Jeudi 12.5.1898 - 18980512.md](<1898 FFCC family/Jeudi 12.5.1898 - 18980512.md>) |
+| 105 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](<../README.md#ffcc-family>) | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
+| 106 | Samedi 17.9.1898 | 18980917 | [2 (1898)](<../README.md#2-family-1898>) | [Samedi 17.9.1898 - 18980917.md](<1898 2 family/Samedi 17.9.1898 - 18980917.md>) |
+| 107 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](<../README.md#2-family-1898>) | [Jeudi 23.2.1899 - 18990223.md](<1898 2 family/Jeudi 23.2.1899 - 18990223.md>) |
+| 108 | Mardi 2.10.1900 | 19001002-ABM | [Simple keys](<../README.md#simple-keys>) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
