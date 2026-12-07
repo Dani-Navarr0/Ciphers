@@ -1,6 +1,6 @@
 # Jeudi 25.11.1880 — 18801125-7
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18801125-7](images/18801125-7.jpg)
 

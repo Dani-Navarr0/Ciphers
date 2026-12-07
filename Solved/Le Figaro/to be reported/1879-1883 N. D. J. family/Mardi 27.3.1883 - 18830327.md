@@ -1,6 +1,6 @@
 # Mardi 27.3.1883 — 18830327
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18830327](images/18830327.jpg)
 

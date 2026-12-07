@@ -27,12 +27,12 @@ A one-line summary of every reported solution (`reference - "plaintext" - key`) 
 | [Lili](#lili-family) | 1889-1890 | 3 | vowels and N become digits, other letters shifted by one | A E I O U N → `1 2 3 4 5 0`, other letters → the next letter |
 | [25](#25-family) | 1894 | 5 | Vigenère, key CD, alphabet without W | shifts +2 and +3 alternately |
 | [2 (1898)](#2-family-1898) | 1898 | 3 | letters become their alphabet position plus one | A-Z → `2 3 4 ... 27` |
-| 🚩 [Jane](#jane-family) | 1886 | 2 | letters become their alphabet position counted from A = 0, with extra numbers for the vowels | B-Y → `1-24`; A → `25`, `30-39`; E → `4`, `40-49`; I → `8`, `50-59`; O → `14`, `60-69`; U → `20`, `70-79` |
-| 🚩 [L. C. 15](#l-c-15-family) | 1879-1881 | 14 | substitution by digits and lower-case letters, words run together; OU and EU have one symbol each | A-Z → `3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n`, OU → `i`, EU → `1` (K W Y not seen) |
-| 🚩 [N. D. J.](#n-d-j-family) | 1879-1883 | 12 | polyphonic substitution: 13 symbols, seven of which stand for two letters each; punctuation is random | `1` E/V, `2` L/T, `3` N/H, `4` C, `5` I, `6` U/F, `7` D/P, `8` O/J, `9` B/Q, `0` R, `n` A, `d` M, `j` S |
-| 🚩 [R](#r-family) | 1879 | 19 | digit code: nine letters are single digits, nine are 0 + a digit, T U V are 00 + a digit; word breaks kept | C D A B O I F E → `1 2 3 5 6 7 8 9`; G J L M N P Q R S → `01-09`; T U V → `001-003` |
 | 🚩 [R letters](#r-letters-family) | 1877-1880 | 3 | simple substitution of letters by letters (mixed alphabet), in comma-separated groups | A-Y → `s u t r v · x h i · · n o l m k/j · a c g b f · x d` (P is k in 1877, j in 1879; x is G in 1877, X in 1879) |
 | 🚩 [SALAM](#salam-family) | 1878 | 2 | words written backwards; French and English | each enciphered word reversed (*Reih* → hier) |
+| 🚩 [R](#r-family) | 1879 | 19 | digit code: nine letters are single digits, nine are 0 + a digit, T U V are 00 + a digit; word breaks kept | C D A B O I F E → `1 2 3 5 6 7 8 9`; G J L M N P Q R S → `01-09`; T U V → `001-003` |
+| 🚩 [N. D. J.](#n-d-j-family) | 1879-1883 | 12 | polyphonic substitution: 13 symbols, seven of which stand for two letters each; punctuation is random | `1` E/V, `2` L/T, `3` N/H, `4` C, `5` I, `6` U/F, `7` D/P, `8` O/J, `9` B/Q, `0` R, `n` A, `d` M, `j` S |
+| 🚩 [L. C. 15](#l-c-15-family) | 1879-1881 | 14 | substitution by digits and lower-case letters, words run together; OU and EU have one symbol each | A-Z → `3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n`, OU → `i`, EU → `1` (K W Y not seen) |
+| 🚩 [Jane](#jane-family) | 1886 | 2 | letters become their alphabet position counted from A = 0, with extra numbers for the vowels | B-Y → `1-24`; A → `25`, `30-39`; E → `4`, `40-49`; I → `8`, `50-59`; O → `14`, `60-69`; U → `20`, `70-79` |
 | [Simple keys](#simple-keys) | 1880-1899 | 19 (+6 🚩) | Caesar shifts, Atbash, vowel substitution | one key per ad, see the table below |
 
 ### One writer, 1881-1887
@@ -213,64 +213,6 @@ The ads and their scans are in [1898 2 family](<1898 2 family/README.md>).
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Cipher | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 
-### Jane family
-
-🚩 Not reported yet. 2 ads signed Jane, 6 and 8 September 1886. The 6 September ad is a love note (Je t'aime et vis dans ta pensée. Mon cœur saigne et souffre de notre séparation à perpétuité). The 8 September ad follows it: the newspaper is too small for all the kisses, caresses and feelings 'que j'envoie Hôtel de Genève'. Each letter is written as its position in the alphabet counted from A = 0 (B = 1 ... V = 21). The vowels can also be written as any number in a range: A = 25 or 30-39, E = 40-49, I = 50-59, O = 60-69, U = 70-79. Doubled letters are written only once.
-
-The ads are in [to be reported/1886 Jane family](<to be reported/1886 Jane family/README.md>).
-
-| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cipher | 25, 30-39 | 1 | 2 | 3 | 4, 40-49 | 5 | 6 | 7 | 8, 50-59 | 9 | (10) | 11 | 12 | 13 | 14, 60-69 | 15 | 16 | 17 | 18 | 19 | 20, 70-79 | 21 | (22) | (23) | (24) | ? |
-
-(K W X Y do not occur and are inferred from the position rule. Z does not occur: 25 is used for A. 0 is never used.)
-
-### L. C. 15 family
-
-🚩 Not reported yet. 14 ads headed *L. C. 15* (one transcribed *L. G. 15*), August 1879 - April 1881: love messages in very short French, with the words run together and cut short (*Vais bien. T'adore. Reçu lettre. Rentre lundi Paris.*). The 1879 writer is a man (*revenu*, *seul*). Each letter is replaced by a digit or a different lower-case letter; one symbol stands for OU (i) and one for EU (1), and S has two symbols (0 and o). Many ads end with *V. b. M. b.* Two ads of 1879-1880 (18791021, 18801010) are only partly read and stay unsolved; the six later ads with the same heading (August 1881 - July 1882) use other symbols and a system that was not identified.
-
-The ads are in [to be reported/1879-1881 L. C. 15 family](<to be reported/1879-1881 L. C. 15 family/README.md>).
-
-| Plain | A | B | C | D | E | F | G | H | I | J | L | M | N | O | P | Q | R | S | T | U | V | X | Z | OU | EU |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cipher | 3 | s | h | p | m | 4 | b | r | 7 | u | 2 | y | g | t | 8 | a | 6 | 0, o | 9 | d | 5 | q | n | i | 1 |
-
-### N. D. J. family
-
-🚩 Not reported yet. 12 ads, June 1879 - November 1883. The first two are headed N. D. J. A couple write to each other in French. He is 'tout à fait fou de ma Dja'. She signs once as 'ta petite fem[me]'. The ads mention letters to Cambrai, 'je t'adore', 'je brûle de te revoir' and 'mille bais[ers]'. The cipher is a polyphonic substitution: only 13 symbols are used, the digits 1-9 and 0 and the letters n, d, j. Seven of them stand for two letters each (1 = E or V, 2 = L or T, 3 = N or H, 6 = U or F, 7 = D or P, 8 = O or J, 9 = B or Q), and the reader picks the letter that makes sense. Commas, spaces and full stops are put in at random and do not mark word breaks.
-
-The ads are in [to be reported/1879-1883 N. D. J. family](<to be reported/1879-1883 N. D. J. family/README.md>).
-
-| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cipher | n | 9 | 4 | 7 | 1 | 6 | · | 3 (?) | 5 | 8 | · | 2 | d | 3 | 8 | 7 | 9 | 0 | j | 2 | 6 | 1 | · | · | · | · |
-
-| Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | n | d | j |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Plain | E, V | L, T | N, H (?) | C | I | U, F | D, P | O, J | B, Q | R | A | M | S |
-
-Use counts in the 12 readings: 1 = E 74 / V 9; 2 = T 32 / L 15; 3 = N 11 / H 1; 6 = U 21 / F 3; 7 = D 25 / P 10; 8 = O 18 / J 18; 9 = B 15 / Q 3; 0 = R 30; n = A 51; d = M 21; j = S 27; 4 = C 9; 5 = I 41. G, K, W, X, Y, Z do not occur.
-
-### R family
-
-🚩 Not reported yet. 19 ads, January-October 1879, all signed R. A man (he writes INQUIET, masculine) travels through Cherbourg, Caen, Le Mans, Angers, Nantes, Saint-Brieuc, Rennes, Moulins, Bourges, Tours and Lille. He sets meetings and poste-restante letters with a woman, apparently Marthe (18790727). Each letter becomes a digit code: nine letters are single digits, nine are 0 + a digit and T, U, V are 00 + a digit. Word breaks are kept; town names, the letters h and x, and some numbers are printed in clear.
-
-The ads are in [to be reported/1879 R family](<to be reported/1879 R family/README.md>).
-
-| Plain | A | B | C | D | E | F | G | H | I | J | L | M | N | O | P | Q | R | S | T | U | V | X |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cipher | 3 | 5 | 1 | 2 | 9 | 8 | 01 | h (clear) | 7 | 02 | 03 | 04 | 05 | 6 | 06 | 07 | 08 | 09 | 001 | 002 | 003 | x (clear) |
-
-As a grid (row prefix + column digit):
-
-| Prefix | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| (none) | C | D | A | - | B | O | I | F | E |
-| 0 | G | J | L | M | N | P | Q | R | S |
-| 00 | T | U | V | | | | | | |
-
-K, W, Y and Z are not attested; the single digit 4 never occurs as a letter.
-
 ### R letters family
 
 🚩 Not reported yet. Three ads headed R. with one or more numbers: R. 4. (November 1877), R, 2, (August 1879) and R. 3, 8, 9, (November 1880). All are written in comma-separated letter groups that are not real word breaks. One substitution of letters by letters reads them: good news and a journey that mentions Portugal (1877); two sea baths, no friends and deadly boredom (1879); wishes, love, kisses and 't'adore' (1880). The key follows no rule that we found and differs in two places between the ads: P is k in 1877 and j in 1879, and x is G in 1877 but X in 1879.
@@ -293,6 +235,64 @@ The ads are in [to be reported/1878 SALAM family](<to be reported/1878 SALAM fam
 |---|---|---|---|---|---|---|---|---|---|
 | Plain | hier | le | rayon | abscence | tenébrosity | yeux | c'est | dette | d'étoile |
 
+### R family
+
+🚩 Not reported yet. 19 ads, January-October 1879, all signed R. A man (he writes INQUIET, masculine) travels through Cherbourg, Caen, Le Mans, Angers, Nantes, Saint-Brieuc, Rennes, Moulins, Bourges, Tours and Lille. He sets meetings and poste-restante letters with a woman, apparently Marthe (18790727). Each letter becomes a digit code: nine letters are single digits, nine are 0 + a digit and T, U, V are 00 + a digit. Word breaks are kept; town names, the letters h and x, and some numbers are printed in clear.
+
+The ads are in [to be reported/1879 R family](<to be reported/1879 R family/README.md>).
+
+| Plain | A | B | C | D | E | F | G | H | I | J | L | M | N | O | P | Q | R | S | T | U | V | X |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 3 | 5 | 1 | 2 | 9 | 8 | 01 | h (clear) | 7 | 02 | 03 | 04 | 05 | 6 | 06 | 07 | 08 | 09 | 001 | 002 | 003 | x (clear) |
+
+As a grid (row prefix + column digit):
+
+| Prefix | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| (none) | C | D | A | - | B | O | I | F | E |
+| 0 | G | J | L | M | N | P | Q | R | S |
+| 00 | T | U | V | | | | | | |
+
+K, W, Y and Z are not attested; the single digit 4 never occurs as a letter.
+
+### N. D. J. family
+
+🚩 Not reported yet. 12 ads, June 1879 - November 1883. The first two are headed N. D. J. A couple write to each other in French. He is 'tout à fait fou de ma Dja'. She signs once as 'ta petite fem[me]'. The ads mention letters to Cambrai, 'je t'adore', 'je brûle de te revoir' and 'mille bais[ers]'. The cipher is a polyphonic substitution: only 13 symbols are used, the digits 1-9 and 0 and the letters n, d, j. Seven of them stand for two letters each (1 = E or V, 2 = L or T, 3 = N or H, 6 = U or F, 7 = D or P, 8 = O or J, 9 = B or Q), and the reader picks the letter that makes sense. Commas, spaces and full stops are put in at random and do not mark word breaks.
+
+The ads are in [to be reported/1879-1883 N. D. J. family](<to be reported/1879-1883 N. D. J. family/README.md>).
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | n | 9 | 4 | 7 | 1 | 6 | · | 3 (?) | 5 | 8 | · | 2 | d | 3 | 8 | 7 | 9 | 0 | j | 2 | 6 | 1 | · | · | · | · |
+
+| Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | n | d | j |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Plain | E, V | L, T | N, H (?) | C | I | U, F | D, P | O, J | B, Q | R | A | M | S |
+
+Use counts in the 12 readings: 1 = E 74 / V 9; 2 = T 32 / L 15; 3 = N 11 / H 1; 6 = U 21 / F 3; 7 = D 25 / P 10; 8 = O 18 / J 18; 9 = B 15 / Q 3; 0 = R 30; n = A 51; d = M 21; j = S 27; 4 = C 9; 5 = I 41. G, K, W, X, Y, Z do not occur.
+
+### L. C. 15 family
+
+🚩 Not reported yet. 14 ads headed *L. C. 15* (one transcribed *L. G. 15*), August 1879 - April 1881: love messages in very short French, with the words run together and cut short (*Vais bien. T'adore. Reçu lettre. Rentre lundi Paris.*). The 1879 writer is a man (*revenu*, *seul*). Each letter is replaced by a digit or a different lower-case letter; one symbol stands for OU (i) and one for EU (1), and S has two symbols (0 and o). Many ads end with *V. b. M. b.* Two ads of 1879-1880 (18791021, 18801010) are only partly read and stay unsolved; the six later ads with the same heading (August 1881 - July 1882) use other symbols and a system that was not identified.
+
+The ads are in [to be reported/1879-1881 L. C. 15 family](<to be reported/1879-1881 L. C. 15 family/README.md>).
+
+| Plain | A | B | C | D | E | F | G | H | I | J | L | M | N | O | P | Q | R | S | T | U | V | X | Z | OU | EU |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 3 | s | h | p | m | 4 | b | r | 7 | u | 2 | y | g | t | 8 | a | 6 | 0, o | 9 | d | 5 | q | n | i | 1 |
+
+### Jane family
+
+🚩 Not reported yet. 2 ads signed Jane, 6 and 8 September 1886. The 6 September ad is a love note (Je t'aime et vis dans ta pensée. Mon cœur saigne et souffre de notre séparation à perpétuité). The 8 September ad follows it: the newspaper is too small for all the kisses, caresses and feelings 'que j'envoie Hôtel de Genève'. Each letter is written as its position in the alphabet counted from A = 0 (B = 1 ... V = 21). The vowels can also be written as any number in a range: A = 25 or 30-39, E = 40-49, I = 50-59, O = 60-69, U = 70-79. Doubled letters are written only once.
+
+The ads are in [to be reported/1886 Jane family](<to be reported/1886 Jane family/README.md>).
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 25, 30-39 | 1 | 2 | 3 | 4, 40-49 | 5 | 6 | 7 | 8, 50-59 | 9 | (10) | 11 | 12 | 13 | 14, 60-69 | 15 | 16 | 17 | 18 | 19 | 20, 70-79 | 21 | (22) | (23) | (24) | ? |
+
+(K W X Y do not occur and are inferred from the position rule. Z does not occur: 25 is used for A. 0 is never used.)
+
 ### Simple keys
 
 19 ads with keys of their own: Caesar shifts (some on the 25-letter alphabet without W), Atbash and variants, and a vowel substitution. The key of each ad is in the table below.
@@ -303,7 +303,7 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 
 | # | Date | Reference | Family | Key | File |
 |---|---|---|---|---|---|
-| 1 | Jeudi 21.6.1877 | 18770621-LABUNOW | 🚩 [Simple key](#simple-keys) | Reciprocal letter pairs M-A G-E R-O L-I P-U T-Y (key word = the signature MA-GE-RO-LI-PU-TY), other letters unchanged — verification pending | [Jeudi 21.6.1877 - 18770621-LABUNOW.md](<to be reported/1877-1900 simple keys/Jeudi 21.6.1877 - 18770621-LABUNOW.md>) |
+| 1 | Jeudi 21.6.1877 | 18770621-LABUNOW | 🚩 [Simple key](#simple-keys) | Reciprocal letter pairs M-A G-E R-O L-I P-U T-Y (key word = the signature MA-GE-RO-LI-PU-TY), other letters unchanged | [Jeudi 21.6.1877 - 18770621-LABUNOW.md](<to be reported/1877-1900 simple keys/Jeudi 21.6.1877 - 18770621-LABUNOW.md>) |
 | 2 | Mardi 28.8.1877 | 18770828-VTAJ | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Mardi 28.8.1877 - 18770828-VTAJ.md](<1877-1879 VTA family/Mardi 28.8.1877 - 18770828-VTAJ.md>) |
 | 3 | Samedi 1.9.1877 | 18770901-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Samedi 1.9.1877 - 18770901-VTA.md](<1877-1879 VTA family/Samedi 1.9.1877 - 18770901-VTA.md>) |
 | 4 | Vendredi 14.9.1877 | 18770914-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Vendredi 14.9.1877 - 18770914-VTA.md](<1877-1879 VTA family/Vendredi 14.9.1877 - 18770914-VTA.md>) |
@@ -318,7 +318,7 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 13 | Mardi 23.10.1877 | 18771023-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Mardi 23.10.1877 - 18771023-VTA.md](<1877-1879 VTA family/Mardi 23.10.1877 - 18771023-VTA.md>) |
 | 14 | Mercredi 31.10.1877 | 18771031-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h (reading partly uncertain) | [Mercredi 31.10.1877 - 18771031-VTA.md](<1877-1879 VTA family/Mercredi 31.10.1877 - 18771031-VTA.md>) |
 | 15 | Mardi 6.11.1877 | 18771106-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Mardi 6.11.1877 - 18771106-VTA.md](<1877-1879 VTA family/Mardi 6.11.1877 - 18771106-VTA.md>) |
-| 16 | Jeudi 8.11.1877 | 18771108-R | 🚩 [R letters](#r-letters-family) | R key with P = k and x = G (reading partly uncertain) — verification pending | [Jeudi 8.11.1877 - 18771108-R.md](<to be reported/1877-1880 R letters family/Jeudi 8.11.1877 - 18771108-R.md>) |
+| 16 | Jeudi 8.11.1877 | 18771108-R | 🚩 [R letters](#r-letters-family) | R key with P = k and x = G (reading partly uncertain) | [Jeudi 8.11.1877 - 18771108-R.md](<to be reported/1877-1880 R letters family/Jeudi 8.11.1877 - 18771108-R.md>) |
 | 17 | Vendredi 9.11.1877 | 18771109-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h (reading partly uncertain) | [Vendredi 9.11.1877 - 18771109-VTA.md](<1877-1879 VTA family/Vendredi 9.11.1877 - 18771109-VTA.md>) |
 | 18 | Dimanche 11.11.1877 | 18771111-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Dimanche 11.11.1877 - 18771111-VTA.md](<1877-1879 VTA family/Dimanche 11.11.1877 - 18771111-VTA.md>) |
 | 19 | Vendredi 7.12.1877 | 18771207-VTA | [VTA](#vta-family) | homophonic: A=m B=n C=o/0 D=p E=8/7 F=q/9 G=r H=s I,J=t/u K=z/u L=v/g M=+ N=5/6 O=x P=y Q=a R=l/c/1 S=4/3/9/a T=2/1 U=d V=e W=f X=g Y=h | [Vendredi 7.12.1877 - 18771207-VTA.md](<1877-1879 VTA family/Vendredi 7.12.1877 - 18771207-VTA.md>) |
@@ -346,21 +346,21 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 41 | Jeudi 24.4.1879 | 18790424 | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Jeudi 24.4.1879 - 18790424.md](<to be reported/1879 R family/Jeudi 24.4.1879 - 18790424.md>) |
 | 42 | Vendredi 2.5.1879 | 18790502 | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Vendredi 2.5.1879 - 18790502.md](<to be reported/1879 R family/Vendredi 2.5.1879 - 18790502.md>) |
 | 43 | Vendredi 16.5.1879 | 18790516 | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Vendredi 16.5.1879 - 18790516.md](<to be reported/1879 R family/Vendredi 16.5.1879 - 18790516.md>) |
-| 44 | Mardi 3.6.1879 | 18790603-NDJ | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Mardi 3.6.1879 - 18790603-NDJ.md](<to be reported/1879-1883 N. D. J. family/Mardi 3.6.1879 - 18790603-NDJ.md>) |
-| 45 | Vendredi 6.6.1879 | 18790606-NDJ | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Vendredi 6.6.1879 - 18790606-NDJ.md](<to be reported/1879-1883 N. D. J. family/Vendredi 6.6.1879 - 18790606-NDJ.md>) |
+| 44 | Mardi 3.6.1879 | 18790603-NDJ | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Mardi 3.6.1879 - 18790603-NDJ.md](<to be reported/1879-1883 N. D. J. family/Mardi 3.6.1879 - 18790603-NDJ.md>) |
+| 45 | Vendredi 6.6.1879 | 18790606-NDJ | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Vendredi 6.6.1879 - 18790606-NDJ.md](<to be reported/1879-1883 N. D. J. family/Vendredi 6.6.1879 - 18790606-NDJ.md>) |
 | 46 | Mercredi 25.6.1879 | 18790625 | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear (reading partly uncertain) | [Mercredi 25.6.1879 - 18790625.md](<to be reported/1879 R family/Mercredi 25.6.1879 - 18790625.md>) |
 | 47 | Dimanche 27.7.1879 | 18790727 | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Dimanche 27.7.1879 - 18790727.md](<to be reported/1879 R family/Dimanche 27.7.1879 - 18790727.md>) |
 | 48 | Vendredi 8.8.1879 | 18790808-LGR | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Vendredi 8.8.1879 - 18790808-LGR.md](<1879-1882 L. R. G. family/Vendredi 8.8.1879 - 18790808-LGR.md>) |
 | 49 | Samedi 9.8.1879 | 18790809-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together | [Samedi 9.8.1879 - 18790809-LC15.md](<to be reported/1879-1881 L. C. 15 family/Samedi 9.8.1879 - 18790809-LC15.md>) |
 | 50 | Dimanche 10.8.1879 | 18790810 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Dimanche 10.8.1879 - 18790810.md](<1879-1889 47 and 2 F. family/Dimanche 10.8.1879 - 18790810.md>) |
 | 51 | Mardi 12.8.1879 | 18790812-SigneR | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Mardi 12.8.1879 - 18790812-SigneR.md](<to be reported/1879 R family/Mardi 12.8.1879 - 18790812-SigneR.md>) |
-| 52 | Jeudi 14.8.1879 | 18790814-R | 🚩 [R letters](#r-letters-family) | R key with P = j, x = X, r = D — verification pending | [Jeudi 14.8.1879 - 18790814-R.md](<to be reported/1877-1880 R letters family/Jeudi 14.8.1879 - 18790814-R.md>) |
+| 52 | Jeudi 14.8.1879 | 18790814-R | 🚩 [R letters](#r-letters-family) | R key with P = j, x = X, r = D | [Jeudi 14.8.1879 - 18790814-R.md](<to be reported/1877-1880 R letters family/Jeudi 14.8.1879 - 18790814-R.md>) |
 | 53 | Samedi 16.8.1879 | 18790816-LRG | [L. R. G.](#l-r-g-family) | 0-9 = M T I S A N E R O U, other letters unchanged | [Samedi 16.8.1879 - 18790816-LRG.md](<1879-1882 L. R. G. family/Samedi 16.8.1879 - 18790816-LRG.md>) |
 | 54 | Vendredi 29.8.1879 | 18790829-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Vendredi 29.8.1879 - 18790829-LRG.md](<1879-1882 L. R. G. family/Vendredi 29.8.1879 - 18790829-LRG.md>) |
 | 55 | Vendredi 29.8.1879 | 18790829-SigneR | 🚩 [R](#r-family) | 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear | [Vendredi 29.8.1879 - 18790829-SigneR.md](<to be reported/1879 R family/Vendredi 29.8.1879 - 18790829-SigneR.md>) |
 | 56 | Mardi 2.9.1879 | 18790902-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Mardi 2.9.1879 - 18790902-LRG.md](<1879-1882 L. R. G. family/Mardi 2.9.1879 - 18790902-LRG.md>) |
 | 57 | Lundi 15.9.1879 | 18790915-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 15.9.1879 - 18790915-LRG.md](<1879-1882 L. R. G. family/Lundi 15.9.1879 - 18790915-LRG.md>) |
-| 58 | Lundi 15.9.1879 | 18790915-OR | 🚩 [Simple key](#simple-keys) | Caesar +9 on the 25-letter alphabet without W (plain = cipher - 9) — verification pending | [Lundi 15.9.1879 - 18790915-OR.md](<to be reported/1877-1900 simple keys/Lundi 15.9.1879 - 18790915-OR.md>) |
+| 58 | Lundi 15.9.1879 | 18790915-OR | 🚩 [Simple key](#simple-keys) | Caesar +9 on the 25-letter alphabet without W (plain = cipher - 9) | [Lundi 15.9.1879 - 18790915-OR.md](<to be reported/1877-1900 simple keys/Lundi 15.9.1879 - 18790915-OR.md>) |
 | 59 | Mercredi 17.9.1879 | 18790917-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together | [Mercredi 17.9.1879 - 18790917-LC15.md](<to be reported/1879-1881 L. C. 15 family/Mercredi 17.9.1879 - 18790917-LC15.md>) |
 | 60 | Mercredi 24.9.1879 | 18790924-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together | [Mercredi 24.9.1879 - 18790924-LC15.md](<to be reported/1879-1881 L. C. 15 family/Mercredi 24.9.1879 - 18790924-LC15.md>) |
 | 61 | Jeudi 25.9.1879 | 18790925-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Jeudi 25.9.1879 - 18790925-LRG.md](<1879-1882 L. R. G. family/Jeudi 25.9.1879 - 18790925-LRG.md>) |
@@ -374,7 +374,7 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 69 | Mercredi 10.12.1879 | 18791210-4747 | [4747](#4747-family) | A=3 B=4 C=5 ... V=24 X=25 Y=26 Z=27 (alphabet without W, position + 2) | [Mercredi 10.12.1879 - 18791210-4747.md](<1879 4747 family/Mercredi 10.12.1879 - 18791210-4747.md>) |
 | 70 | Vendredi 19.12.1879 | 18791219-4747 | [4747](#4747-family) | A=3 B=4 C=5 ... V=24 X=25 Y=26 Z=27 (alphabet without W, position + 2) | [Vendredi 19.12.1879 - 18791219-4747.md](<1879 4747 family/Vendredi 19.12.1879 - 18791219-4747.md>) |
 | 71 | Mardi 30.12.1879 | 18791230-4 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mardi 30.12.1879 - 18791230-4.md](<1879-1889 47 and 2 F. family/Mardi 30.12.1879 - 18791230-4.md>) |
-| 72 | Lundi 22.3.1880 | 18800322 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Lundi 22.3.1880 - 18800322.md](<to be reported/1879-1883 N. D. J. family/Lundi 22.3.1880 - 18800322.md>) |
+| 72 | Lundi 22.3.1880 | 18800322 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Lundi 22.3.1880 - 18800322.md](<to be reported/1879-1883 N. D. J. family/Lundi 22.3.1880 - 18800322.md>) |
 | 73 | Lundi 5.7.1880 | 18800705-LRG | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R O U, other letters unchanged | [Lundi 5.7.1880 - 18800705-LRG.md](<1879-1882 L. R. G. family/Lundi 5.7.1880 - 18800705-LRG.md>) |
 | 74 | Samedi 28.8.1880 | 18800828-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together (reading partly uncertain) | [Samedi 28.8.1880 - 18800828-LC15.md](<to be reported/1879-1881 L. C. 15 family/Samedi 28.8.1880 - 18800828-LC15.md>) |
 | 75 | Dimanche 5.9.1880 | 18800905-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together (reading partly uncertain) | [Dimanche 5.9.1880 - 18800905-LC15.md](<to be reported/1879-1881 L. C. 15 family/Dimanche 5.9.1880 - 18800905-LC15.md>) |
@@ -384,26 +384,26 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 79 | Dimanche 3.10.1880 | 18801003-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together | [Dimanche 3.10.1880 - 18801003-LC15.md](<to be reported/1879-1881 L. C. 15 family/Dimanche 3.10.1880 - 18801003-LC15.md>) |
 | 80 | Mardi 19.10.1880 | 18801019-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together (reading partly uncertain) | [Mardi 19.10.1880 - 18801019-LC15.md](<to be reported/1879-1881 L. C. 15 family/Mardi 19.10.1880 - 18801019-LC15.md>) |
 | 81 | Mardi 26.10.1880 | 18801026-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together (reading partly uncertain) | [Mardi 26.10.1880 - 18801026-LC15.md](<to be reported/1879-1881 L. C. 15 family/Mardi 26.10.1880 - 18801026-LC15.md>) |
-| 82 | Vendredi 5.11.1880 | 18801105-R | 🚩 [R letters](#r-letters-family) | R key with r = D (reading partly uncertain) — verification pending | [Vendredi 5.11.1880 - 18801105-R.md](<to be reported/1877-1880 R letters family/Vendredi 5.11.1880 - 18801105-R.md>) |
-| 83 | Jeudi 25.11.1880 | 18801125-7 | 🚩 [Simple key](#simple-keys) | Atbash on the 25-letter alphabet without W (reading partly uncertain) — verification pending | [Jeudi 25.11.1880 - 18801125-7.md](<to be reported/1877-1900 simple keys/Jeudi 25.11.1880 - 18801125-7.md>) |
+| 82 | Vendredi 5.11.1880 | 18801105-R | 🚩 [R letters](#r-letters-family) | R key with r = D (reading partly uncertain) | [Vendredi 5.11.1880 - 18801105-R.md](<to be reported/1877-1880 R letters family/Vendredi 5.11.1880 - 18801105-R.md>) |
+| 83 | Jeudi 25.11.1880 | 18801125-7 | 🚩 [Simple key](#simple-keys) | Atbash on the 25-letter alphabet without W (reading partly uncertain) | [Jeudi 25.11.1880 - 18801125-7.md](<to be reported/1877-1900 simple keys/Jeudi 25.11.1880 - 18801125-7.md>) |
 | 84 | Vendredi 3.12.1880 | 18801203-EFGH | [Simple key](#simple-keys) | Atbash on 25-letter alphabet without W | [Vendredi 3.12.1880 - 18801203-EFGH.md](<1880-1899 simple keys/Vendredi 3.12.1880 - 18801203-EFGH.md>) |
 | 85 | Mercredi 2.2.1881 | 18810202 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Mercredi 2.2.1881 - 18810202.md](<1879-1889 47 and 2 F. family/Mercredi 2.2.1881 - 18810202.md>) |
-| 86 | Jeudi 14.4.1881 | 18810414 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls — verification pending | [Jeudi 14.4.1881 - 18810414.md](<to be reported/1879-1883 N. D. J. family/Jeudi 14.4.1881 - 18810414.md>) |
-| 87 | Dimanche 24.4.1881 | 18810424 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Dimanche 24.4.1881 - 18810424.md](<to be reported/1879-1883 N. D. J. family/Dimanche 24.4.1881 - 18810424.md>) |
+| 86 | Jeudi 14.4.1881 | 18810414 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls | [Jeudi 14.4.1881 - 18810414.md](<to be reported/1879-1883 N. D. J. family/Jeudi 14.4.1881 - 18810414.md>) |
+| 87 | Dimanche 24.4.1881 | 18810424 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Dimanche 24.4.1881 - 18810424.md](<to be reported/1879-1883 N. D. J. family/Dimanche 24.4.1881 - 18810424.md>) |
 | 88 | Dimanche 24.4.1881 | 18810424-LC15 | 🚩 [L. C. 15](#l-c-15-family) | A-Z → 3 s h p m 4 b r 7 u · 2 y g t 8 a 6 0/o 9 d 5 · q · n (K W Y not seen), OU = i, EU = 1; words run together (reading partly uncertain) | [Dimanche 24.4.1881 - 18810424-LC15.md](<to be reported/1879-1881 L. C. 15 family/Dimanche 24.4.1881 - 18810424-LC15.md>) |
 | 89 | Jeudi 9.6.1881 | 18810609-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Jeudi 9.6.1881 - 18810609-8.md](<1881-1887 one writer/Jeudi 9.6.1881 - 18810609-8.md>) |
-| 90 | Vendredi 1.7.1881 | 18810701-ANONYME | 🚩 [Simple key](#simple-keys) | A=r C=n D=t E=l G=v I=d J=x L=s M=p N=e O=i P=b R=h S=a T=g U=j V=k (reading partly uncertain) — verification pending | [Vendredi 1.7.1881 - 18810701-ANONYME.md](<to be reported/1877-1900 simple keys/Vendredi 1.7.1881 - 18810701-ANONYME.md>) |
+| 90 | Vendredi 1.7.1881 | 18810701-ANONYME | 🚩 [Simple key](#simple-keys) | A=r C=n D=t E=l G=v I=d J=x L=s M=p N=e O=i P=b R=h S=a T=g U=j V=k (reading partly uncertain) | [Vendredi 1.7.1881 - 18810701-ANONYME.md](<to be reported/1877-1900 simple keys/Vendredi 1.7.1881 - 18810701-ANONYME.md>) |
 | 91 | Dimanche 31.7.1881 | 18810731-LB48 | [Simple key](#simple-keys) | Atbash | [Dimanche 31.7.1881 - 18810731-LB48.md](<1880-1899 simple keys/Dimanche 31.7.1881 - 18810731-LB48.md>) |
 | 92 | Mercredi 12.10.1881 | 18811012 | [Berthe](#berthe-family) | A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) | [Mercredi 12.10.1881 - 18811012.md](<1881-1882 Berthe family/Mercredi 12.10.1881 - 18811012.md>) |
-| 93 | Dimanche 16.10.1881 | 18811016-J | 🚩 [Simple key](#simple-keys) | Atbash on the 25-letter alphabet without W — verification pending | [Dimanche 16.10.1881 - 18811016-J.md](<to be reported/1877-1900 simple keys/Dimanche 16.10.1881 - 18811016-J.md>) |
+| 93 | Dimanche 16.10.1881 | 18811016-J | 🚩 [Simple key](#simple-keys) | Atbash on the 25-letter alphabet without W | [Dimanche 16.10.1881 - 18811016-J.md](<to be reported/1877-1900 simple keys/Dimanche 16.10.1881 - 18811016-J.md>) |
 | 94 | Lundi 7.11.1881 | 18811107 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Lundi 7.11.1881 - 18811107.md](<1879-1889 47 and 2 F. family/Lundi 7.11.1881 - 18811107.md>) |
 | 95 | Samedi 19.11.1881 | 18811119-ZZ | [Berthe](#berthe-family) | A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain) | [Samedi 19.11.1881 - 18811119-ZZ.md](<1881-1882 Berthe family/Samedi 19.11.1881 - 18811119-ZZ.md>) |
-| 96 | Samedi 11.2.1882 | 18820211 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls — verification pending | [Samedi 11.2.1882 - 18820211.md](<to be reported/1879-1883 N. D. J. family/Samedi 11.2.1882 - 18820211.md>) |
+| 96 | Samedi 11.2.1882 | 18820211 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls | [Samedi 11.2.1882 - 18820211.md](<to be reported/1879-1883 N. D. J. family/Samedi 11.2.1882 - 18820211.md>) |
 | 97 | Jeudi 9.3.1882 | 18820309-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 9.3.1882 - 18820309-7.md](<1881-1887 one writer/Jeudi 9.3.1882 - 18820309-7.md>) |
 | 98 | Samedi 11.3.1882 | 18820311-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Samedi 11.3.1882 - 18820311-7.md](<1881-1887 one writer/Samedi 11.3.1882 - 18820311-7.md>) |
-| 99 | Mercredi 5.4.1882 | 18820405 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls — verification pending | [Mercredi 5.4.1882 - 18820405.md](<to be reported/1879-1883 N. D. J. family/Mercredi 5.4.1882 - 18820405.md>) |
-| 100 | Vendredi 7.4.1882 | 18820407-2 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Vendredi 7.4.1882 - 18820407-2.md](<to be reported/1879-1883 N. D. J. family/Vendredi 7.4.1882 - 18820407-2.md>) |
-| 101 | Samedi 15.4.1882 | 18820415 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls — verification pending | [Samedi 15.4.1882 - 18820415.md](<to be reported/1879-1883 N. D. J. family/Samedi 15.4.1882 - 18820415.md>) |
+| 99 | Mercredi 5.4.1882 | 18820405 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls | [Mercredi 5.4.1882 - 18820405.md](<to be reported/1879-1883 N. D. J. family/Mercredi 5.4.1882 - 18820405.md>) |
+| 100 | Vendredi 7.4.1882 | 18820407-2 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Vendredi 7.4.1882 - 18820407-2.md](<to be reported/1879-1883 N. D. J. family/Vendredi 7.4.1882 - 18820407-2.md>) |
+| 101 | Samedi 15.4.1882 | 18820415 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls | [Samedi 15.4.1882 - 18820415.md](<to be reported/1879-1883 N. D. J. family/Samedi 15.4.1882 - 18820415.md>) |
 | 102 | Samedi 6.5.1882 | 18820506-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Samedi 6.5.1882 - 18820506-7.md](<1881-1887 one writer/Samedi 6.5.1882 - 18820506-7.md>) |
 | 103 | Samedi 20.5.1882 | 18820520 | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Samedi 20.5.1882 - 18820520.md](<1882-1886 B family/Samedi 20.5.1882 - 18820520.md>) |
 | 104 | Jeudi 1.6.1882 | 18820601-5 | [Berthe](#berthe-family) | A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain) | [Jeudi 1.6.1882 - 18820601-5.md](<1881-1882 Berthe family/Jeudi 1.6.1882 - 18820601-5.md>) |
@@ -415,7 +415,7 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 110 | Vendredi 14.7.1882 | 18820714-M | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Vendredi 14.7.1882 - 18820714-M.md](<1879-1882 L. R. G. family/Vendredi 14.7.1882 - 18820714-M.md>) |
 | 111 | Mardi 18.7.1882 | 18820718 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Mardi 18.7.1882 - 18820718.md](<1879-1882 L. R. G. family/Mardi 18.7.1882 - 18820718.md>) |
 | 112 | Samedi 22.7.1882 | 18820722 | [L. R. G.](#l-r-g-family) | 0-9 = L T I S A N E R U O, other letters unchanged | [Samedi 22.7.1882 - 18820722.md](<1879-1882 L. R. G. family/Samedi 22.7.1882 - 18820722.md>) |
-| 113 | Samedi 12.8.1882 | 18820812 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Samedi 12.8.1882 - 18820812.md](<to be reported/1879-1883 N. D. J. family/Samedi 12.8.1882 - 18820812.md>) |
+| 113 | Samedi 12.8.1882 | 18820812 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Samedi 12.8.1882 - 18820812.md](<to be reported/1879-1883 N. D. J. family/Samedi 12.8.1882 - 18820812.md>) |
 | 114 | Mardi 22.8.1882 | 18820822-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Mardi 22.8.1882 - 18820822-B.md](<1882-1886 B family/Mardi 22.8.1882 - 18820822-B.md>) |
 | 115 | Vendredi 8.9.1882 | 18820908-B | [B.](#b-family) | L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged | [Vendredi 8.9.1882 - 18820908-B.md](<1882-1886 B family/Vendredi 8.9.1882 - 18820908-B.md>) |
 | 116 | Samedi 11.11.1882 | 18821111-CH | [C. H.](#c-h-family) | Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W | [Samedi 11.11.1882 - 18821111-CH.md](<1882-1886 C. H. family/Samedi 11.11.1882 - 18821111-CH.md>) |
@@ -427,13 +427,13 @@ The ads and their scans are in [1880-1899 simple keys](<1880-1899 simple keys/RE
 | 122 | Dimanche 25.2.1883 | 18830225-YOU | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Dimanche 25.2.1883 - 18830225-YOU.md](<1881-1887 one writer/Dimanche 25.2.1883 - 18830225-YOU.md>) |
 | 123 | Mercredi 28.2.1883 | 18830228-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mercredi 28.2.1883 - 18830228-7.md](<1881-1887 one writer/Mercredi 28.2.1883 - 18830228-7.md>) |
 | 124 | Jeudi 1.3.1883 | 18830301-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 1.3.1883 - 18830301-7.md](<1881-1887 one writer/Jeudi 1.3.1883 - 18830301-7.md>) |
-| 125 | Mardi 27.3.1883 | 18830327 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Mardi 27.3.1883 - 18830327.md](<to be reported/1879-1883 N. D. J. family/Mardi 27.3.1883 - 18830327.md>) |
+| 125 | Mardi 27.3.1883 | 18830327 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Mardi 27.3.1883 - 18830327.md](<to be reported/1879-1883 N. D. J. family/Mardi 27.3.1883 - 18830327.md>) |
 | 126 | Vendredi 1.6.1883 | 18830601-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Vendredi 1.6.1883 - 18830601-7.md](<1881-1887 one writer/Vendredi 1.6.1883 - 18830601-7.md>) |
 | 127 | Dimanche 3.6.1883 | 18830603-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 3.6.1883 - 18830603-8.md](<1881-1887 one writer/Dimanche 3.6.1883 - 18830603-8.md>) |
 | 128 | Mardi 5.6.1883 | 18830605-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 5.6.1883 - 18830605-7.md](<1881-1887 one writer/Mardi 5.6.1883 - 18830605-7.md>) |
 | 129 | Jeudi 7.6.1883 | 18830607-8 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 7.6.1883 - 18830607-8.md](<1881-1887 one writer/Jeudi 7.6.1883 - 18830607-8.md>) |
 | 130 | Mardi 12.6.1883 | 18830612-5 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Mardi 12.6.1883 - 18830612-5.md](<1881-1887 one writer/Mardi 12.6.1883 - 18830612-5.md>) |
-| 131 | Jeudi 15.11.1883 | 18831115 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) — verification pending | [Jeudi 15.11.1883 - 18831115.md](<to be reported/1879-1883 N. D. J. family/Jeudi 15.11.1883 - 18831115.md>) |
+| 131 | Jeudi 15.11.1883 | 18831115 | 🚩 [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain) | [Jeudi 15.11.1883 - 18831115.md](<to be reported/1879-1883 N. D. J. family/Jeudi 15.11.1883 - 18831115.md>) |
 | 132 | Dimanche 25.11.1883 | 18831125-J | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k | [Dimanche 25.11.1883 - 18831125-J.md](<1881-1887 one writer/Dimanche 25.11.1883 - 18831125-J.md>) |
 | 133 | Mardi 27.11.1883 | 18831127-A | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Mardi 27.11.1883 - 18831127-A.md](<1881-1887 one writer/Mardi 27.11.1883 - 18831127-A.md>) |
 | 134 | Jeudi 29.11.1883 | 18831129-R | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (reading partly uncertain) | [Jeudi 29.11.1883 - 18831129-R.md](<1881-1887 one writer/Jeudi 29.11.1883 - 18831129-R.md>) |

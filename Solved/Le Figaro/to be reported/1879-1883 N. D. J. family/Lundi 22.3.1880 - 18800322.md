@@ -1,6 +1,6 @@
 # Lundi 22.3.1880 — 18800322
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18800322](images/18800322.jpg)
 
