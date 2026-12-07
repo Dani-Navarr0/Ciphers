@@ -1,6 +1,6 @@
 # Vendredi 27.12.1878 — 18781227
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18781227](images/18781227.jpg)
 

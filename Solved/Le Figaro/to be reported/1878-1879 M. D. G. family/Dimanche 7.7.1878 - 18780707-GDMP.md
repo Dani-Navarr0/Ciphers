@@ -1,6 +1,6 @@
 # Dimanche 7.7.1878 — 18780707-GDMP
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18780707-GDMP](images/18780707-GDMP.jpg)
 
