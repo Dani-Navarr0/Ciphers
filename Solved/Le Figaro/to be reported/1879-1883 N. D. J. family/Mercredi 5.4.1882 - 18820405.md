@@ -1,0 +1,47 @@
+# Mercredi 5.4.1882 — 18820405
+
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+
+![18820405](images/18820405.jpg)
+
+Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820405.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
+
+**Ciphertext**
+
+261j 2868, dn78, n 212, n5 8, 1 7, nj 95137, 0861, 1 8, 1675.
+
+---
+
+## Solution
+
+**Cipher method:** Polyphonic substitution: 13 symbols (1-9, 0, n, d, j) for the letters, seven of them standing for two letters each. Punctuation and spaces are random nulls.
+
+**Key:** 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls
+
+| Plain | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | n | 9 | 4 | 7 | 1 | 6 | · | 3 (?) | 5 | 8 | · | 2 | d | 3 | 8 | 7 | 9 | 0 | j | 2 | 6 | 1 | · | · | · | · |
+
+| Cipher | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | n | d | j |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Plain | E, V | L, T | N, H (?) | C | I | U, F | D, P | O, J | B, Q | R | A | M | S |
+
+Use counts in the 12 readings: 1 = E 74 / V 9; 2 = T 32 / L 15; 3 = N 11 / H 1; 6 = U 21 / F 3; 7 = D 25 / P 10; 8 = O 18 / J 18; 9 = B 15 / Q 3; 0 = R 30; n = A 51; d = M 21; j = S 27; 4 = C 9; 5 = I 41. G, K, W, X, Y, Z do not occur.
+
+**Raw decryption**
+
+> TUES TOUJ, MADJ, A TEL, AI J, E P, AS BIENP, ROUV, E J, EUDI.
+
+**Plaintext (French)**
+
+> Tu es touj[ours] ma Dja. Te l'ai-je pas bien prouvé jeudi ?
+
+**English translation**
+
+> You are still my Dja. Didn't I prove it to you well on Thursday?
+
+**Notes**
+
+- The polyphony is clear in this ad: 2 = T in TU, TOUJ and TE, and 2 = L in L'AI. 1 = V in PROUVE and 1 = E elsewhere. 8 = O in TOUJ and 8 = J in DJA, JE and JEUDI.
+
+Solved by Daniel Navarro (dnl) - 07/12/2026
