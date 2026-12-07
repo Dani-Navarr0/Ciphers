@@ -1,6 +1,6 @@
 # Lundi 7.4.1884 — 18840407-K2K
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18840407-K2K](images/18840407-K2K.jpg)
 

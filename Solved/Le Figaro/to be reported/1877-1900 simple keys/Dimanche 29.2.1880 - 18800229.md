@@ -1,6 +1,6 @@
 # Dimanche 29.2.1880 — 18800229
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18800229](images/18800229.jpg)
 
