@@ -1,6 +1,6 @@
 # Mardi 18.4.1882 — 18820418
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18820418](images/18820418.jpg)
 

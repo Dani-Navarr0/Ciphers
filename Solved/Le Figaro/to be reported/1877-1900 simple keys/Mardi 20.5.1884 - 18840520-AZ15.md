@@ -1,6 +1,6 @@
 # Mardi 20.5.1884 — 18840520-AZ15
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18840520-AZ15](images/18840520-AZ15.jpg)
 

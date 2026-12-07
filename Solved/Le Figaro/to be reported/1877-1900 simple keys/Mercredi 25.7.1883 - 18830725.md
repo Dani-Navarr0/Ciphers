@@ -1,6 +1,6 @@
 # Mercredi 25.7.1883 — 18830725
 
-> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 07/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![18830725](images/18830725.jpg)
 

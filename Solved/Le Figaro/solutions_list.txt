@@ -98,9 +98,14 @@
 18820211 - "Merci de la let[tre]. Moi aussi j'ad[ore], et je baise ma Dja." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls
 18820309-7 - "7. — Yes(?) alw[ays] with you, my dear loved wife. Miss you so much. My flowers not faded, kissed morning and night." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820311-7 - "7. — Long to see my dear face again, cannot live more sans toi, ma femme adorée. Back demain chalet." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
+18820402 - "Henri. Je t'aimerai toujours et je serai fidèle. Je pleure, je n'ai pas le sou, madame ?…? en demande. Réponds-moi de suite. Alice." - A-U → a l i c e e² s t b i² e³ n m o n² g e⁴ n³ t² i³ l² (phrase 'Alice est bien mon gentil …'); Y = o² (inferred); V, W, X, Z unknown (reading partly uncertain)
 18820405 - "Tu es touj[ours] ma Dja. Te l'ai-je pas bien prouvé jeudi ?" - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls
+18820406 - "Pensée. Rap[pelez-]v[ou]s [la] lett[re du] 25 nov[embre]. Chan[gerai](?) jam[ais]. Pitié ! ?lux? P.!" - Atbash on the 25-letter alphabet without W (reading partly uncertain)
 18820407-2 - "Ta petite fem[me] t'ad[ore] et couvre ta ?…? aimée d'ard[ents](?) bais[ers]." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain)
+18820407-G - "Pas moyen [d']écrire. Coûte huit francs [la] ligne. Alice." - A-U → a l i c e e² s t b i² e³ n m o n² g e⁴ n³ t² i³ l² (phrase 'Alice est bien mon gentil …'); Y = o² (inferred); V, W, X, Z unknown
+18820413 - "Êtes s[ans] pitié. Souff[re] aff[reusement], m[ais](?) ne chang[e] pas. Inut[ile d']écrir[e]." - Atbash on the 25-letter alphabet without W
 18820415 - "Je brûle de te le prouver enc[ore] à coups de bais[ers]." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls
+18820418 - "21 ou 28, pa[s] 5 ni 12. Plutô[t] avan[t]. 5 rue (?)… A. X." - Atbash on the 25-letter alphabet without W (reading partly uncertain)
 18820506-7 - "7. — News only hier, so miserable night. Augusta(?) a demandé revenir Boulogne 2 jours, à lundi. Adorée." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820520 - "B. Désolé [de ne] pas te voir. Pars lundi soir pour cinq jours. T'envoie pensées, caresses, baisers." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18820601-5 - "5. — Pourquoi pas écrire ? Fat[igu]é(e)s(?). Grand peine, amie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain)
@@ -130,6 +135,7 @@
 18830605-7 - "7. — Suis si [de] mauv[aise] hum[eur], espérais tant. Tu vois [des] rivaux ? Guéris-le vite, viens, serions si heureux. Ton mari." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830607-8 - "8. — Moth[er] came only hier, hardly back bef[ore] jeudi. Miss you so. Pourrais-tu pas ven[ir] dim[anche] ? Embrasse héliot[rope](?). Glad notes child. Want write you how [much]… Ton mari t'aime." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830612-5 - "5. — Ni méch[ant] ni surt[out] indiff[érent]. Try arrang[e] père, chal[et] Sund[ay]. Love you [de tout] cœur, forever my wife. If back [by] tidal [train] Friday aftern[oon], can you come nine or ten night?" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18830725 - "Alberti : calme, prudence. [Je] voudrais [l']adresse ?…?" - Caesar +4 on the 25-letter alphabet without W (reading partly uncertain)
 18831115 - "Je brûle de te revoir. Ah(?) ! Que je t'aime ! Quand écris[-tu](?) ?" - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain)
 18831125-J - "J. — So sorry not seen you. Pense [à] toi tout [le] jour, portr[ait] dev[ant] moi. Sois pas malh[eureuse] puisque [je] t'aime tant, ma femme." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18831127-A - "A. — Gentil écr[it]. Mind [the] piège: he wants people [to] believe you change[d] because I [am] away. So happy fl[eurs](?). T'aime passi[onnément]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -184,6 +190,7 @@
 18840501-T - "T. — Mon adorée, ma pensée ne te quitte pas. Merc[i]… (?)" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840503-E - "E. — Gêné ici [par] aff[aires] et incert[ain] [de] te voir. Rev[iens] dim[anche] chal[et] ou lund[i] Boul[ogne]. Soig[ne] bien oreill[e]. T'embr[asse], ma femm[e] ad[orée], ma Tilly." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840505-L - "L. — Rentr[e] lund[i] min[uit]. Si privé sans let[tre] de toi, ma femm[e] ad[orée]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18840520-AZ15 - "A. Z. 15. — 25 c[ouran]t, lettr[e] à Vienn[e] pour Mosart. — a. z. 15." - Caesar −8 (= +17) on the 25-letter alphabet without W (A→r)
 18840531-A - "A. — Fig[aro] ins[éré] pas. Si enn[uyé], ma fem[me] chérie, [de] te sav[oir] inquiète." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840531-J - "J. — Merci dét[ails]. Ma pensée est à toi. Je t'aime [de] t[oute] mon âme." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18840602-R - "R. — … (?) bas petits, renv[oie]-les. Vu M. M., knows all. T'embr[asse], t'ad[ore]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -199,6 +206,7 @@
 18840730-CH - "C. H. — V[otre] lettre et v[otre] résolut[ion] m'ont prof[ondément] touché. Ne dout[ez] pas de mon affect[ion] et souv. en vout. f. z. s. d. ... ce que j'ai fait ... [n]otre enfant(?). Écr[ivez] proj[ets] bient[ôt]." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W (reading partly uncertain)
 18840801-Louis - "Louis. Lettre à Douai. Répondez long[ue] let[tre]." - A=o, B-K = 9 8 7 6 5 4 3 2 1 0, L-W = m l k j i h g f e d c b, Z=q (reversed alphabet through the digits)
 18840805-CH - "C. H. — Je pars. Espère encore v[ous] voir chez moi." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W
+18840806-ArH - "Reç[u] jol[i] souv[enir], reg[rette] p[as] pouv[oir] aller v[ous] remer[cier]. Mercre[di](?). A. H." - Caesar +1 on the 25-letter alphabet without W (reading partly uncertain)
 18840810-Louis - "LOUIS. — Suis ...(?). Lettre à D... le ...(?). Écrivez poste restante." - A=o, B-K = 9 8 7 6 5 4 3 2 1 0, L-W = m l k j i h g f e d c b, Z=q (reversed alphabet through the digits) (reading partly uncertain)
 18841005-J - "J. — [Je] ne t'oubl[ie] pas et t'ad[ore], ma pet[ite] femm[e]. Back samedi." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18841106 - "2 F. — Vou[s] [me] trompez cruel[le]men[t]. Adieu, désespér[é]. Bais[ers]." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
