@@ -141,6 +141,7 @@
 18820812 - "Je vais bien. Je t'a[ime](?)… trop. Te désire plus en(n)core." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain)
 18820822-B - "B. — Courage, t'adore, t'envoie long baiser." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18820908-B - "B. Serai samedi [au] train [du] Vésinet. T'aime follement." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
+18821023 - "Tant mieux. R[épon]se (?), mon ange, tardive et pas sûre." - cipher → plain: b R, c A, d O, e A, f G, g D, h T, j M, l P, m N, o Q, q U, r I, s E, t S, u N, x E, aa V, cc X, dd Y(?); i, n unread (reading partly uncertain)
 18821111-CH - "C. H. — Suis bien triste. Pense toujours à vous. Écrivez longuement. Serai ici journée du dix-sept." - Vigenère, key CEAD (shifts 2, 4, 0, 3; ECAD in 1882) on the 25-letter alphabet without W
 18821224-5 - "5. — Triste d'adieu si froid. T'aime quand même, te désire follemen[t], te baise partout, ma Berthe chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
 18830101-B - "B. T'envoie pensées, baisers, tout mon amour." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
@@ -150,6 +151,7 @@
 18830225-YOU - "YOU. — Must be very prud[ent]. Crois seul moy[en] [de] venir vendre[di] ; visite [d'un] tel intérêt [pour] nous, prendr[e] [garde](?). My belov[ed] wife." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830228-7 - "7. — Made me jealous, our girl. Et moi donc, si je m'ennuie ! Si peur [de] revenir… So uneasy [de] te savoir souffrir." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830301-7 - "7. — You are right, but then come [a] quart[er] to one, as if fetching [a] fan; you met me [at the] door. Don't go Chanab(?)… go port[e](?). Back demain minuit. Oh te revoir, ma femme adorée !" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18830304-X - "X. à W. Passe p[oste] r[estante]. Imprudent peut-être à t'adore[r]." - cipher → plain: b R, c A, d O, e A, f G, g D, h T, j M, l P, m N, o Q, q U, r I, s E, t S, u N, x E, aa V, cc X, dd Y(?); i, n unread (reading partly uncertain)
 18830327 - "Parti à re?…? sans te rev[oir](?). Mardi ?…? Mille bais[ers]." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain)
 18830601-7 - "7. — Affec[tion]. Ma petite femme me manque tant, vis [d']espoir. Sois prudente. Je t'aime pour toujours. T'adora[nt]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830603-8 - "8. — Avais écrit — pas [de] fleurs — but I try come. Miss you so. Portr[ait] small consol[ation]. Pensée touj[ours] avec toi. T'adore." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
