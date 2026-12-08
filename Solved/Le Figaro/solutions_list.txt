@@ -412,6 +412,7 @@
 18960823 - "Rappelé à Mer, fam[ille] mal[ade] — pas machiavél[ique], indécis sur program[me], devoir impose le vôtre : l'amitié. RYSK." - Caesar +1
 18960909-57E - "57 E. Imposs[ible] acc[epter] rupture s[an]s explic[ation]. Écr[is] de s[uite]." - Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v)
 18961004-LL - "L. L. — T[u] va[s] b[ien]? — Enfreind[s] (?) pas 6.9. Com[…]-exc[…] (?). Mufl[e]-ador[é] (?)." - Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain)
+18961119-Irma - "Irma. Écris à vos initiales, bur[eau] 78, Dufresnoy." - A=w E=3 I=1 O=5 U=s C=9 L=o N=8 R=4; other letters clear; 78 in italics = clear number
 18961219-Pierre - "PIERRE. Indispensable te voir en personne, mais non pour d'Antin. Te supplie pour la troisième fois [de] fixer rendez-vous." - vowels only: A>B E>F I>K O>P U>X
 18980511 - "MA. — [Le] Fig[aro] n[e] m'emp[êche] p[as de] dir[e] q[ue] je dés[ire] jouir d[an]s t[es] bras. T. à l[…]" - Caesar +1
 18980512 - "130.68. — Tend[re] let[tre] caus[e] gr[ande] joie. T[ou]j[ou]rs trist[e] s[an]s t[oi]. Craintes semb[lent] vain[es] apr[ès] (?) av[oir] vu mari auj[ourd'hui]. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain)

@@ -4,7 +4,7 @@
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every reported solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt).
+A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 1 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list.
 
 ## Families and keys
 
@@ -44,7 +44,7 @@ A one-line summary of every reported solution (`reference - "plaintext" - key`) 
 | [Jane](#jane-family) | 1886 | 2 | letters become their alphabet position counted from A = 0, with extra numbers for the vowels | B-Y → `1-24`; A → `25`, `30-39`; E → `4`, `40-49`; I → `8`, `50-59`; O → `14`, `60-69`; U → `20`, `70-79` |
 | [AVRIL](#avril-family) | 1887-1893 | 3 | word-initial code: each word is reduced to its first letter, written as its position in the alphabet; a few short words in clear | number = alphabet position (A=1 … V=22) of the first letter of each word |
 | [FFCC](#ffcc-family) | 1898 | 2 | Caesar shift +5 on the 25-letter alphabet without W (cipher = plain + 5); only some words enciphered | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e |
-| [Simple keys](#simple-keys) | 1877-1900 | 52 | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
+| [Simple keys](#simple-keys) | 1877-1900 | 52 (+1 🚩) | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
 
 ### One writer, 1881-1887
 
@@ -846,15 +846,16 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 412 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<1877-1900 simple keys/Dimanche 23.8.1896 - 18960823.md>) |
 | 413 | Mercredi 9.9.1896 | 18960909-57E | [Simple key](#simple-keys) | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<1877-1900 simple keys/Mercredi 9.9.1896 - 18960909-57E.md>) |
 | 414 | Dimanche 4.10.1896 | 18961004-LL | [Simple key](#simple-keys) | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<1877-1900 simple keys/Dimanche 4.10.1896 - 18961004-LL.md>) |
-| 415 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1877-1900 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
-| 416 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1877-1900 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
-| 417 | Jeudi 12.5.1898 | 18980512 | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain) | [Jeudi 12.5.1898 - 18980512.md](<1898 FFCC family/Jeudi 12.5.1898 - 18980512.md>) |
-| 418 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<1898-1899 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
-| 419 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
-| 420 | Samedi 17.9.1898 | 18980917 | [2 (1898)](#2-family-1898-1899) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) | [Samedi 17.9.1898 - 18980917.md](<1898-1899 2 family/Samedi 17.9.1898 - 18980917.md>) |
-| 421 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898-1899 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
-| 422 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898-1899 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 423 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
-| 424 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
-| 425 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
-| 426 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 415 | Jeudi 19.11.1896 | 18961119-Irma | 🚩 [Simple key](#simple-keys) | A=w E=3 I=1 O=5 U=s C=9 L=o N=8 R=4; other letters clear; 78 in italics = clear number | [Jeudi 19.11.1896 - 18961119-Irma.md](<to be reported/1896 simple keys/Jeudi 19.11.1896 - 18961119-Irma.md>) |
+| 416 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1877-1900 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
+| 417 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1877-1900 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
+| 418 | Jeudi 12.5.1898 | 18980512 | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain) | [Jeudi 12.5.1898 - 18980512.md](<1898 FFCC family/Jeudi 12.5.1898 - 18980512.md>) |
+| 419 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<1898-1899 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
+| 420 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
+| 421 | Samedi 17.9.1898 | 18980917 | [2 (1898)](#2-family-1898-1899) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) | [Samedi 17.9.1898 - 18980917.md](<1898-1899 2 family/Samedi 17.9.1898 - 18980917.md>) |
+| 422 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898-1899 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
+| 423 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898-1899 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
+| 424 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
+| 425 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
+| 426 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
+| 427 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
