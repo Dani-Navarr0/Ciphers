@@ -156,6 +156,7 @@
 18830605-7 - "7. — Suis si [de] mauv[aise] hum[eur], espérais tant. Tu vois [des] rivaux ? Guéris-le vite, viens, serions si heureux. Ton mari." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830607-8 - "8. — Moth[er] came only hier, hardly back bef[ore] jeudi. Miss you so. Pourrais-tu pas ven[ir] dim[anche] ? Embrasse héliot[rope](?). Glad notes child. Want write you how [much]… Ton mari t'aime." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18830612-5 - "5. — Ni méch[ant] ni surt[out] indiff[érent]. Try arrang[e] père, chal[et] Sund[ay]. Love you [de tout] cœur, forever my wife. If back [by] tidal [train] Friday aftern[oon], can you come nine or ten night?" - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18830720-GIVE - "GIVE. Le cœur tout plein de [30]es pensées [5]accompagnent sans cesse. E. embrasse ten[drement]." - Caesar on the 25-letter alphabet without W: +1 on the odd 5-letter groups, +2 on the even groups (digits not enciphered) (reading partly uncertain)
 18830725 - "Alberti : calme, prudence. [Je] voudrais [l']adresse ?…?" - Caesar +4 on the 25-letter alphabet without W (reading partly uncertain)
 18831115 - "Je brûle de te revoir. Ah(?) ! Que je t'aime ! Quand écris[-tu](?) ?" - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls (reading partly uncertain)
 18831125-J - "J. — So sorry not seen you. Pense [à] toi tout [le] jour, portr[ait] dev[ant] moi. Sois pas malh[eureuse] puisque [je] t'aime tant, ma femme." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -304,6 +305,7 @@
 18860406-A - "A. — Si gent[il] [de] m'env[oyer]… (?) Sage. Love you dearl[y]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860408-U - "U. — Back Sat[urday] chal[et]. Sors soir si… (?) Lund[i] soi[r]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860410-S - "S. — Cr[ains] êtr[e] pris lund[i]. Vi[ens] mard[i]. Rev[iens] sam[edi] ou dim[anche]. Love." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
+18860415-ArH - "Merci d[e] v[otre] sou[venir]. M[on] amour n'éta[it] d[onc] p[as] q[u'un] jeu p[ou]r v[ous] ? Ar H" - Caesar +1 (cipher = plain + 1), the key of the earlier Ar H ad 18840806-ArH; printed 're' stands for the cipher letter v twice (reading partly uncertain)
 18860508-2F - "2 F. — Si heur[eux](?)... Vene[z] p[our] me trah[ir](?)... Dev. a[ba]n[d]on(?) par déses[poir](?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18860515-2F - "2 F. — Me dés[espère](?). P. réf. ven. Effr[ayé](?). Vérit[é]. P. R. N. Mad. ... cr[u]el(?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18860529-P - "P. — Te cherc[hé] [au] départ. M'enn[uie] tant de toi, ma fem[me] chér[ie]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
