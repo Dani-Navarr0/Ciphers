@@ -277,6 +277,7 @@
 18850623-J - "J. — À venir(?), ma chérie, je pense à toi day et nuit." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18850625-E - "E. — Les 2 fois par rid[eau](?), ma chérie. How I miss you." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18850703-B - "B. Silence désole. Envoie souhaits, baisers. A." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
+18850718-12 - "12 P. R. Reçu bien. Toujours tien." - free monoalphabetic substitution; cipher o g k j r l u q f d i = plain R E C U B I N T O J S
 18851020-22 - "22 — J'ét[ais] r[ue de] Riv[oli] à 3 [heures]. Mil[le] reg[rets]. Att[ends] mar[di] 4 à 6 ou mer[credi] dep[uis] 1 [heure]. T'ad[ore]." - Caesar -2
 18851128-P - "P. — M'enn[uie] déj[à] de toi. Si heur[eux] [de ta] lett[re], portr[ait] consol[e] un peu." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18851130-O - "O. — You fail me so much, I feel how I love you, wif[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
