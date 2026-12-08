@@ -353,6 +353,7 @@
 18890109-2F - "2 F. — Timbre mal mis par acciden[t]. Tendres baisers." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18890606-2F - "2 F. — V[eu]x(?) sup[plier] ven[ir] à V. mardi. Désir[e] cons[ulter](?)... direc[t](?)... import[ant](?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18891019-CHERY - "CHERY. Suis [à] Rome : désire nouvelles : écris, amie : pense à toi seule, femme adorée." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25
+18891022-JLX - "J. L. X. Merc[i] d[e] car[esses], mill[e] b[aisers] tend[res], malg[ré] vil[s] jal[oux]." - A E I O U = 1 2 3 4 5, other letters → the previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
 18891101-VE3 - "V. E. 3. Serai huit, quatorze, vingt-deux, pas 15." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18891108-Y7 - "Y7. — Supp[lie](?)... ven[ir]... P. ... T'y sav[oir](?)... B[o]i[s](?). T'ado[re]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891108-CHERY - "Chery. Ta(?) lettre : j[e suis] affolée, mais je ne peux t'aime[r] davantage ; me retrouveras ; t'idolâtr[e]. À(?) 258. Ne doute pas de moi, t'adore." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain)
