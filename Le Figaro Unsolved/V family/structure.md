@@ -79,3 +79,25 @@ A couple that renewed its codebook and its signature at the start of August woul
 proves it: the stems, the shift and the signatures all differ, and Müller's database lists both series as
 undecrypted with no link between them. If it is one couple, the P ads, which carry much more clear text, are the
 better place to start reading the system.
+
+## Shifted words read on 9 December 2026 (second session)
+
+A sweep of all 25 letter shifts over the unread non-code words of the P and V ads gives:
+
+| Ad | Cipher | Shift | Reading | Confidence |
+|---|---|---|---|---|
+| 18960708-P | *ymdcquemf* | +14 | MARQ(E→U)ISAT = MARQUISAT ("première impression marquisat très fav[orable]") | medium: one letter off |
+| 18960707-Jean (P) | *oazctqdu* | +14 | CONQ(H→U)ERI = CONQUÉRI(R) ("surtout conquérir cosio") | medium: one letter off |
+| 18960719-P | *ajpdgzpnz* | **+5** | FOUILEUSE = FOUILLEUSE? ("ibis av. fouil(l)euse ds cam") | medium: clean word, but a different shift |
+| 18961015-A | *nloyf* | +6 | TRUEL, probably CRUEL misprinted ("gardant cruel") | low: one letter off (n printed for w) |
+
+- In both P misreadings the letter that should be U (cipher *g* with shift 14) was printed as another letter
+  (*q*, *t*): the typesetter probably misread the writer's handwritten *g*. Keep this in mind when re-reading
+  the scans: cipher *g* is unreliable in P.
+- **18960719-P uses shift +5, not 14.** This is the ad of 19 July 1896, which is exactly day 1 of the V date count.
+  So 19 July 1896 looks like the day the couple changed their system: the P ad of that day already uses a new
+  shift, and the V dates are counted from it. One more reason to think P (C.) and V are the same couple, and that
+  ads printed between 19 July and 3 August 1896 may use the new (V) book.
+- Still unread with every shift: *zionaly* (+6 FOUTGRE, possibly FOUTRE with an extra letter), *myvyl* (+6 SEBER),
+  *utay*, *nbyke* (+6 THEQK), *insals*, *nyvro*, *lafcc*, *nlea* (+6 TRKG), *rhhm*, *tarco*, *joc* (+6 PUI = PUI[S]?),
+  *atyl* (P, 25 July).
