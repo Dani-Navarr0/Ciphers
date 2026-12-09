@@ -122,3 +122,20 @@ opening the *dri*/*mi* groups. Low-medium; it needs one more context to confirm.
 Negative check: the P ads of 22-29 July (after the +5 ad of 19 July) were swept with shifts +5, +6 and +14 allowing
 one wrong letter; no non-code word reads. Their only unknowns (*acamo, acaro, adivo, colmo, caton, carne, camam*) are
 P code words, so whether P kept +5 after 19 July cannot be told from these ads.
+
+## Frames read from the closings (9 December 2026, later)
+
+- ***drijo* [adverb in clear] *mico***: *fraxa drijo ÉTERN[ELLEMENT] mico* (4 Aug) and *driko drijo ABSOL[UMENT]
+  mico*. Same frame, with only the adverb in clear. A sentence such as "[je] suis éternellement / absolument à toi
+  (tien, tienne)" fits: *drijo* = a verb (SUIS? T'AIME?), *mico* = À TOI / TIEN(NE)? Mico is the 2nd entry of the
+  *mi* page.
+- ***mijo* ET *milo***: two *mi* words joined by a clear ET, like "toi et moi". With *milo* after verbs
+  (*drizo milo* 4, *drido milo* 2, *drimo, drito milo*) and in *galda milo* (5), *mi* looks like the pronoun page:
+  *milo* = TOI (object, "à toi"?), *mijo* = MOI? Low-medium.
+- ***larzo* closes the ad** 11 times (right before the signature V), 6 times after *milo*: *galda milo larzo*.
+  A closing such as "… à toi pour toujours" or "… je t'aime" fits. TOUJ[OURS] is in clear 3 times, which argues
+  against *larzo* = TOUJOURS, unless the writer used both.
+- ***erdo* / *erco*** also end ads (5 and 3 times before V), so the *er* page may hold closing words.
+- Working hypothesis for the pages: *dri* = verbs (*drilo* SOIS, *drijo* SUIS?), *mi* = pronouns (*milo* TOI,
+  *mijo* MOI, *mico* À TOI?), *fra* = nouns, *gal* = nouns of the closing (baisers, caresses?). Test it next by
+  re-reading every ad with these glosses (see readings.md) and dropping any that give nonsense.
