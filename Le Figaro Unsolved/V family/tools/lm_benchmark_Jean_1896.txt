@@ -1,0 +1,48 @@
+held-out: 56 ads of Jean 1896, 1776 tokens; coded 951 tokens (54%) in 102 types; training: 2467 ads
+922 candidate meanings; true meanings missing from the candidates: 16 ['unk', 'jean', 'caresse', 'sauve', 'liberte', 'volonte', 'brise', 'ange', 'brave', 'noble', 'droit', 'fier', 'travail', 'aide', 'divin']
+token accuracy: best-scoring restart 29.7%; mean over restarts 25.6%; max 36.2%
+modal meaning count across restarts -> share correct (types):
+   2 /24: 0/4
+   3 /24: 2/15
+   4 /24: 1/7
+   5 /24: 0/6
+   6 /24: 3/10
+   7 /24: 0/4
+   8 /24: 3/8
+   9 /24: 2/3
+  10 /24: 1/6
+  11 /24: 1/4
+  12+/24: 24/35
+most frequent code types: truth | uses | modal meaning x count
+  ton           69 | ecris        x 5 
+  toi           63 | toi          x20 OK
+  ma            57 | vous         x 6 
+  mari          56 | vite         x 5 
+  femme         47 | lettre       x 3 
+  nous          20 | nous         x 8 OK
+  si            20 | si           x17 OK
+  chere         19 | lettre       x 3 
+  ai            19 | ai           x21 OK
+  amour         19 | amour        x13 OK
+  es            18 | ne           x 5 
+  bien          18 | bien         x 4 OK
+  mon           17 | mon          x12 OK
+  unk           16 | dimanche     x10 
+  plus          15 | plus         x16 OK
+  pas           15 | pas          x12 OK
+  baise         15 | suis         x11 
+  notre         13 | votre        x 8 
+  dieu          13 | toi          x 3 
+  dis           12 | ecris        x10 
+  jean          11 | souvent      x 6 
+  me            11 | me           x17 OK
+  lettre        10 | ne           x 4 
+  heureux       10 | heureux      x 6 OK
+  pauvre        10 | une          x 3 
+  bonheur        9 | bonheur      x23 OK
+  vie            9 | vu           x 3 
+  espoir         9 | il           x12 
+  ta             9 | ta           x20 OK
+  te             9 | te           x 8 OK
+
+

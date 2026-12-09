@@ -28,9 +28,14 @@ labels (951 of 1,776 tokens, 54%). Same model, same search, 24 restarts.
 - What it gets right are the very frequent function and formula words (*toi, si, ai, amour, mon, plus, pas, me,
   bonheur, ta, te*); it fails on the couple's own words (*ton mari, ma femme, Dieu, Jean*).
 
-V is harder than this control: V's book is a private list whose entries may be phrases rather than words, and 66%
-of its tokens are coded. So for V the true accuracy is below 30%, and a meaning that reaches 12 of 24 in a seed
-has at best a two-in-three chance of being right; one that reaches 8-11 has about one in three.
+A second control on 56 other ads of the same writer (Jean, 1897; 694 of 1,287 tokens coded) gives the same
+picture, a little worse: best restart **26.4%** (mean 15.8%); 12 or more of 24: 12 of 23 right (52%); 8-11 of
+24: 4 of 17. Pooled over both controls: **12 or more of 24 → 36 of 58 right (62%); 8-11 of 24 → 11 of 38 (29%);
+fewer → 11 of 110 (10%).**
+
+V is harder than these controls: V's book is a private list whose entries may be phrases rather than words, and
+66% of its tokens are coded. So for V the true accuracy is below 30%, and a meaning that reaches 12 of 24 in a
+seed has at best a three-in-five chance of being right; one that reaches 8-11 has less than one in three.
 
 ## V results
 
@@ -62,7 +67,7 @@ Everything below 12 of 48 is left out; the complete per-word counts are in `tool
 
 - The only meanings worth carrying forward as **working hypotheses** are *frapa* = amour (with *miro frapa* = "mon
   amour"), *ezi* = matin / *erzo* = a word before a date (from the 8 August pair of ads), *larco* = soir and
-  *capro* = Figaro. Each has, by the control run, roughly a one-in-three to two-in-three chance of being right.
+  *capro* = Figaro. Each has, by the control runs, roughly a one-in-three to three-in-five chance of being right.
 - The model cannot decide the frequent closing words (*galda, milo, larzo, erdo, frata*): every restart fills
   them with a different plausible formula word (*vous, toi, bien, plus, baisers*).
 - It also assumes one code word = one word. If the V entries are phrases (*je t'aime*, *mille baisers*, *à
