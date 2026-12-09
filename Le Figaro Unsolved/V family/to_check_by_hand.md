@@ -59,3 +59,10 @@ using *lar-, dri-, fra-, gal-* words.
 Side finds in the OCR, other writers: 30 Jul "... qspdibjo brusq ..." (*qspdibjo* -1 = PROCHAIN, Caesar +1);
 31 Jul "cpokpvsbnjf ... u'pvcmjfqbt" (-1 = BONJOUR AMIE ... T'OUBLIE PAS, Caesar +1). Check whether these are
 already in the database.
+
+**How to read the scans (tested 9 Dec 2026):** `pip install pillow`, then with pypdf (run without `-I`, so that the
+user site-packages load) `list(PdfReader(pdf).pages[i].images)[0].image` gives the page as a 2048 x ~2940 image.
+The PDF has 8 pages: 2 Gallica cover pages, then newspaper pages 1-6 at indices 2-7. In the 19 July issue the
+"Petites Annonces" block starts at the top of the 5th column of index 6 (newspaper page 5); crop strips about 330 px
+wide and scale them 2x, and they are readable. The "Correspondance personnelle" ads were not yet located on that
+page; continue down the column under "Petites Annonces" (index 6), then index 7.
