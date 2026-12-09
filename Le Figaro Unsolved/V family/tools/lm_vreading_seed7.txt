@@ -1,0 +1,75 @@
+scores: [-4408, -4416, -4416, -4417, -4424, -4425]
+stable (modal count >= 8 of 24):
+  midi    -> midi         x16 (uses 1)
+  mido    -> tant         x14 (uses 2)
+  galbe   -> amities      x13 (uses 1)
+  erzo    -> du           x11 (uses 3)
+  capro   -> figaro       x10 (uses 3)
+  dazo    -> impossible   x10 (uses 1)
+  erso    -> cinq         x10 (uses 1)
+  ezi     -> matin        x10 (uses 4)
+  larco   -> soir         x10 (uses 5)
+  miro    -> mon          x10 (uses 7)
+  dribo   -> recu         x 8 (uses 4)
+  frapa   -> amour        x 8 (uses 11)
+  mivo    -> soir         x 8 (uses 5)
+  nuda    -> coeur        x 8 (uses 3)
+  nufa    -> demain       x 8 (uses 6)
+
+best restart, all ads:
+  18960804-V NOUS VOIR et LETTRE de <num> <num> adresse QUI SOUFFRE de TE sur SI SEULE eternellement VIE
+  18960805-V ESPERE <num> PAS LA JE ME SUIS TOI
+  18960806-V jeudi en route ENTRE ECRIS PAS LA PENSEE NE POUVOIR VOUS PLUS attends LE SOIR
+  18960807-V vendredi <num> merci OU ECRIS PAS VU PENSEE ECRIRE COMME MON seul bon BAISER
+  18960808-V samedi apres SERA IMPOSSIBLE <num> avec TRISTE SOUFFRE et depeche <num> LETTRE continue ECR AMITIES
+  18960808b- samedi MATIN IMPOSSIBLE <unk> PAS TE NE PUIS PLUS TOI ME VIVRE SANS TON VOUS VIE
+  18960809-V dimanche IMPOSSIBLE <num> HEURES CHERIE <num> LETTRES ange TRISTE ME PARTOUT SUIS BIEN cheri
+  18960811-V mardi <num> donc VOIR ECRIS plaisir RECU LETTRES sage ME <unk> et <unk> de VOUS PLUS
+  18960811b- lundi LES RECU <num> LE PENSEE NE PUIS TRES TRISTE OU que pourrais et TOI
+  18960812-V mercredi <num> et LE DEUX LETTRES un AMOUR ME <num> MOT JE <unk> VINGT BAISERS et PLUS
+  18960813-V jeudi <num> HEURES VINGT RUE MA plein AMOUR confiance FOU BAISER PARTOUT TOI de VOUS
+  18960814-V vendredi <num> SOUFFRE et LE FERAI tout TRISTE HEURES CHERIE <unk> VIE NE MILLE BAISERS
+  18960815-V samedi <num> ECR COMME MON seul MOT VIVRE SANS AME a TE meme rouge JE
+  18960816-V dimanche <num> LETTRES TRISTE <unk> PAS RECU aussi PENSEE ES TE PARTOUT TOI SEULE PLUS
+  18960818-V mardi <num> <num> supplie <unk> <unk> REVENIR fabre JE VAIS BIENTOT VOUS AIME PLUS BAISER
+  18960819-V mercredi <num> et LE DEUX LETTRE MA <unk> HEURES <unk> PERE SUIS SI SANS VOUS TOI
+  18960820-V jeudi <num> ME DONNER DU fer friseur chaud JE SANS TE doigts SI VOUS
+  18960821-V vendredi <num> TRISTE VIVRE rois <unk> RECU TES BAISERS AMOUR SANS ECRIS PARTOUT LA <unk> BIENTOT
+  18960822-V samedi <num> tout ce que fait TROP TROP TRISTE PAS LETTRES <unk> MA LETTRE SUIS BIEN <unk>
+  18960823-V dimanche <num> ME DONNER ES PLUS DES TOI SEULE FOIS SI TE VOUS TRES TRISTE
+  18960825-V mardi <num> <num> LETTRE PAR MATIN PETITE DEMAIN JE NE MILLE FOIS PUIS PLUS TARD <unk>
+  18960826-V mercredi <num> NOUS <num> HEURES PAS RECU LETTRES sage moi MA VIE BAISERS COMME <num> <num>
+  18960827-V jeudi <num> LETTRE mais supplie lis jamais <unk> QUI LES separes cruel BAISER VOUS PLUS
+  18960828-V vendredi <num> HEURES RUE neige TOUTE LA SEULE ENTRE <num> SANS BIEN AIMEE adore JE
+  18960829-V samedi <num> SOUFFRE TRISTE HEURES QUI NOUS <num> CINQ et compris DONNER VOUS <unk> SANS TE
+  18960830-V dimanche ENTRE NOUS DES viens <num> attends DEMAIN SOIR ECRIS PAS LA JOIE ECRIRE COMME TRISTE AMOUR SUIS FOU VOUS PLUS TOI JE
+  18960901-V mardi <num> <num> <num> et LE DEUX OU LETTRE SUIS BIEN TRISTE ES PLUS TOI
+  18960902-V mercredi <num> LA GARE <num> RECU MILLE BAISERS MON COEUR PUIS PLUS TENDRE SI jusque ADOREE
+  18960903-V jeudi <num> LETTRE TON SANS VOUS <unk> ECRIS PAS VU PARIS NE PUIS ALLER <num>
+  18960904-V vendredi <num> <num> TRISTE attends DEMAIN <num> SOIR reve VAIS TRES PARIS ECRIS PLUS PARTOUT TOI
+  18960905-V samedi <num> SOUFFRE meche TRISTE OU avoir DEMAIN IL ME DONNER SUIS SI TE SUIS
+  18960906-V dimanche <num> ME encore DONNER dans LE DEMAIN NE SUIS BIEN SANS TE PLUS TOI
+  18960908-V mardi <num> VAIS IL DEMAIN OU JE VOUS AIME toujours PLUS MON TE cheri
+  18960909-V mercredi <num> <num> TRISTE mais PAR MA jaloux PENSEE LETTRES FEMME CHERIE ME SANS TOI
+  18960910-V jeudi <num> RUE toujours QUI LETTRES <unk> TENDRE PENSEE supplie ECRIRE verite JE AMOUR
+  18960911-V vendredi <num> TRISTE MA CHERIE gonflant DES <num> <num> SEULE JOIE ME DONNER LE DIS NE MILLE BAISERS et SUIS VOUS COMME JE
+  18960912-V samedi <num> <unk> LETTRE DEUX CHERIE DIS PAS VAIS VOIR MA CHERE PETITE FEMME desires tu ES plutot NE PUIS PARTOUT PLUS TOI
+  18960913-V dimanche ME DONNER DES FEMMES <num> <num> ECRIS FEMME CHERIE JE SOIS SANS TON BIEN avec AMOUR
+  18960915-V samedi <num> <num> LETTRE BIEN QUI crois absolument PLUS DES <num> AU MOINS MALHEUREUX SANS TE
+  18960916-V mercredi MATIN encore <num> OU pense ES GENTILLE NE maintenant LA PLUS JE VOUS toujours BAISERS
+  18960917-V jeudi <num> <num> TRISTE ECRIS PARIS IL suivre conseil attends SOIR <num> VOUS SANS TE TOI
+  18960918-V vendredi OU RECU prochain AI <unk> NE MILLE TRES PUIS TE TOI LETTRES MON AMOUR
+  18960920-V <unk> <num> a <num> NE SANS SI VOUS
+  18960922-V <num> heureux AI MON AMOUR mieux maintenant
+  18960923-V <num> RECU AI avant LA <unk> BAISER
+  18960926-V <num> LETTRE nouvelles pour affection JE SANS TOI
+  18960927-V <num> OU <num> PARIS DU AI une seconde BAISER SI VOUS tout BIEN TRISTE
+  18960930-V mardi LETTRE SANS MA SEULE absolument VIE
+  18961001-V jeudi LES TON MARI DU courage confiance EST MA VIE TOI existence pour TON bonheur repos MATIN PAR FIGARO rien COEUR tout JE BAISER PARTOUT
+  18961003-V vendredi LETTRE ECRIS cher FEMME CHERIE prie FOU PARTOUT ME VIVRE SANS avec AMOUR JE LES
+  18961004-V samedi ECRIS PAS retour JOIE MA BAISERS NE etre PLUS TOI avec SUIS SI et VOUS
+  18961008-V LETTRE ICI OU AI RECU LE JE NE PUIS VOUS PLUS avec VIVRE SANS TOI
+  18961009-V LETTRE TRISTE LE et SOUFFRE PAS ME SUIS SI SANS VOUS NE MILLE BAISERS
+  18961014-V prie CHERIE FEMME NE MON AMOUR de COEUR en LA BIENTOT MILLE BAISERS PUIS PLUS JE
+  18961015-A <unk> <unk> QUI gardant <unk> SOUFFRE <num> ME AMOUR EST pour cher <unk> <unk>
+  18961016-A <unk> MA BAISERS pendant tous ces LES HEURES PRECISESA encore envoie SUIS SANS attends <num> SOIR

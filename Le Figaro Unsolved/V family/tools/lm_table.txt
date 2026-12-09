@@ -1,0 +1,24 @@
+| Code word | Uses | Most frequent meaning over 48 restarts | seed 7 | seed 11 | Other meanings |
+|---|---|---|---|---|---|
+| midi | 1 | midi | 16/24 | 16/24 | rue 3, sera 2, tant 2 |
+| mido | 2 | tant | 14/24 | 18/24 | trop 4, va 3, peut 2 |
+| galbe | 1 | amities | 13/24 | 14/24 | mari 11, adoree 3, baiser 3 |
+| erzo | 3 | du | 11/24 | 14/24 | impossible 4, vers 4, serai 3 |
+| capro | 3 | figaro | 10/24 | 13/24 | entre 3, soir 3, matin 2 |
+| erso | 1 | cinq | 10/24 | 13/24 | heures 13, heure 5, jours 3 |
+| ezi | 4 | matin | 10/24 | 13/24 | paris 9, dix 3, sera 3 |
+| larco | 5 | soir | 10/24 | 12/24 | deux 9, matin 6, jours 3 |
+| dazo | 1 | impossible | 10/24 | 10/24 | desole 7, paris 5, recu 5 |
+| miro | 7 | mon | 10/24 | 10/24 | ma 5, sans 4, qui 4 |
+| frapa | 11 | amour | 8/24 | 10/24 | toi 4, coeur 3, bien 3 |
+| nuda | 3 | coeur | 8/24 | 10/24 | qu 3, vie 3, paris 3 |
+| larpo | 15 | ou | 7/24 | 10/24 | recu 9, pas 6, lettres 4 |
+| duca | 1 | baise | 6/24 | 9/24 | ferai 6, sais 4, joie 4 |
+| miso | 5 | votre | 6/24 | 9/24 | le 4, paris 3, ton 2 |
+| erdo | 18 | plus | 6/24 | 8/24 | bien 6, vous 6, je 4 |
+| galko | 7 | heures | 6/24 | 8/24 | lettres 10, souffre 4, ou 3 |
+| ruda | 1 | pardon | 7/24 | 7/24 | corps 5, triste 3, lili 3 |
+| galbo | 13 | toi | 6/24 | 6/24 | vous 5, bien 4, coeur 4 |
+| nufa | 6 | lettre | 2/24 | 10/24 | demain 9, des 7, les 6 |
+
+words with modal count >= 12 of 48: 20 of 102

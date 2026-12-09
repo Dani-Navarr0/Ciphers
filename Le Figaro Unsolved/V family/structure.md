@@ -69,3 +69,13 @@ BONHEUR, ROUGE, FABRE, VIEN[S] (*pcyh*, 30 Aug; *pcyh* + 6 = VIEN). So the book 
 is not a general dictionary but a small private list.
 
 The P series (June-July 1896, signed *C.*) shifts its hidden words by 14, not 6: *sdagotk* + 14 = GROUCHY.
+
+## P and V: the same couple?
+
+The P series ends on 29 July 1896 and the V series begins on 4 August 1896, with no overlap, and both use the same
+design: stems with one numbered consonant and a fixed ending (P: *aba·o, aca·o, adi·o, gu·o, re·an, ca·on*; V:
+*lar·o, dri·o, fra·a* ...), the same date code with a different day 1, and a few words hidden by a letter shift.
+A couple that renewed its codebook and its signature at the start of August would look like this, but nothing
+proves it: the stems, the shift and the signatures all differ, and Müller's database lists both series as
+undecrypted with no link between them. If it is one couple, the P ads, which carry much more clear text, are the
+better place to start reading the system.
