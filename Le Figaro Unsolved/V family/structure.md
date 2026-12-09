@@ -101,3 +101,13 @@ A sweep of all 25 letter shifts over the unread non-code words of the P and V ad
 - Still unread with every shift: *zionaly* (+6 FOUTGRE, possibly FOUTRE with an extra letter), *myvyl* (+6 SEBER),
   *utay*, *nbyke* (+6 THEQK), *insals*, *nyvro*, *lafcc*, *nlea* (+6 TRKG), *rhhm*, *tarco*, *joc* (+6 PUI = PUI[S]?),
   *atyl* (P, 25 July).
+
+Near-miss check (one letter wrong or one extra, French word list, shift +6 for V and +14 for P):
+
+- **18960822-V *utay* +6 = AZGE → ANGE** (cipher *h* for N printed as *t*). Strong: the ad reads *drilo utay*, and
+  18960809 has *drilo* ANGE in clear, so *drilo* + ANGE is a repeated phrase ("[mon?] ange").
+- *myvyl* +6 = SEBER: SEVER / SEMER / SABER, one letter off; context "supp[lie] pot myvyl fraba Fabre" (low).
+- *zionaly* +6 = FOUTGRE: FOUTRE with one extra letter; context "et zionaly de galda milo" (low, doubtful).
+- *mudy* +6 = SAJE → SAGE, as already assumed.
+- No near-miss for the other unread V words or for the P code-like words (*retan, revan, caron, caton, lemon,
+  camam, cafou, reman*), which supports reading those as code words, not shifted words.
