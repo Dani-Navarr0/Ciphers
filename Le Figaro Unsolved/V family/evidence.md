@@ -44,3 +44,17 @@ such as CONFIANCE.
 These fit every context but have no code ↔ clear swap yet: *drilo* = SOIS (before SAGE 0811, 0826, ANGE 0809,
 0822, UN 0812), *drivo* = VEUX, *milo* = À TOI ("[je] veux être à toi"), *frapa* = AMOUR, *miro* = MON,
 *miso* = TON. See [structure.md](structure.md). They should not be reported as solved.
+
+## 3b. Word-class matches (same script with `-n`, 9 December 2026)
+
+`python -I tools/swaps.py -n` first replaces the proven words (*drizo* → ÊTRE, *flebo* → RETOUR) and expands the
+clear abbreviations (*touj* → TOUJOURS, *ret* → RETOUR …), then repeats the search. With three matching neighbours:
+
+| Neighbours | Code word | Clear (or proven) word | What it shows |
+|---|---|---|---|
+| *drivo* _ *galda milo* | 0806 *cagro drivo **fleco** galda milo* | 1008 *erdo drivo **drizo** (ÊTRE) galda milo* | *fleco* takes the place of ÊTRE: an infinitive or a word like ÊTRE |
+| *drito larso* _ *cagro* | 0807 *drito larso **alepo** cagro* (= *flepo*, as in 0903) | 0806 *drito larso **flebo** (RETOUR) cagro* | *flepo* is a noun in the place of RETOUR (DÉPART? ARRIVÉE?) |
+| *drido* _ *drivo* | 0916 *pens. drido **desdo** drivo maint.* | 0912 *tu drido **plutôt** drivo drizo* | *desdo* is an adverb in the place of PLUTÔT |
+
+These give word classes, not meanings. *flebo* (RETOUR) and *flepo* are entries 1 and 11 of the *fle* page, so that
+page holds nouns of this kind.
