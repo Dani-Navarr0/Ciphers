@@ -54,8 +54,8 @@
 18790304 - "Serai mardi Angers. Écrirai poste [restante]. R." - 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear
 18790306 - "Veebdrdi [vendredi?](?) samedi Nantes. Réclames let[t]re. Écrirai pour samedi matin. Te biges. R." - 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear (reading partly uncertain)
 18790309b - "Serai [à] Paris jeudi, deux h[eures] dix, avec [ma] mère. Ard[ents] b[aisers](?). — 1847 (*MIAS*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
-18790311b - "Impossible avant vendredi matin. Tend[res] car[esses]. — 8471 (*IASM*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18790311a - "Jeudi Saint-Brieuc et Rennes. R." - 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear
+18790311b - "Impossible avant vendredi matin. Tend[res] car[esses]. — 8471 (*IASM*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18790313 - "A(l)rive [arrive] vendredi soir. Si nouveau, écris buffet gare Moulins. R." - 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear
 18790318 - "Arriverai mercredi, une h[eure] ou tr[o]i[s](?). Plus tend[res] b[aisers]. — 4718 (*ASMI*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18790320 - "Vais à Nantes. Moment trop bref. Près [de] toi. Mille baisers. À jeudi. R." - 1-9 = C D A - B O I F E; 01-09 = G J L M N P Q R S; 001-003 = T U V (0 is the escape digit); h and x printed in clear
@@ -306,8 +306,8 @@
 18860110-N - "N. — Bon baiser du matin, ma prem[ière] pens[ée]. Env[oie] fl[eurs] Léon[ie]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860118-D - "D. — Av[ais] écr[it] hi[er], suis priv[é] auj[ourd'hui]. Je t'aime, ma femme ad[orée]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860121-E - "E. — Cert[ainement] lund[i] [à] Par[is]. Je t'ad[ore], ma femme, ne pense qu'à toi." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
-18860122-S - "S. — [Ne] t'enn[uie] pas, fem[me], es tou[jours] près [de ma] pens[ée], près ou loin." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860122-2Fev - "2 Fév. — Paris impossible. Veux vou[s] voir, indiquez jour [où] serez seule. Orléan[s]. Pitié ! Ai été surpris, suis aussi broyé que vou[s]. Cœur reste le même." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
+18860122-S - "S. — [Ne] t'enn[uie] pas, fem[me], es tou[jours] près [de ma] pens[ée], près ou loin." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860124-T - "T. — À bient[ôt] maint[enant], ma ché[rie]. T'aime autant, pl[us] que c[ent](?) fois." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860128-I - "I. — Am now close to you, T[il]ly. Know why how left her(?)." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
 18860130-L - "L. — Back begin[ning] next week as obl[iged] [to] dine. Lev[ant] Sund[ay](?). Lov[e]." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k
@@ -370,8 +370,8 @@
 18891019-CHERY - "CHERY. Suis [à] Rome : désire nouvelles : écris, amie : pense à toi seule, femme adorée." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25
 18891022-JLX - "J. L. X. Merc[i] d[e] car[esses], mill[e] b[aisers] tend[res], malg[ré] vil[s] jal[oux]." - A E I O U = 1 2 3 4 5, other letters → the previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
 18891101-VE3 - "V. E. 3. Serai huit, quatorze, vingt-deux, pas 15." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
-18891108-Y7 - "Y7. — Supp[lie](?)... ven[ir]... P. ... T'y sav[oir](?)... B[o]i[s](?). T'ado[re]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891108-CHERY - "Chery. Ta(?) lettre : j[e suis] affolée, mais je ne peux t'aime[r] davantage ; me retrouveras ; t'idolâtr[e]. À(?) 258. Ne doute pas de moi, t'adore." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain)
+18891108-Y7 - "Y7. — Supp[lie](?)... ven[ir]... P. ... T'y sav[oir](?)... B[o]i[s](?). T'ado[re]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891111-Y7 - "Y7. — Tr[ès] tris[te] [de] t[e] sav[oir]... Obéi, sauf bal. ... Abst[ention](?). Compro[mettant], impru[dent]... partir. Après vœu ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs]. Mil[le] tend[res] bai[sers]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891115-Y7 - "Y7. — Ai cr[u] t[e] cont[enter], t'obé[ir]. Furi[eux](?)... plains b... Je t'ad[ore]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
 18891211-LILI - "LILI. — Retrouv[é](?). P. M'aie(?)... Tr[ès] trist[e], imp[atien]ce, voud[rais] v[ous] [voir](?)." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
@@ -392,6 +392,7 @@
 18920730-H - "H. — Rien que toi occupe [ma] pensée, désir hâte te voir." - Caesar +1 on 25-letter alphabet without W
 18920804 - "H. Souffre. Rentre samedi trois heures. T'aime [à la] folie." - Caesar +1 on 25-letter alphabet without W
 18930101-AVRIL - "Avril. M[on] c[œur] e[st] t[out] (?) à t[oi]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
+18930610-Mimi - "Mimi. Te prép[are] l[on]g[ue] let[tre] p[our] mard[i]. À pl[us] (?) lev[…] (?). T'ad[ore] j[ou]r e[t] nuit." - Caesar −9 on the 26-letter alphabet (plain = cipher + 9) (reading partly uncertain)
 18930805-DOS - "DOS. Imp[ossible] al[ler] [à] B. Vais [à] Royat, Vichy, 1 m[ois]. Reg." - Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2
 18930914-MI - "MI — and — Je t'embr[asse] de la tête aux pieds, av[ec] long arrêt à deux stations qui m'o[nt](?) manq[ué] beauc[oup]." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1
 18930923-MI - "MI — Bar — Dra de sam — Esp[ère] nouv[elles]. — Let[tre]. — Bran." - A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain)
@@ -412,6 +413,7 @@
 18960817 - "Imposs[ible] quitt[er] groupe, vais à Lucerne. Écris. Serai gare [d']Épinay le 21. Merci, amie. Rysck." - Caesar +1
 18960823 - "Rappelé à Mer, fam[ille] mal[ade] — pas machiavél[ique], indécis sur program[me], devoir impose le vôtre : l'amitié. RYSK." - Caesar +1
 18960909-57E - "57 E. Imposs[ible] acc[epter] rupture s[an]s explic[ation]. Écr[is] de s[uite]." - Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v)
+18960918-23 - "23. Oui. R. (?) aime uniquement 24." - null letters: every second letter of each enciphered word is a null (keep the 1st, 3rd, 5th …) (reading partly uncertain)
 18961004-LL - "L. L. — T[u] va[s] b[ien]? — Enfreind[s] (?) pas 6.9. Com[…]-exc[…] (?). Mufl[e]-ador[é] (?)." - Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain)
 18961119-Irma - "Irma. Écris à vos initiales, bur[eau] 78, Dufresnoy." - A=w E=3 I=1 O=5 U=s C=9 L=o N=8 R=4; other letters clear; 78 in italics = clear number
 18961219-Pierre - "PIERRE. Indispensable te voir en personne, mais non pour d'Antin. Te supplie pour la troisième fois [de] fixer rendez-vous." - vowels only: A>B E>F I>K O>P U>X

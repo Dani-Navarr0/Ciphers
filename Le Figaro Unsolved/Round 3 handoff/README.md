@@ -87,6 +87,8 @@ Ads: 18930908-Mm, 18930918-Mm, 18960918-23, 18940826, 18750617-fleur
 
 Hint: Letter strings whose letter frequencies look like French: 18930918-Mm 'Miappmoimrittjverrtuavdmoarje', 18960918-23 '23. Oui rsatilmpe utnkinqaulelmpeonat 24.', 18940826 'E.e.t.ugeen2scenevcfsunoerueuinarey'. 18930908-Mm 'Prvissnqorwgaettunijavxojkvdppr' may be substitution. 18750617-fleur 'Ae i (2) Fro (2) éeac le Sr (2) eF. i (2) o (2) P roé Pm so (2) P.' has (2) marks = doubled letters or a verse-key occurrence number (see the 1876-78 verse keys in the brief). Try rail fence, columnar (small widths), route, reversal, verse keys, and letter-frequency tests first.
 
+Round 4 (09/12/2026): **18960918-23 solved**: every second letter is a null. *rsatilmpe* → R A I M E and *utnkinqaulelmpeonat* → U N I Q U E M E N T, so it reads "23. Oui. R. aime uniquement 24." (now in Solved/Le Figaro/to be reported). The same test (decimation by 2-5, both directions) and cyclic decimation of the whole string give nothing for 18930918-Mm, 18930908-Mm and 18940826. Columnar (widths 2-7) and rail fence (2-6 rails) give nothing either. 18930918-Mm, even letters: MAPOMITVRTADORE (ends in T'ADORE, possibly by chance). The Mm ads (8 and 18 Sep 1893) fall in the weeks of the decrypted "Mme Paris" ads (28 Aug-13 Sep 1893, signed J. E.: "V[ous] a[ime]", "Suis fou", "Venez jeudi"), so they may be the same writer.
+
 ### P5P5 — to redo
 
 Ads: 18761014-R, 18761015-P, 18761104-P, 18761202-P5P5
