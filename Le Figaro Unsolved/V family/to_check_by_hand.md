@@ -41,3 +41,21 @@ this word shape was found online. Still worth checking:
 **Correction (main session):** the ba?o/be?a/bi?u/bo?i words are DATES, not message numbers: day 1 = Sunday 19 July 1896
 (V) and Wednesday 10 June 1896 (P). So item 6's "~20 messages before 7 Aug" is wrong; but ads from 19 July - 3 Aug 1896
 (and after 16 Oct) by V are still worth finding, and 19 July 1896 itself (day 1) may be the date of a first meeting.
+
+## 9 Dec 2026: Le Figaro issues 19 July - 9 August 1896 (PDFs saved by the user)
+
+Folder `1896 issues July 19 to Aug 09` (not committed, large). The Gallica ids run in date order:
+bpt6k283712d = 19 Jul, 283713s = 20 Jul, 2837145 = 21, 283715j = 22, 283716x = 23, 2837179 = 24, 283718p = 25,
+2837192 = 26, 2837200 = 27, 283721c = 28, 283722r = 29, 2837234 = 30, 283724h = 31 Jul, 283725w = 1 Aug,
+2837268 = 2 Aug, 283727n = 3 Aug, 2837281 = 4 Aug (first V ad found in it), ... 283733g = 9 Aug.
+
+Text search of the PDFs' OCR layer (pdftotext): no V code word (*lar·o, dri·o, fra·a, gal·a, fle·o, nu·a*, date
+words *ba·o*) appears before 4 August. **This is not conclusive:** the OCR of the "Correspondance personnelle"
+column is garbled in most issues (columns interleaved), and even the known P ads of 19, 22, 23, 25 and 26 July are
+not found in it; only the P ads of 28 and 29 July and the V ads of 4 and 7 August come through. **The ad column of
+each issue from 19 July to 3 August must be read on the page images**, looking for any ad signed V., C. or P, or
+using *lar-, dri-, fra-, gal-* words.
+
+Side finds in the OCR, other writers: 30 Jul "... qspdibjo brusq ..." (*qspdibjo* -1 = PROCHAIN, Caesar +1);
+31 Jul "cpokpvsbnjf ... u'pvcmjfqbt" (-1 = BONJOUR AMIE ... T'OUBLIE PAS, Caesar +1). Check whether these are
+already in the database.
