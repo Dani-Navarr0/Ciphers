@@ -84,3 +84,4 @@ page; continue down the column under "Petites Annonces" (index 6), then index 7.
   Not yet read: 20, 21, 22, 23, 25, 26 Jul (22/23/25/26 hold known P ads) and 3 Aug. Template match scores:
   0720 0.50 (miss), 0721 0.68 (index 7, x 74 y 1392), 0722 0.76 (6, 1016, 1072), 0723 0.63 (7, 1336, 916),
   0725 0.60 (6, 370, 516), 0726 0.59 (7, 70, 1274), 0803 0.50 (miss).
+- 21 Jul (index 7, x 74 y 1392): no V ad (Aix, G. L., JEAN EzQ 25 26 L 27 au 31 zubh ..., ELFRIDA).
