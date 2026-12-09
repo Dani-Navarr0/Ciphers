@@ -1,0 +1,56 @@
+text=p map=identity lam=1.0: 21 ads, 289 tokens, 100 coded; 2511 candidates (1383 phrases)
+best scores: [-1596, -1597, -1599, -1599, -1599]
+key (uses): modal meaning x count over restarts
+  @P:i:b         ( 9): je t adore×27, t adore×21
+  @P:ca:m        ( 6): toi×48
+  @P:gu:r        ( 6): je t aime×43, pas×1, je t adorea×1
+  @P:aca:m       ( 5): moi×14, a toi×9, ce que×7
+  @P:aca:r       ( 5): triste×32, a toi×7, ce×7
+  @P:co:r        ( 5): ma vie×26, a toi×11, ma femme×8
+  @P:co:s        ( 5): ton mari×45, ma femme ton mari×3
+  @P:ca:r        ( 4): pas×16, que je×11, que je t aime×6
+  @P:re:t        ( 4): de toi×45, t aime×1, pas×1
+  @P:aba:l       ( 3): le×32, au×14, heures×1
+  @P:gu:t        ( 3): t aime×16, ton mari devant dieu×10, que je t aime×7
+  @P:gu:x        ( 3): t aime×20, ma vie×6, t adore×5
+  @P:i:v         ( 3): aime×24, pas×8, ne×7
+  @P:le:m        ( 3): je t×28, de vous×7, je vous×6
+  @P:re:v        ( 3): je t adore×17, t adore×10, ne×6
+  @P:aba:g       ( 2): serai×23, comme×9, recu lettre×4
+  @P:aca:p       ( 2): pres de×18, plus que×14, a toi et×11
+  @P:adi:v       ( 2): tant×24, etre×9, pas×5
+  @P:ca:t        ( 2): de vous×31, de toi ton mari×9, de petite madame adoree×3
+  @P:co:b        ( 2): a toi×20, plus que×11, a moi×5
+  @P:co:l        ( 2): baisers×47, moi×1
+  @P:do:c        ( 2): t adore et×22, t adore×8, t aime×5
+  @P:do:r        ( 2): au×27, le×8, lundi×4
+  @P:e:p         ( 2): nous×10, au×7, le×6
+  @P:e:v         ( 2): heures×35, jours×4, irai×3
+  @P:la:m        ( 2): je vous×12, vous×4, ne×4
+  @P:re:m        ( 2): moi×25, compte×8, la×8
+  @P:aba:d       ( 1): serai×18, impossible×14, recu×8
+  @P:adi:t       ( 1): entier×9, entier a×7, mon coeur est×5
+  @P:ca:f        ( 1): recu×35, jours×12, la×1
+  @P:de:b        ( 1): moins×7, verrons×7, sept×5
+  @P:e:l         ( 1): ou je×21, comme je×17, decembre×4
+  @P:fo:r        ( 1): moi×4, puis×4, plus que×3
+  @P:gu:v        ( 1): malade×14, que je×13, ecrit×4
+  @P:i:t         ( 1): tu×5, comme×5, les×4
+  @P:i:z         ( 1): vous×34, que j×7, toujours je t×4
+best restart:
+  18960624-P mardi dont avec besoin JE T espoir DE TOI MA VIE casa obtenu renseignements grouchy JE T AIME
+  18960625-P mercredi ton exactement fait mon bon JE T ADORE TON MARI
+  18960626-P samedi meilleur que jamais MA FEMME part
+  18960627-P tout TRISTE JE T ADOREA merci NE ensemble tout CE QUE JE T AIME unis par inalterable affection JE T ADORE
+  18960630-P IMPOSSIBLE <num> <unk> TRISTE mais prefererais beaucoup PAS de TOI JE T ADORE
+  18960702-P SERAI AU <num> <num> ES AIME TANT SANS TOI <num> OU JE suis toujours A TOI par mille BAISERS JE T AIME
+  18960704-P SERAI <num> JOURS SANS TOI <num> AU MOINS LE <num> JOURS boule JE T AIME JE T ADORE MA FEMME TON MARI
+  18960707-Jea attends premier DE TOI qui sera plus TRISTE moment de T AIME JE T ADORE surtout <unk> TON MARI
+  18960707-Jea merci deux lettres recues LE <unk> plus tendres amities
+  18960708-P <num> LE <num> RECU premiere impression <unk> tres favorable deja QUE JE T ADORE MA FEMME pour TOI
+  18960722-P AIME PLUS QUE TU ES probable chanvre ou de JE T ADORE
+  18960723-P mercredi <num> souvenir avec four TRISTE de probable voudrais TANT de <unk> tache QUE JE T AIME MA VIE
+  18960725-P JE T AIME voudrais te <unk> par BAISERS MA FEMME prie pour VOUS attends patience mon ardemment retour DE VOUS
+  18960726-P heureux JE T ADOREA QUE JE T AIME amour te remercie de MA FEMME espoir DE VOUS implore visite QUE JE T AIME JE T ADORE TOI TON MARI
+  18960728-P <num> <num> exquise attends reponse question ma derniere lettre JE T ADORE mais un peu JE T AIME DE TOI JE T ADOREA
+  18960729-P mercredi attends impatience T ADORE MA VIE T AIME de TOI TON MARI avec je NE apres coll

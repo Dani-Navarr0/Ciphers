@@ -1,0 +1,60 @@
+text=pv map={'aba': 'ce', 'aca': 'es', 'adi': 'ru', 'gu': 'gal', 're': 'des', 'ca': 'lar', 'co': 'er', 'do': 'da', 'e': 'ce', 'i': 'fra', 'la': 'er', 'le': 'or', 'fo': 'dri', 'de': 'ga'} lam=1.0: 77 ads, 1134 tokens, 661 coded; 2457 candidates (1383 phrases)
+best scores: [-5858, -5870, -5877, -5878, -5882]
+key (uses): modal meaning x count over restarts
+  @V:fra:t       (21): t adore×7, a toi×7, ma femme×4
+  @V:gal:d       (21): t aime×13, t adore×9, ma femme×5
+  @V:mi:l        (21): a toi×12, je t adore×8, t adore×4
+  @V:lar:z       (19): ton mari×27, je t adore×6, ma petite madame×3
+  @V:er:d        (18): je t adore×15, je t aime×10, ma vie×6
+  @V:lar:v       (18): a toi×11, t aime×6, vous×5
+  @V:er:b        (17): je t aime×6, je t adore×5, plus que×4
+  @V:dri:v       (16): pas×6, c est×4, ma vie×3
+  @V:lar:m       (15): vous×10, toi×9, ma vie×7
+  @V:lar:p       (15): pas×20, ecris×8, je vous×4
+  @V:gal:b       (14): ma vie×7, t adore×7, toi×4
+  @V:fra:s       (13): de toi×6, ma femme×5, mon coeur×5
+  @V:lar:s       (12): pas×4, aime×3, tout toi×2
+  @V:dri:k       (11): c est×11, mon coeur×6, bien aimee×3
+  @V:dri:t       (11): je t×4, je ne×3, baise×3
+  @V:fra:p       (11): toi×8, pour toujours×7, aime×6
+  @V:fra:v       (11): mon coeur×10, est×7, ne×4
+  @V:mi:j        (11): t adore×6, toi×5, je t adorea×5
+  @V:fle:r       (10): pour toujours×7, ne×6, ce que×4
+  @V:fra:b       (10): petite madame×6, ton mari devant dieu×6, ma petite madame×5
+  @V:fra:x       (10): de toi×6, mon ame×4, cherie×3
+  @V:dri:l       ( 9): je suis×17, pour toujours×10, dis moi×3
+  @V:dri:s       ( 9): le×9, comme×5, ecris×5
+  @V:dri:z       ( 9): ma vie×4, pour toi×3, ce que×3
+  @V:fle:b       ( 9): ce que×5, plus que×4, nous×3
+  @V:des:v       ( 8): que je t aime×3, ma femme×3, baisers×3
+  @V:fra:d       ( 8): ecris×7, recu lettre×4, comme×3
+  @V:fra:z       ( 8): c est×3, ma femme×3, plus que×2
+  @V:lar:j       ( 8): le×6, je vous×5, a vous×3
+  @V:mi:x        ( 8): pour toi×7, cherie×5, ton mari devant dieu×3
+  @V:dri:x       ( 7): que je×3, baise×3, ce que je×2
+  @V:er:c        ( 7): baisers×7, baiser×6, ma femme cherie×4
+  @V:gal:k       ( 7): heures×18, recu lettre×4, souffre×3
+  @V:mi:r        ( 7): a vous×6, je suis×5, tout a×3
+  @V:car:g       ( 6): je vous×5, j ai×3, je t aime plus×2
+  @V:dri:j       ( 6): j ai×6, mon coeur×3, je te×3
+  @V:er:s        ( 6): ton mari×8, je t adorea×7, a toi ton mari×7
+  @V:gal:r       ( 6): je t adorea×11, que je t aime×8, adoree×6
+  @V:lar:d       ( 6): demain×6, ne×6, hier×5
+  @V:mi:c        ( 6): baisers×5, cherie×4, bien aimee×3
+best restart:
+  18960804-V AU COEUR et PAS de <num> <num> adresse TOUT TOI HEURES de MA VIE sur MON AME DONNE eternellement TON MARI DEVANT DIEU
+  18960805-V IMPOSSIBLE <num> ES MA PETITE MADAME A TOI JE T JE T AIME TON MARI
+  18960806-V jeudi en route TOUT A TOI QUE TU ES MA PETITE MADAME JE T AIME PLUS QUE JE T AIME PLUS QUE JE T ADORE MA FEMME attends POUR TOUJOURS BAISERS
+  18960807-V vendredi <num> merci VOUS QUE TU ES TOUT CE QUE JE T AIME PLUS DE LA MILLE BAISERS A VOUS seul bon BIEN AIMEE FEMME
+  18960808-V samedi apres NOUS NOUS SERAI <num> avec JE VOUS HEURES et depeche <num> PAS continue RECU LETTRE T ADORE TON MARI
+  18960808b-V samedi MATIN SERAI <unk> ES MA VIE QUE JE T AIME MA FEMME TON MARI JE T AIME JE T ADORE MA PETITE FEMME JE T ADORE TON MARI DEVANT DIEU
+  18960809-V dimanche SERAI <num> ECRIS BIEN AIMEE <num> JE SUIS ange JE VOUS JE T CHERIE JE T AIME MON COEUR cheri
+  18960811-V mardi <num> donc COEUR QUE TU plaisir COMME JE SUIS sage JE T <unk> et <unk> de JE T ADORE MA FEMME
+  18960811b-V lundi POUR TOI COMME <num> POUR TOUJOURS JE T AIME PLUS QUE JE T AIME PLUS QUE JE VOUS VOUS que pourrais et TON MARI
+  18960812-V mercredi <num> et POUR TOUJOURS PRES DE JE SUIS un AIME JE T <num> QUE JE T A TOI <unk> FERAI TOUT TOI et MA FEMME
+  18960722-P MON COEUR JE T AIME JE T ADORE TON DEPART probable chanvre ou de POSTE RESTANTE
+  18960723-P mercredi <num> souvenir avec four TRISTE de probable voudrais EST de <unk> tache ECRIRE PARTOUT
+  18960725-P PETITE MADAME ADOREE voudrais te <unk> par BAISERS A J AI prie pour ADOREA attends patience mon ardemment retour MON ADOREEA
+  18960726-P heureux QUE JE T AIME ECRIRE amour te remercie de J AI espoir MON ADOREEA implore visite ECRIRE POSTE RESTANTE VOUS JE T ADOREA
+  18960728-P <num> <num> exquise attends reponse question ma derniere lettre POSTE RESTANTE mais un peu DE VOUS MON COEUR DE TOI QUE JE T AIME
+  18960729-P mercredi attends impatience MILLE BAISERS PARTOUT TA LETTRE de VOUS JE T ADOREA avec je T AIME TANT apres coll

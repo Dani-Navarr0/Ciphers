@@ -1,0 +1,60 @@
+text=pv map={'aba': 'ce', 'aca': 'es', 'adi': 'ru', 'gu': 'gal', 're': 'des', 'ca': 'lar', 'co': 'er', 'do': 'da', 'e': 'ce', 'i': 'fra', 'la': 'er', 'le': 'or', 'fo': 'dri', 'de': 'ga'} lam=1.0: 77 ads, 1134 tokens, 661 coded; 2457 candidates (1383 phrases)
+best scores: [-5842, -5877, -5886, -5890, -5894]
+key (uses): modal meaning x count over restarts
+  @V:fra:t       (21): a toi×5, ma vie×2, comme×1
+  @V:gal:d       (21): t aime×4, t adore×3, ma femme×2
+  @V:mi:l        (21): je t adore×3, t adore×3, a toi×2
+  @V:lar:z       (19): ton mari×10, je t adore×1, je t aime×1
+  @V:er:d        (18): je t adore×4, a toi×3, ma vie×2
+  @V:lar:v       (18): t aime×2, a toi×2, je t aime×1
+  @V:er:b        (17): je t aime×3, ecris×2, c est×1
+  @V:dri:v       (16): ma femme×2, t adore×1, ma vie×1
+  @V:lar:m       (15): ma petite madame×4, vous×3, toi×3
+  @V:lar:p       (15): pas×5, je t aime×2, ecris×1
+  @V:gal:b       (14): pour toujours×2, mon coeur×2, pour toi×1
+  @V:fra:s       (13): de toi×3, ce que×2, tout a×1
+  @V:lar:s       (12): la×2, pas×2, femme×1
+  @V:dri:k       (11): bien aimee×2, est×2, ne×1
+  @V:dri:t       (11): baise×2, ecris×2, petite×1
+  @V:fra:p       (11): pour toujours×3, de toi×2, aime×2
+  @V:fra:v       (11): mon coeur×4, est×2, ne×2
+  @V:mi:j        (11): t adore×2, t adorea×1, je t adore×1
+  @V:fle:r       (10): pour toi×3, les×2, je t×1
+  @V:fra:b       (10): petite madame×4, coeur×1, voir×1
+  @V:fra:x       (10): mon ame×3, tu es×2, aime×1
+  @V:dri:l       ( 9): pour toujours×4, pas×2, serai×1
+  @V:dri:s       ( 9): comme×2, dis×1, recu lettre×1
+  @V:dri:z       ( 9): bien aimee×1, ma femme×1, qu a×1
+  @V:fle:b       ( 9): plus que×2, baise tout×1, ce que×1
+  @V:des:v       ( 8): plus que×2, ma femme×2, bien aimee femme×1
+  @V:fra:d       ( 8): serai×2, ecris×2, comme×2
+  @V:fra:z       ( 8): vite×2, ce que×1, toujours et×1
+  @V:lar:j       ( 8): nous×2, a vous×1, ecris×1
+  @V:mi:x        ( 8): t adore ma femme×2, tout toi×2, ton mari devant dieu×1
+  @V:dri:x       ( 7): cherie×1, et je×1, pour toi×1
+  @V:er:c        ( 7): baiser×4, cherie×2, que je t aime×1
+  @V:gal:k       ( 7): heures×5, ecris×1, te voir×1
+  @V:mi:r        ( 7): je suis×2, aime×2, je vous×2
+  @V:car:g       ( 6): je vous×3, tu es×2, que je×2
+  @V:dri:j       ( 6): je suis×2, nous×2, j ai×1
+  @V:er:s        ( 6): t adorea×3, adoree×3, aime×2
+  @V:gal:r       ( 6): je t adorea×6, que je t aime×1, bien aimee×1
+  @V:lar:d       ( 6): hier×2, a paris×1, a toi et×1
+  @V:mi:c        ( 6): baisers×3, tout toi×2, pense a toi×1
+best restart:
+  18960804-V LE DIS MOI et PAS de <num> <num> adresse A PARIS ECRIS de POUR TOI sur MON AME J AI eternellement PENSE A TOI
+  18960805-V IMPOSSIBLE <num> LA PLUS QUE MA VIE C EST DE TOI TON MARI
+  18960806-V jeudi en route QUE JE T AIME BAISE LA PLUS QUE TU ES MA FEMME T AIME JE T AIME JE T ADORE attends JE T POSTE RESTANTE
+  18960807-V vendredi <num> merci VOUS BAISE LA JOIE TU ES JE SUIS BIEN AIMEE FEMME BAISE TOUT seul bon BAISER
+  18960808-V samedi apres QUAND NOUS <num> avec JE T AIME ECRIS et depeche <num> PAS continue A TOI TON MARI
+  18960808b-V samedi ESPERE NOUS <unk> LA POUR TOI MA FEMME BIEN AIMEE JE T ADORE TON MARI C EST QU A TOI QUE JE T AIME PENSE A TOI
+  18960809-V dimanche NOUS <num> SERAI A VOUS <num> POUR TOUJOURS ange JE T AIME C EST TON MARI DEVANT DIEU DE TOI QUE JAMAIS cheri
+  18960811-V mardi <num> donc DIS MOI BAISE plaisir COMME POUR TOUJOURS sage C EST <unk> et <unk> de T AIME JE T ADORE
+  18960811b-V lundi SOIR COMME <num> JE T TU ES MA FEMME BIEN AIMEE JE T EMBRASSE JE T AIME VOUS que pourrais et TON MARI
+  18960812-V mercredi <num> et JE T ECRIRE POUR TOUJOURS un TOI C EST <num> TE VOIR MA VIE <unk> A TOI JE T ADORE et JE T ADORE
+  18960722-P QUE JAMAIS JE PENSE A TOI SEULE probable chanvre ou de COEUR
+  18960723-P mercredi <num> souvenir avec four TRISTE de probable voudrais TANT de <unk> tache DE MON MA FEMME TON MARI
+  18960725-P JE T ADOREA voudrais te <unk> par BAISERS JE VOUS prie pour CE QUE attends patience mon ardemment retour T ADOREA
+  18960726-P heureux TON COEUR DE MON amour te remercie de JE VOUS espoir T ADOREA implore visite DE MON COEUR VOUS AIME
+  18960728-P <num> <num> exquise attends reponse question ma derniere lettre COEUR mais un peu DE VOUS QUE JAMAIS DE TOUTE TON COEUR
+  18960729-P mercredi attends impatience BIEN AIMEE FEMME MA FEMME TON MARI TOUT MON de VOUS AIME avec je T AIME ET apres coll

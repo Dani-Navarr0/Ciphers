@@ -1,0 +1,3 @@
+C score -8622.450440  Python score -8622.450440  diff 6.28e-08
+C score -8785.768489  Python score -8785.768489  diff 1.31e-08
+C score -8812.260273  Python score -8812.260273  diff 2.98e-07

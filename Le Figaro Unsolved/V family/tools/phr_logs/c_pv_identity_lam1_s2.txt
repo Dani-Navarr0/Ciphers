@@ -1,0 +1,60 @@
+text=pv map=identity lam=1.0: 77 ads, 1134 tokens, 661 coded; 2457 candidates (1383 phrases)
+best scores: [-5812, -5845, -5846, -5850, -5856]
+key (uses): modal meaning x count over restarts
+  @V:gal:d       (21): t adore×10, t aime×9, je t aime×7
+  @V:mi:l        (21): je t adore×10, a toi×7, t aime×5
+  @V:fra:t       (20): je t adore×8, a toi×5, t aime×4
+  @V:lar:z       (19): ton mari×28, je t adore×8, ma petite madame×3
+  @V:er:d        (18): je t aime×17, je t adore×9, ma vie×7
+  @V:lar:v       (18): a toi×18, t adore×5, je t×4
+  @V:dri:v       (16): je t aime×4, pas×4, plus que×4
+  @V:er:b        (15): ecris×6, je suis×4, je t×4
+  @V:lar:p       (15): pas×17, je t aime×5, ecris×4
+  @V:gal:b       (14): t adore×11, toi×7, aime×6
+  @V:fra:s       (13): de tout×5, que je×4, ce que×3
+  @V:lar:s       (12): pas×6, vous×3, ce que×3
+  @V:dri:k       (11): c est×6, ma femme×4, ma vie×4
+  @V:dri:t       (11): ecris×4, ne×4, te voir×3
+  @V:fra:p       (11): aime×8, pour toujours×5, de toi×5
+  @V:mi:j        (11): je t adorea×7, que je t aime×4, toi×3
+  @V:fle:r       (10): la×9, pour toujours×5, ne×5
+  @V:fra:x       (10): mon coeur×5, mon ame×4, de toi×3
+  @P:i:b         ( 9): ma petite madame×9, t adore×9, ton mari devant dieu×7
+  @V:dri:l       ( 9): pour toujours×13, je suis×12, te voir×5
+  @V:dri:s       ( 9): ecris×7, le×6, nous×4
+  @V:dri:z       ( 9): aime×3, plus que×3, est×2
+  @V:fle:b       ( 9): de toi×5, nous×5, ne×4
+  @V:lar:m       ( 9): ne×6, je ne×5, je vous×4
+  @V:fra:d       ( 8): ecris×8, serai×6, jours×6
+  @V:fra:v       ( 8): mon coeur×7, pour toujours×3, pensee×3
+  @V:lar:j       ( 8): a vous×6, le×5, je vous×4
+  @V:mi:x        ( 8): ma femme×8, de toi×4, ma vie×4
+  @V:dri:x       ( 7): comme×4, ecrire×2, plus que×2
+  @V:er:c        ( 7): baiser×12, aime×5, cherie×4
+  @V:fra:z       ( 7): aime×4, voir×4, est×3
+  @V:gal:k       ( 7): heures×13, serai×6, heure×4
+  @V:mi:r        ( 7): pour toi×6, a vous×4, je t×3
+  @P:ca:m        ( 6): toi×18, ma femme cherie×5, ma petite madame×4
+  @P:gu:r        ( 6): je t adorea×10, que je t aime×8, t adorea×8
+  @V:car:g       ( 6): que jamais×5, je suis×5, je vous×5
+  @V:dri:j       ( 6): je t×4, jean×3, baise×3
+  @V:lar:d       ( 6): ne×7, poste restante×7, a toi et×4
+  @V:mi:c        ( 6): cherie×6, baisers×5, pour toi×3
+  @V:nu:f        ( 6): avec toi×15, ce que×5, ta lettre×3
+best restart:
+  18960804-V AU VOUS ADORE et JE T AIME de <num> <num> adresse EST TRISTE de MA VIE sur MON AME ES eternellement CHERIE
+  18960805-V SUIS A <num> VOUS DE TOI JE T ADORE JE SUIS TOUT TOI TON MARI
+  18960806-V jeudi en route LE PLUS QUE VOUS DE TOI JE TE BAISE TOUT CE QUE JE T ADORE TOI attends LA POSTE RESTANTE
+  18960807-V vendredi <num> merci JE VOUS PLUS QUE VOUS VOIR JE TE DONNER MA PETITE MADAME C EST seul bon AIME
+  18960808-V samedi apres BIEN AIMEE FEMME SERAI <num> avec T AIME TRISTE et depeche <num> JE T AIME continue A TOI TON MARI
+  18960808b-V samedi MATIN SERAI <unk> VOUS MA VIE BAISE TOUT A TOI TON MARI JE SUIS UN PEU A TOI MA PETITE FEMME T ADORE CHERIE
+  18960809-V dimanche SERAI <num> CHEZ NOUS <num> PAS ange T AIME JE SUIS TOUT A TOI TOUT TOI TON MARI DEVANT DIEU cheri
+  18960811-V mardi <num> donc VOUS ADORE PLUS QUE plaisir ECRIS PAS sage JE SUIS <unk> et <unk> de T ADORE TOI
+  18960811b-V lundi A PARIS ECRIS <num> LA JE TE BAISE TOUT A TE VOIR T AIME JE VOUS que pourrais et TON MARI
+  18960812-V mercredi <num> et LA VIE PAS un POUR TOUJOURS JE SUIS <num> COMME JE T ADORE <unk> AUPRES DE MON COEUR et TOI
+  18960722-P N EST IL FAUT QUE JE PENSE QU IL probable chanvre ou de QUE JE T AIME
+  18960723-P mercredi <num> souvenir avec four CE QUE de probable voudrais TANT de <unk> tache QUE TU ME SEMBLE
+  18960725-P JE T ADOREA voudrais te <unk> par BAISERS PARTOUT MON AMOUR prie pour TOUJOURS JE T attends patience mon ardemment retour MILLE BAISERS
+  18960726-P heureux JE SUIS A TOI QUE TU amour te remercie de MON AMOUR espoir MILLE BAISERS implore visite QUE TU QUE JE T AIME TOI TON MARI DEVANT DIEU
+  18960728-P <num> <num> exquise attends reponse question ma derniere lettre QUE JE T AIME mais un peu DE VOUS N EST DE PETITE MADAME ADOREE JE SUIS A TOI
+  18960729-P mercredi attends impatience CE QUE TU ME SEMBLE QUE JAMAIS de TOI TON MARI DEVANT DIEU avec je T AIME ET apres coll

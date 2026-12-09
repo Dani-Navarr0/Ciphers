@@ -8,7 +8,7 @@
 - [to_check_by_hand.md](to_check_by_hand.md): sources and checks that need a person (Gallica, codebooks, doubtful words on the scans).
 - [codebooks_checked.md](codebooks_checked.md) (9 Dec 2026): Brunswik (1869) and Sittler tested against the V code (not the V book as far as tested), and what has been published on these ads (nothing decrypted, no codebook identified).
 - [structure.md](structure.md) (9 Dec 2026): which code words follow which, fixed phrases (*drivo drixo mijo*, *driso drilo* SAGE, *drito larso … ca·ro*), and the words written in clear.
-- [lm_hypotheses.md](lm_hypotheses.md) (9 Dec 2026): word-level language-model decoding trained on the 2,877 decrypted Figaro ads. **Unverified hypotheses only** (a control run on a known couple reaches 30% accuracy): *frapa* = amour?, *ezi* = matin?, *larco* = soir?, *capro* = Figaro?. Scripts in [tools](tools).
+- [lm_hypotheses.md](lm_hypotheses.md) (9 Dec 2026): language-model decoding trained on the 2,877 decrypted Figaro ads. **Unverified hypotheses only** (controls on a known couple reach 26-30% accuracy): at word level *ezi* = matin?, *erzo* = a word before a date?, *larco* = soir?, *capro* = Figaro?, weaker *frapa* = amour?; at phrase level only *larco* and (weakly) *frapa* recur. The phrase-level variant and the joint decoding with the P series are a **negative result**: the controls recover 3 of 59 coded phrases, and the "stable" closing-word readings are the corpus's own formulas (*ton mari*). Scripts in [tools](tools).
 
 ## What is read
 

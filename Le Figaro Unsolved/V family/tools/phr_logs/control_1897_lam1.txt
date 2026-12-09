@@ -1,0 +1,4 @@
+control Jean 1897: 56 ads, 1075 units; coded 522 (49%) in 102 types of which 27 are phrases; training 2467 ads
+2065 candidates (1098 phrases); truths missing: 25
+lam=1.0: token accuracy best 13.0%, mean 12.6%, max 15.5%; phrase types right (modal) 0/27
+calibration: 2:0/2, 3:0/9, 4:0/14, 5:0/9, 6:0/9, 7:1/13, 8:0/6, 9:0/6, 10:0/2, 11:1/2, 12+:11/30

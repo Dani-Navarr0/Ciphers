@@ -1,0 +1,92 @@
+== controls (phrase-coded, Jean held out)
+  phr_control_Jean_1896_lam0.0.json        lam=0.0: acc best 31.0% mean 27.1%; phrases right 3/32; 12+: 20/33; 8-11: 2/27
+  phr_control_Jean_1896_lam1.0.json        lam=1.0: acc best 22.9% mean 22.1%; phrases right 1/32; 12+: 14/36; 8-11: 4/21
+  phr_control_Jean_1896_lam2.0.json        lam=2.0: acc best 7.0% mean 6.4%; phrases right 2/32; 12+: 4/22; 8-11: 4/30
+  phr_control_Jean_1897_lam0.0.json        lam=0.0: acc best 20.9% mean 17.0%; phrases right 0/27; 12+: 15/30; 8-11: 5/28
+  phr_control_Jean_1897_lam1.0.json        lam=1.0: acc best 13.0% mean 12.6%; phrases right 0/27; 12+: 11/30; 8-11: 1/16
+  phr_control_Jean_1897_lam2.0.json        lam=2.0: acc best 2.1% mean 4.3%; phrases right 1/27; 12+: 4/18; 8-11: 3/30
+== V alone, lam 1: 4 runs, 144 restarts; per run (file, restarts, best score): phr_v_identity_lam1.0_s1.json 24 -3999, phr_v_identity_lam1.0_s2.json 24 -3981, phr_c_v_lam1_s3.json 48 -4032, phr_c_v_lam1_s4.json 48 -4021
+  key            uses  modal meaning (count/144; per run)  next
+  @V:er:s           1  heures                 112 [19, 21, 35, 37]  cinq 19, jours 7
+  @V:mi:d           3  tant                   104 [11, 18, 39, 36]  ce que 17, nous 8
+  @V:lar:z         19  ton mari                82 [20, 17, 23, 22]  t adore 18, je t adore 15
+  @V:nu:f           6  lettre                  77 [11, 14, 33, 19]  avec toi 13, ce que 12
+  @V:da:z           1  recu                    75 [12, 16, 24, 23]  impossible 24, serai 24
+  @V:lar:p         15  pas                     64 [9, 14, 24, 17]  ou 33, je t aime 12
+  @V:mi:v           5  poste restante          51 [6, 13, 18, 14]  baisers 17, je t adorea 12
+  @V:er:d          18  je t adore              47 [8, 6, 18, 15]  je t aime 40, a toi 16
+  @V:lar:v         18  a toi                   45 [7, 9, 16, 13]  vous 19, je t adore 11
+  @V:gal:k          7  ou                      43 [7, 11, 12, 13]  serai 13, heures 10
+  @V:mi:r           7  mon                     40 [6, 6, 10, 18]  je vous 8, je t 8
+  @V:nu:d           3  coeur                   40 [5, 7, 11, 17]  tout mon coeur 8, mon coeur 7
+  @V:er:z           3  le                      39 [11, 7, 11, 10]  du 35, au 13
+  @V:fra:p         11  amour                   38 [4, 6, 10, 18]  pour toujours 17, de toi 14
+  @V:du:c           1  baise                   36 [6, 4, 11, 15]  te baise 16, joie 6
+  @V:fra:b          1  aujourd hui             36 [10, 11, 6, 9]  devant dieu 10, poste restante 3
+  @V:lar:c          5  soir                    36 [7, 2, 12, 15]  pour toi 18, te voir 10
+  @V:ce:g           1  au                      34 [10, 7, 8, 9]  moins 10, sept 5
+  @V:er:v           1  ton                     34 [7, 12, 6, 9]  ma femme ton mari 12, seule 8
+  @V:gal:d         21  t aime                  32 [5, 1, 11, 15]  je t aime 25, t adore 18
+  @V:or:c           1  mari                    32 [4, 4, 12, 12]  a toi ton mari 23, toi ton mari 11
+  @V:dri:b          4  recu                    31 [5, 5, 10, 11]  le 19, serai 14
+  @V:mi:l          21  a toi                   31 [5, 1, 12, 13]  je t adore 20, t adore 20
+  @V:dri:l          9  suis                    30 [3, 6, 9, 12]  pour toujours 27, je suis 22
+  @V:fle:s          2  ton                     29 [3, 4, 12, 10]  ecrire 8, comme je 4
+== V alone, lam 0: 1 runs, 24 restarts; per run (file, restarts, best score): phr_v_identity_lam0.0_s1.json 24 -4289
+  key            uses  modal meaning (count/24; per run)  next
+  @V:lar:z         19  ton mari                18 [18]  t adore 2, aime 1
+  @V:er:s           1  heures                  16 [16]  cinq 4, jours 3
+  @V:mi:r           7  mon                     15 [15]  sans 2, qui 1
+  @V:lar:c          5  soir                    14 [14]  matin 2, lettre 1
+  @V:mi:d           3  tant                    13 [13]  ce que 3, nous 3
+  @V:nu:f           6  lettre                  13 [13]  le 2, de toi 2
+  @V:fra:p         11  amour                   12 [12]  coeur 3, vous 2
+  @V:lar:p         15  ou                      12 [12]  pas 5, ecris 2
+  @V:da:z           1  recu                    11 [11]  impossible 7, paris 1
+  @V:er:z           3  du                      10 [10]  nous 3, au 3
+  @V:nu:d           3  coeur                   10 [10]  mon coeur 4, toi et 2
+  @V:du:c           1  baise                    9 [9]  devore 2, te baise 2
+== P alone, lam 1: 4 runs, 144 restarts; per run (file, restarts, best score): phr_p_identity_lam1.0_s1.json 24 -1596, phr_p_identity_lam1.0_s2.json 24 -1598, phr_c_p_lam1_s3.json 48 -1596, phr_c_p_lam1_s4.json 48 -1594
+  key            uses  modal meaning (count/144; per run)  next
+  @P:ca:m           6  toi                    143 [24, 24, 48, 47]  ton mari 1
+  @P:co:l           2  baisers                142 [24, 24, 47, 47]  moi 1, baisers a 1
+  @P:co:s           5  ton mari               137 [23, 23, 45, 46]  ma femme ton mari 5, ton mari devant dieu 1
+  @P:re:t           4  de toi                 136 [22, 22, 45, 47]  en toi 2, t aime 2
+  @P:gu:r           6  je t aime              130 [23, 21, 43, 43]  je t adorea 5, je t adore 4
+  @P:ca:f           1  recu                   111 [19, 16, 35, 41]  jours 26, la 6
+  @P:e:v            2  heures                 104 [20, 21, 35, 28]  jours 17, irai 9
+  @P:i:z            1  vous                    99 [16, 18, 34, 31]  que j 23, toujours je t 10
+  @P:aba:l          3  le                      97 [16, 18, 32, 31]  au 40, nous 5
+  @P:i:b            9  je t adore              93 [18, 13, 27, 35]  t adore 51
+  @P:re:m           2  moi                     92 [18, 15, 25, 34]  la 26, compte 16
+  @P:aca:r          5  triste                  90 [15, 15, 32, 28]  a toi 28, ce 20
+  @P:le:m           3  je t                    87 [16, 10, 28, 33]  de vous 30, je vous 15
+  @P:ca:t           2  de vous                 85 [14, 11, 31, 29]  de toi ton mari 26, de petite madame adoree 15
+  @P:do:r           2  au                      79 [14, 17, 27, 21]  le 31, lundi 11
+  @P:co:r           5  ma vie                  77 [12, 15, 26, 24]  a toi 28, ma femme 27
+  @P:i:v            3  aime                    77 [15, 11, 24, 27]  pas 27, ne 15
+  @P:adi:v          2  tant                    76 [15, 11, 24, 26]  etre 30, pas 8
+  @P:aba:g          2  serai                   67 [10, 10, 23, 24]  comme 25, recu 14
+  @P:e:l            1  comme je                62 [9, 16, 17, 20]  ou je 57, recu lettre 11
+  @P:aba:d          1  serai                   57 [10, 14, 18, 15]  impossible 47, recu 17
+  @P:do:c           2  t adore et              54 [11, 7, 22, 14]  t adore 25, t aime tant 19
+  @P:co:b           2  a toi                   52 [10, 9, 20, 13]  plus que 28, a vous 19
+  @P:gu:x           3  t aime                  51 [8, 8, 20, 15]  t adore 23, ma petite madame 18
+  @P:aca:p          2  pres de                 49 [8, 8, 18, 15]  plus que 48, a toi et 26
+  @P:gu:t           3  t aime                  49 [5, 7, 16, 21]  ton mari devant dieu 40, que je t aime 16
+  @P:ca:r           4  pas                     48 [12, 6, 16, 14]  que je t aime 46, que je 25
+  @P:gu:v           1  que je                  43 [7, 5, 13, 18]  malade 37, ecrit 16
+  @P:aca:m          5  moi                     38 [4, 8, 14, 12]  a toi 29, ce que 21
+  @P:re:v           3  je t adore              37 [3, 6, 17, 11]  t adore 33, ne 22
+== sharing test (P+V, lam 1): total score, best of the restarts
+  no sharing phr_pv_identity_lam1.0_s1.json: best -5857.1, median -5893.4, spread best-median 36.3, 24 restarts
+  no sharing phr_c_pv_identity_lam1.json: best -5853.7, median -5894.0, spread best-median 40.3, 48 restarts
+  no sharing phr_c_pv_identity_lam1_s2.json: best -5812.3, median -5904.2, spread best-median 91.9, 48 restarts
+  random mappings: n=52 runs (40 distinct mappings), restarts per run [12]; best-of-run scores: max -5829.8, median -5874.4, min -5902.7
+    phr_c_pv_random21.json: -5829.8 mapping {'aba': 'des', 'aca': 'to', 'adi': 'to', 'gu': 'du', 're': 'co', 'ca': 'mi', 'co': 'co', 'do': 'da', 'e': 'des', 'i': 'da', 'la': 'da', 'le': 'nu', 'fo': 'lar', 'de': 'lar'}
+    phr_pv_random9.json: -5841.7 mapping {'aba': 'ce', 'aca': 'es', 'adi': 'ru', 'gu': 'gal', 're': 'des', 'ca': 'lar', 'co': 'er', 'do': 'da', 'e': 'ce', 'i': 'fra', 'la': 'er', 'le': 'or', 'fo': 'dri', 'de': 'ga'}
+    phr_c_pv_random9.json: -5841.7 mapping {'aba': 'ce', 'aca': 'es', 'adi': 'ru', 'gu': 'gal', 're': 'des', 'ca': 'lar', 'co': 'er', 'do': 'da', 'e': 'ce', 'i': 'fra', 'la': 'er', 'le': 'or', 'fo': 'dri', 'de': 'ga'}
+  random mapping re-run phr_c_pv_rand21_48.json: best -5836.6, median -5912.4, 48 restarts
+  random mapping re-run phr_c_pv_rand9_48.json: best -5858.5, median -5917.1, 48 restarts
+  search best mapping {'i': 'nu', 'co': 'mi', 'aca': 'nu'}: final best -5844.6 (48 restarts)
+    trace: identity -5973.6 -> best -5919.8 over 547 evaluations

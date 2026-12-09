@@ -1,0 +1,25 @@
+/c/Python314/python -I lm_phrase.py --control Jean 1896 --lam 0 --seed 3 > phr_logs/control_1896_lam0.txt 2>&1
+/c/Python314/python -I lm_phrase.py --control Jean 1897 --lam 0 --seed 5 > phr_logs/control_1897_lam0.txt 2>&1
+/c/Python314/python -I lm_phrase.py --control Jean 1896 --lam 1 --seed 3 > phr_logs/control_1896_lam1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --control Jean 1897 --lam 1 --seed 5 > phr_logs/control_1897_lam1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --control Jean 1896 --lam 2 --seed 3 > phr_logs/control_1896_lam2.txt 2>&1
+/c/Python314/python -I lm_phrase.py --control Jean 1897 --lam 2 --seed 5 > phr_logs/control_1897_lam2.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text v --lam 0 --seed 1 > phr_logs/v_lam0_s1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text v --lam 1 --seed 1 > phr_logs/v_lam1_s1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text v --lam 2 --seed 1 > phr_logs/v_lam2_s1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text v --lam 1 --seed 2 > phr_logs/v_lam1_s2.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text p --lam 1 --seed 1 > phr_logs/p_lam1_s1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text p --lam 1 --seed 2 > phr_logs/p_lam1_s2.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map identity --lam 1 --seed 1 > phr_logs/pv_identity_lam1_s1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:1 --lam 1 --seed 1 --restarts 12 --out phr_pv_random1.json > phr_logs/pv_random1.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:2 --lam 1 --seed 2 --restarts 12 --out phr_pv_random2.json > phr_logs/pv_random2.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:3 --lam 1 --seed 3 --restarts 12 --out phr_pv_random3.json > phr_logs/pv_random3.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:4 --lam 1 --seed 4 --restarts 12 --out phr_pv_random4.json > phr_logs/pv_random4.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:5 --lam 1 --seed 5 --restarts 12 --out phr_pv_random5.json > phr_logs/pv_random5.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:6 --lam 1 --seed 6 --restarts 12 --out phr_pv_random6.json > phr_logs/pv_random6.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:7 --lam 1 --seed 7 --restarts 12 --out phr_pv_random7.json > phr_logs/pv_random7.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:8 --lam 1 --seed 8 --restarts 12 --out phr_pv_random8.json > phr_logs/pv_random8.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:9 --lam 1 --seed 9 --restarts 12 --out phr_pv_random9.json > phr_logs/pv_random9.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:10 --lam 1 --seed 10 --restarts 12 --out phr_pv_random10.json > phr_logs/pv_random10.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:11 --lam 1 --seed 11 --restarts 12 --out phr_pv_random11.json > phr_logs/pv_random11.txt 2>&1
+/c/Python314/python -I lm_phrase.py --text pv --map random:12 --lam 1 --seed 12 --restarts 12 --out phr_pv_random12.json > phr_logs/pv_random12.txt 2>&1

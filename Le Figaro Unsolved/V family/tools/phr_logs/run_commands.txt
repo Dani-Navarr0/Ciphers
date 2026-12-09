@@ -1,0 +1,7 @@
+# run commands of the 48-restart re-evaluations (9 Dec 2026), C annealer:
+python -I lm_phrase.py --text pv --map identity --lam 1 --seed 2 --restarts 48 --out phr_c_pv_identity_lam1_s2.json
+python -I lm_phrase.py --text pv --map "aba=des,aca=to,adi=to,gu=du,re=co,ca=mi,co=co,do=da,e=des,i=da,la=da,le=nu,fo=lar,de=lar" --lam 1 --seed 1 --restarts 48 --out phr_c_pv_rand21_48.json
+python -I lm_phrase.py --text pv --map "aba=ce,aca=es,adi=ru,gu=gal,re=des,ca=lar,co=er,do=da,e=ce,i=fra,la=er,le=or,fo=dri,de=ga" --lam 1 --seed 1 --restarts 48 --out phr_c_pv_rand9_48.json
+python -I lm_phrase.py --text pv --map search --lam 1 --seed 1 --restarts 48 --inner 6,100000,3 --out phr_pv_search_c_lam1.json
+# word-level runs (lm_decode.py): python -I lm_decode.py 24 300000 7 ; python -I lm_decode.py 24 300000 11
+# word-level controls: python -I lm_benchmark.py Jean 1896 24 300000 3 ; python -I lm_benchmark.py Jean 1897 24 300000 5

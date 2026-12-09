@@ -1,0 +1,60 @@
+text=v map=identity lam=1.0: 56 ads, 845 tokens, 561 coded; 2515 candidates (1383 phrases)
+best scores: [-4032, -4046, -4051, -4054, -4056]
+key (uses): modal meaning x count over restarts
+  @V:gal:d       (21): t aime×11, je t aime×7, t adore×7
+  @V:mi:l        (21): a toi×12, t adore×7, je t adore×5
+  @V:fra:t       (20): ma femme×6, a toi×6, je t adore×4
+  @V:lar:z       (19): ton mari×23, t adore×7, je t adore×6
+  @V:er:d        (18): je t adore×18, je t aime×13, a toi×5
+  @V:lar:v       (18): a toi×16, pas×6, vous×5
+  @V:dri:v       (16): je t aime×6, plus×5, si×4
+  @V:er:b        (15): ecris×5, t aime×5, je×5
+  @V:lar:p       (15): pas×24, ou×7, je t adore×3
+  @V:gal:b       (14): toi×12, ma vie×8, t adore×3
+  @V:fra:s       (13): de toi×9, je×6, mon×3
+  @V:lar:s       (12): voir×4, t aime×3, veux×3
+  @V:dri:k       (11): si×8, est×6, mon coeur×4
+  @V:dri:t       (11): je×4, ma×4, te×4
+  @V:fra:p       (11): amour×10, toi×8, aime×6
+  @V:mi:j        (11): je t aime×5, voir×4, je t adorea×4
+  @V:fle:r       (10): la×8, mon×5, ma×4
+  @V:fra:x       (10): amour×4, te voir×4, mon coeur×3
+  @V:dri:l       ( 9): pour toujours×10, suis×9, je suis×8
+  @V:dri:s       ( 9): le×10, ecris×8, te voir×4
+  @V:dri:z       ( 9): ne×3, ma vie×3, possible×2
+  @V:fle:b       ( 9): plus×7, ton×6, nous×3
+  @V:lar:m       ( 9): ou×10, j ai×5, je×5
+  @V:fra:d       ( 8): ou×5, ecris×5, lettres×4
+  @V:fra:v       ( 8): mon coeur×5, est×4, bien×4
+  @V:lar:j       ( 8): vous×6, a vous×3, cherie×3
+  @V:mi:x        ( 8): de toi×5, ma femme×5, ma petite femme×3
+  @V:dri:x       ( 7): comme×3, ma femme×3, je t×2
+  @V:er:c        ( 7): ton mari×11, baisers×9, de toi×4
+  @V:fra:z       ( 7): plus×6, plus que×4, coeur×3
+  @V:gal:k       ( 7): ou×12, serai×8, heures×5
+  @V:mi:r        ( 7): mon×10, plus×4, je vous×3
+  @V:car:g       ( 6): je vous×4, te×4, ce que×3
+  @V:dri:j       ( 6): si×5, ma×5, ai×4
+  @V:lar:d       ( 6): ne×9, a toi et×4, ici×4
+  @V:mi:c        ( 6): ton mari×4, bien aimee×3, ma femme cherie×3
+  @V:nu:f        ( 6): lettre×33, ce que×2, la×2
+  @V:des:v       ( 5): comme×4, amour×3, bien aimee femme×3
+  @V:dri:c       ( 5): le×6, au×5, nous×4
+  @V:dri:d       ( 5): bien aimee femme×7, que jamais×4, es×3
+best restart:
+  18960804-V RECU QU A TOI et PAS de <num> <num> adresse NE SERAI de T ADORE sur TON AMOUR J AI eternellement BIEN AIMEE
+  18960805-V SUIS A <num> SUIS PLUS JE T AIME BIEN DE TOI TON MARI
+  18960806-V jeudi en route AI JE SUIS PLUS QUE TU ES MA PETITE MADAME ADOREE JE T ADORE MA FEMME attends DIS MOI JE T ADOREA
+  18960807-V vendredi <num> merci OU JE SUIS FOU QUE TU ES MON AMOUR JE VOUS seul bon BAISERS
+  18960808-V samedi apres TANT DU <num> avec A TOI SERAI et depeche <num> PAS continue TON MARI
+  18960808b-V samedi SI TU DU <unk> SUIS T ADORE MA PETITE MADAME CHERIE MA FEMME TON MARI BIEN TOI MA VIE EST JE T ADORE BIEN AIMEE
+  18960809-V dimanche DU <num> TE LE <num> SI ange A TOI BIEN T AIME DE TOI POUR TOUJOURS cheri
+  18960811-V mardi <num> donc QU A TOI JE plaisir ECRIS SI sage BIEN <unk> et <unk> de JE T ADORE MA FEMME
+  18960811b-V lundi SOIR ECRIS <num> DIS MOI QUE TU ES MA PETITE MADAME CHERIE PETITE FEMME A TOI OU que pourrais et TON MARI
+  18960812-V mercredi <num> et DIS MOI DIS SI un AIME BIEN <num> COMME JE T AIME <unk> VOIR PETITE MADAME ADOREE et MA FEMME
+  18961004-V samedi JE SUIS retour QUE JE T AIME MA PETITE MADAME ADOREE MA PETITE MADAME etre MA FEMME TON MARI avec DE TOI TON AMOUR et JE T ADORE
+  18961008-V PAS GRAVE OU JE T ECRIS DIS MOI JE T AIME MA PETITE MADAME CHERIE JE T ADORE MA FEMME avec TOI MA VIE TON MARI
+  18961009-V PAS A TOI DIS MOI et SERAI SUIS BIEN DE TOI TON AMOUR MA VIE JE T ADORE MA PETITE MADAME DE MA PETITE MADAME ADOREE
+  18961014-V prie LE TU ES MA PETITE MADAME JE VOUS AIME de VOUS en PLUS QUE JAMAIS DE MA PETITE MADAME ADOREE CHERIE MA FEMME JE T AIME
+  18961015-A <unk> <unk> NE gardant <unk> SERAI <num> BIEN AIME EN TOI pour cher <unk> <unk>
+  18961016-A <unk> MA PETITE MADAME ADOREE pendant tous ces SOIR TE DIRE encore envoie DE TOI MA VIE attends <num> JE T ADOREA

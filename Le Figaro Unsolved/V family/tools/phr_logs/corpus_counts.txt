@@ -1,0 +1,12 @@
+decrypted.json ads: 2877 | training sentences (ads with >= 2 tokens): 2871 | tokens: 58681
+ton mari 340
+a toi 344
+t aime 307
+baisers 232
+je t aime 153
+je t adore 117
+poste restante 87
+ma femme 149
+heures 123
+most common last two words: [(('ton', 'mari'), 305), (('t', 'adore'), 96), (('t', 'aime'), 65), (('a', 'toi'), 56), (('t', 'adorea'), 54)]
+ads ending ton mari: 305 = 10.6 % of training ads
