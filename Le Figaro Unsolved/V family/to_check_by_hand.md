@@ -111,3 +111,8 @@ Template-matched "Correspondance personnelle" blocks (good matches for about 10 
   any earlier or later ads signed G. M. or headed A. V. 14 (Müller's database, November 1896).
 - Other coded ads in these weeks are by other writers: JEAN (Caesar), "R 74 qbujodf ..." (+1: PATINCE?),
   "Ch. m. bnpvs" (+1: AMOURS), DURC (reversed words), "70-71" (reversed), 2030 205.
+- Crops of the October blocks kept in [scans/](scans) (oct1896_ads_a.png, oct1896_ads_b.png); the newspaper PDFs
+  were deleted (716 MB) at the user's request.
+- November 1896 (8 issues, first half): no V-code, "A. V. 14" or G. M. ad found.
+- Müller's database, 1896-97 decrypted ads (503): no ad signed G. M. or headed A. V. The clear "A. V. 14" ads are
+  not coded, so they are not in his database.
