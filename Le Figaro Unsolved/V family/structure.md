@@ -180,3 +180,17 @@ With *drizo* = ÊTRE, *drivo* = VEUX, *milo* = À TOI and *drilo* = SOIS filled 
 So *mi* holds the possessives and pronouns (*miro* MON, *miso* TON, *milo* À TOI, *mijo* MOI?, *mico* TIEN(NE)?),
 *dri* holds ÊTRE and other verbs, and *fra* holds nouns (*frapa* AMOUR). With *drijo* = SUIS, the 30 Sept ad reads
 "*larpo frata driko* SUIS ABSOLUMENT TIEN(NE)" and the 4 Aug ad ends "… SUIS ÉTERNELLEMENT TIEN(NE)".
+
+## Other families checked for help (9 December 2026)
+
+- **No other ad in the collection uses V code words** (search of every solved and unsolved ad file for *lar·o,
+  dri·o, fra·a, gal·a, fle·o*). The man's replies, if any, are not in Müller's collection.
+- Solved codebook families do not share V's design: AVRIL (1887-93) uses word initials, AIM (1882) uses page numbers
+  in Landais' dictionary, and the 1892-94 book code uses page,line. The solved ad of 6 Nov 1896 (K P., D. I.) is a
+  Caesar +7 by another writer.
+- **The P series is the only sister family.** One lead there (low-medium, hypothesis only): *retan* = RENDEZ-VOUS
+  ("attends premier *retan* qui sera plus *accaro*", 7 Jul; "esp. *retan*" twice; "auc. esp. *retan*"), *revan* =
+  RÉPONSE ("att. imp. *revan*", 29 Jul). With *reman* (REMERCIEMENTS?), the three *re·an* words would run m < t < v
+  in the same order as REM- < REN- < RÉP- in a dictionary, i.e. P's *re* page could be an alphabetical list of
+  *re-* words. The *gu·o* words (*guro, guto, guxo, guvo*) do not fit French *gu-* words, so the "first letters
+  kept" idea is not general. If P's pages turn out alphabetical, V's (thematic, see above) work differently.
