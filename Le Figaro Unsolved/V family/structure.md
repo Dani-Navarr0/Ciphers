@@ -1,0 +1,71 @@
+# V family — how the code words combine (9 December 2026)
+
+Counts over the 56 ads (54 *V* + 2 *A*), from a parse of every token into: number (*a·o*), date (*ba·o, be·a,
+bi·u, bo·i*), code word (stem + consonant + ending), or clear / +6 shifted word. The consonant gives the slot
+number 1-17 in the order b c d f g j k l m n p r s t v x z.
+
+## Stems: use, position, slots
+
+Mean position: 0 = first word of the ad, 1 = last.
+
+| Stem | Uses | Mean position | Slots used (consonant and count) |
+|---|---|---|---|
+| lar | 102 | 0.45 | c5 d6 f1 j8 k3 m9 p15 s12 t3 v18 x3 z19 |
+| dri | 97 | 0.49 | b4 c5 d5 j6 k11 l8 m2 p4 s9 t11 v16 x7 z9 |
+| fra | 86 | 0.65 | b1 d8 g2 j2 l1 m3 p11 s13 t20 v8 x10 z7 |
+| mi | 81 | 0.71 | c6 d3 f3 g3 j10 l21 p1 r7 s5 t5 v5 x8 z4 |
+| er | 50 | 0.65 | b15 c7 d18 f1 s1 t1 v1 x3 z3 |
+| gal | 41 | 0.74 | b14 d21 k6 |
+| fle | 33 | 0.46 | b9 c1 d1 g5 m1 p1 r10 s2 t1 v1 z1 |
+| nu | 19 | 0.44 | b5 d3 f6 k1 l4 |
+| ca·r (*ca?ro*) | 16 | 0.45 | b3 c4 g6 p3 |
+| des, es, ru, ga, ce, di·r, da, or, to, du, ar, co | 1-6 each | | |
+
+The content stems look like plain consonant-vowel syllables, some with an *r*, *l* or *s* inserted: la·r, d·r·i,
+f·r·a, f·l·e, ga·l, de·s, e·r, e·s, ca·?·r, di·?·r, next to plain *mi, nu, ru, du, to, ce, co, da* and *ga*
+(*gata, gala* beside *galda, galbo*). Whether the inserted letter carries meaning (a second series of numbers?) is
+not known.
+
+## Which stem follows which (pairs seen 9 times or more)
+
+| Pair | Count | Example |
+|---|---|---|
+| dri → mi | 26 | *drivo drixo mijo*, *drivo drizo milo* |
+| lar → dri | 20 | *larso driso*, *larmo drito* |
+| fra → fra | 18 | *frasa fraxa frata* |
+| fra → gal | 15 | *frata galda*, *fraxa galda* |
+| dri → dri | 15 | *drivo drixo*, *driso drilo* |
+| er → fra | 13 | *erbo fraza*, *erbo frata* |
+| mi → lar | 13 | *milo larzo* |
+| dri → lar | 13 | *drito larso* |
+| fra → lar | 12 | *frata larzo* |
+| mi → fra | 12 | *mito frata*, *miso frata* |
+| ca·r → dri | 9 | *cagro drivo*, *cacro drito* |
+| gal → mi | 9 | *galda milo* |
+
+## Fixed phrases
+
+- ***drivo*** almost always opens a group of *dri* and *mi* words. *drixo* goes with *mijo* (4 times) and
+  *drizo* with *milo* (4 times): *drivo drixo mijo*, *drivo drizo milo*, *drivo drixo mipo drizo milo* (25 Aug).
+  The other *dri → mi* pairs: *drido milo* 2, *driko mico* 2, *driko mijo* 2, single *drizo mizo, drijo milo,
+  dripo migo, drimo milo, drito mixo, drixo mipo, dripo mizo, drito milo, drizo mixo, drixo mizo, drilo miro,
+  drivo miro*.
+- ***driso drilo*** + SAGE twice: *plaisir driso drilo muay* (11 Aug), *larso driso drilo mudy moi* (26 Aug);
+  *muay* = SAGE with the +6 shift, *mudy* probably a misprint of it. Something like "be good" / "I will be good".
+- ***drito larso X ca·ro***: X is *flebo* (6 Aug, 30 Aug), *alepo* (7 Aug, probably *flepo*), *flepo* (3 Sept) and
+  RET[OUR] in clear (4 Oct); a *ca·ro* word follows every time (*cagro, cagro, cabro, cacro, cabro*).
+- ***er + fra***: *erbo fraza* 5 times (+ *erbo enc[ore] fraza*), *erbo frata* 2, *erbo frasa* 2.
+- ***fra*** chains end on a *gal* word or *larzo*: *frasa fraxa frata galda* (19 Aug, 9 Oct), *frasa frava frata
+  galbo milo larzo* (6 Sept).
+- ***et flero nula*** right after the date, 3 times (12 Aug, 19 Aug, 1 Sept), and *et flero duca* (14 Aug).
+- ***att[ends] … mivo***: *att flero mivo*, *att nufa mivo*, *att nufa azo mivo*, *att mivo aro*, *att ago mivo*.
+
+## Words written in clear or with the +6 shift
+
+Common words are written in clear: *et* 13, *att* 5, *de* 5, *av* 4, *enc* 3, *touj* 3, *tout* 3, *cher*, *chéri*,
+*maint*, *mais*, *pr*, *prie*, *que*, *seul*, *supp*, *moi*, *tu*, *ador*, *pens*, *nouv*, *ret*, *crois*, *rien*,
+*jaloux*, *confiance*. Words hidden with the +6 shift: EN ROUTE, FER FRISEUR CHAUD … DOIGTS, NEIGE, SAGE, REPOS,
+BONHEUR, ROUGE, FABRE, VIEN[S] (*pcyh*, 30 Aug; *pcyh* + 6 = VIEN). So the book does not hold these words: it
+is not a general dictionary but a small private list.
+
+The P series (June-July 1896, signed *C.*) shifts its hidden words by 14, not 6: *sdagotk* + 14 = GROUCHY.

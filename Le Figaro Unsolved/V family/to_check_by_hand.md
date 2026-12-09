@@ -8,14 +8,20 @@ this word shape was found online. Still worth checking:
    to have been used in the Figaro ads (76 ads, per the Tartu Le Figaro ad database / thesis at dspace.ut.ee, which refused
    connections from here). Check whether it has a section of pronounceable code words (syllable + consonant + vowel), and
    whether lovers' phrases (je t'aime, mille baisers, attends réponse) sit on pages that are thematic. Gallica / BnF catalogue.
+   **Checked 9 Dec 2026** (PDF in this folder): purely numeric, alphabetical, no pronounceable code words; read directly
+   it does not give the V words. See [codebooks_checked.md](codebooks_checked.md).
 2. **Sittler, F.-J.: *Dictionnaire abréviatif chiffré* (alt. title *Correspondance secrète*), Paris, Lefebvre / Boyveau &
    Chevillet, 1868-1900, ~105 p.** Numeric (4-digit) as far as known, so unlikely, but the "Correspondance secrète" part
    (3 pages) should be read: it may describe turning numbers into syllables. arcsi.fr has a paper by Daniel Tant
    (https://www.arcsi.fr/doc/Tant/DictAbrevChiffre.pdf).
+   **Partly checked 9 Dec 2026:** Tant's description (PDF in this folder) and the Crypto Museum page show a 4-digit
+   page + entry code with no syllable method; the 3-page "Correspondance secrète" part itself is still unread.
 3. **arcsi.fr bibliography of French secret-correspondence dictionaries** (Sacco, Lange, Soudart, ...; listed in the Tant
    papers): look for any 1880-1896 "vocabulaire" or "dictionnaire" for private (not military) use with WORD code groups.
 4. **The Tartu thesis / database of Figaro ads (dspace.ut.ee, bitstream a7a5a58e-440e-4970-92ed-b42768aea51a)**: check
    whether the 1896 V and P series are listed and whether anything was solved; whether the author saw a codebook link.
+   **Checked 9 Dec 2026:** it is the HistoCrypt 2024 paper (Dunin, Müller, Schmeh); it shows one P ad as unsolved and does
+   not mention V. Müller's database lists all V, A and P ads as undecrypted, with no system assigned.
 5. **Hervé Lehning, "Les messages chiffrés du Figaro en 1890"** (arcsi.fr, jeux_mathematiques_2020): general background
    only.
 6. **Le Figaro, "Petite correspondance", June-October 1896 (Gallica)**, by hand:
