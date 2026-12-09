@@ -75,3 +75,12 @@ page; continue down the column under "Petites Annonces" (index 6), then index 7.
 - 30 and 31 Jul (OCR only, garbled): no V words seen.
 - Still to read: 20-27 Jul, 2 and 3 Aug. Finding the column automatically: template matching on the
   "Correspondance personnelle" header from the 19 July page works when the score is above about 0.65.
+- 2 Aug (index 7, x 44 y 1554): no V ad. "Lao pardonnez ...", "A 1. Fer. 3 ... Cnkeg emportera ngvvtg nxpfk"
+  (Caesar +2: ALICE EMPORTERA LETTRE LUNDI, another writer), "JEAN. — Zubh czbaf uspbh ...".
+- 24 Jul (index 6, x 1690 y 2714): no V ad. A long "Louis." ad (letters only), "70-71. Emiat ej selbisncherpmoc
+  stom erised" (reversed: DÉSIRE MOTS COMPRENDS ... J'AIMAIT? another writer), "Ch. j. v. attendr. tbnfej ..." (+1).
+- 27 Jul (index 7, x 364 y 1094): only LILI and CHAV ads in clear, no V.
+- So far no V-code ad between 19 Jul and 3 Aug: read 19, 24, 27 Jul and 1, 2 Aug; OCR only 30, 31 Jul.
+  Not yet read: 20, 21, 22, 23, 25, 26 Jul (22/23/25/26 hold known P ads) and 3 Aug. Template match scores:
+  0720 0.50 (miss), 0721 0.68 (index 7, x 74 y 1392), 0722 0.76 (6, 1016, 1072), 0723 0.63 (7, 1336, 916),
+  0725 0.60 (6, 370, 516), 0726 0.59 (7, 70, 1274), 0803 0.50 (miss).
