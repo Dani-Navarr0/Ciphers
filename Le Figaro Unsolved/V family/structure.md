@@ -111,3 +111,10 @@ Near-miss check (one letter wrong or one extra, French word list, shift +6 for V
 - *mudy* +6 = SAJE → SAGE, as already assumed.
 - No near-miss for the other unread V words or for the P code-like words (*retan, revan, caron, caton, lemon,
   camam, cafou, reman*), which supports reading those as code words, not shifted words.
+
+**Lead from ANGE: *drilo* = SOIS (or ÊTRE)?** The word after *drilo* is: ANGE (0809), ANGE (*utay*, 0822),
+SAGE (0811), SAGE (0826), UN *frapa* (0812), and code words elsewhere (*larvo*, *ergoe*, *miro*). One verb fits
+all the clear followers: SOIS ("sois ange", "sois sage", "sois un [frapa]") or ÊTRE ("[veux] être sage"; *driso
+drilo* SAGE twice, so *driso* could be a modal such as VEUX or DOIS). ÊTRE is written in clear once (1004, *drivo*
+ÊTRE), which favours SOIS. If this holds, the *dri* page is a page of verbs, which fits *drivo* (veux? suis?)
+opening the *dri*/*mi* groups. Low-medium; it needs one more context to confirm.
