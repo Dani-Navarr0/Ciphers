@@ -23,7 +23,7 @@ Plain = cipher + 6: *yhliony* EN ROUTE (0806), *zyl zlcmyol wbuox* FER FRISEUR C
 ## 3. Code word ↔ clear word in the same context (found by a program, not by choice)
 
 A script compared every word of the 56 ads with its neighbours and listed the places where the same neighbours
-surround a code word in one ad and a clear word in another (tools: the context search in this session, re-runnable
+surround a code word in one ad and a clear word in another (script [tools/swaps.py](tools/swaps.py), re-runnable
 over [tools/v_ads.txt](tools/v_ads.txt)). Three cases are clean:
 
 | Neighbours | Code word | Clear word | Conclusion |
