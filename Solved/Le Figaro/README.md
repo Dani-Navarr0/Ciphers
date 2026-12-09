@@ -4,7 +4,7 @@
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 2 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 1 more ads, marked verification pending, are added to both lists once their checks pass.
+A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 2 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 3 more ads, marked verification pending, are added to both lists once their checks pass.
 
 ## Families and keys
 
@@ -45,6 +45,7 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | [AVRIL](#avril-family) | 1887-1893 | 3 | word-initial code: each word is reduced to its first letter, written as its position in the alphabet; a few short words in clear | number = alphabet position (A=1 … V=22) of the first letter of each word |
 | [FFCC](#ffcc-family) | 1898 | 2 | Caesar shift +5 on the 25-letter alphabet without W (cipher = plain + 5); only some words enciphered | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e |
 | 🚩 [AIM](#aim-family) | 1882 | 1 | Dictionary code (Landais, Petit dictionnaire des dictionnaires français illustré, 1860): page.n = n-th bold entry of the left column, page A n = n-th bold entry of the right column | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count |
+| 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | 1900 | 2 | Letters replaced by numbers from a fixed table (numbers 1-23, an arbitrary permutation of the 23-letter Portuguese alphabet); commas join the letters of a word, spaces separate words | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) |
 | [Simple keys](#simple-keys) | 1877-1900 | 52 (+2 🚩) | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
 
 ### One writer, 1881-1887
@@ -440,6 +441,18 @@ The ads are in [to be reported/1882 AIM family](<to be reported/1882 AIM family/
 | 419.5 | 419 | left | 5 | Plaire |
 | 543A1 | 543 | right | 1 | Toujours |
 | 98 9 | 98 | left | 9 | Chagrin |
+
+### Carta (Portuguese, 1900) family
+
+🚩 Not reported yet. Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
+
+The ads are in [to be reported/1900 Carta (Portuguese, 1900) family](<to be reported/1900 Carta (Portuguese, 1900) family/README.md>).
+
+| Plain | A | C | D | E | H | I | L | M | N | O | R | S | T | U |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Cipher | 7 | 1 | 15 | 9 | 21 | 4 | 23 | 5 | 2 | 8 | 10 | 13 | 17 | 6 |
+
+Numbers 3, 11, 12, 14, 16, 18, 19, 20, 22 do not occur in the two ads; they must stand for B F G J P Q V X Z (the other nine letters of the 23-letter Portuguese alphabet) in an unknown order.
 
 ### Simple keys
 
@@ -845,22 +858,22 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 392 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<1877-1900 simple keys/Samedi 30.7.1892 - 18920730-H.md>) |
 | 393 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<1877-1900 simple keys/Jeudi 4.8.1892 - 18920804.md>) |
 | 394 | Dimanche 1.1.1893 | 18930101-AVRIL | [AVRIL](#avril-family) | number = alphabet position (A=1) of the first letter of each word (reading partly uncertain) | [Dimanche 1.1.1893 - 18930101-AVRIL.md](<1887-1893 AVRIL family/Dimanche 1.1.1893 - 18930101-AVRIL.md>) |
-| 395 | Samedi 5.8.1893 | 18930805-DOS | [Simple key](#simple-keys) | Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2 | [Samedi 5.8.1893 - 18930805-DOS.md](<1877-1900 simple keys/Samedi 5.8.1893 - 18930805-DOS.md>) |
-| 396 | Jeudi 14.9.1893 | 18930914-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 | [Jeudi 14.9.1893 - 18930914-MI.md](<1893 MI family/Jeudi 14.9.1893 - 18930914-MI.md>) |
-| 397 | Samedi 23.9.1893 | 18930923-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Samedi 23.9.1893 - 18930923-MI.md](<1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
-| 398 | Vendredi 29.9.1893 | 18930929-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Vendredi 29.9.1893 - 18930929-MI.md](<1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
-| 399 | Mercredi 4.10.1893 | 18931004-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Mercredi 4.10.1893 - 18931004-MI.md](<1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
-| 400 | Dimanche 8.10.1893 | 18931008-Bob24 | [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) | [Dimanche 8.10.1893 - 18931008-Bob24.md](<1889-1893 222 family/Dimanche 8.10.1893 - 18931008-Bob24.md>) |
-| 401 | Vendredi 13.10.1893 | 18931013-JT | [Simple key](#simple-keys) | Atbash on the 26-letter alphabet (A↔Z, B↔Y ... M↔N) | [Vendredi 13.10.1893 - 18931013-JT.md](<1877-1900 simple keys/Vendredi 13.10.1893 - 18931013-JT.md>) |
-| 402 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<1877-1900 simple keys/Jeudi 2.8.1894 - 18940802-GO.md>) |
-| 403 | Lundi 3.9.1894 | 18940903-GO | [Simple key](#simple-keys) | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<1877-1900 simple keys/Lundi 3.9.1894 - 18940903-GO.md>) |
-| 404 | Dimanche 9.9.1894 | 18940909-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 9.9.1894 - 18940909-25.md](<1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
-| 405 | Mardi 11.9.1894 | 18940911-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 11.9.1894 - 18940911-25.md](<1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
-| 406 | Dimanche 16.9.1894 | 18940916-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 16.9.1894 - 18940916-25.md](<1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
-| 407 | Jeudi 20.9.1894 | 18940920-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W | [Jeudi 20.9.1894 - 18940920-25.md](<1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
-| 408 | Mercredi 3.10.1894 | 18941003-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 3.10.1894 - 18941003-25.md](<1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
-| 409 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<1877-1900 simple keys/Jeudi 11.7.1895 - 18950711-AF.md>) |
-| 410 | Jeudi 3.10.1895 | 18951003-LF37 | 🚩 [Simple key](#simple-keys) | Caesar −9 (cipher = plain + 17 mod 26; decrypt = cipher + 9), initial N in clear (?) (reading partly uncertain) — verification pending | [Jeudi 3.10.1895 - 18951003-LF37.md](<to be reported/1895 simple keys/Jeudi 3.10.1895 - 18951003-LF37.md>) |
+| 395 | Vendredi 17.3.1893 | 18930317-EG | 🚩 [Simple key](#simple-keys) | E=7 I=14 N=18 O=19 R=25 S=26 T=27 U=28 V=29 (numbers increase with the alphabet) (reading partly uncertain) — verification pending | [Vendredi 17.3.1893 - 18930317-EG.md](<to be reported/1893 simple keys/Vendredi 17.3.1893 - 18930317-EG.md>) |
+| 396 | Samedi 5.8.1893 | 18930805-DOS | [Simple key](#simple-keys) | Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2 | [Samedi 5.8.1893 - 18930805-DOS.md](<1877-1900 simple keys/Samedi 5.8.1893 - 18930805-DOS.md>) |
+| 397 | Jeudi 14.9.1893 | 18930914-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 | [Jeudi 14.9.1893 - 18930914-MI.md](<1893 MI family/Jeudi 14.9.1893 - 18930914-MI.md>) |
+| 398 | Samedi 23.9.1893 | 18930923-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Samedi 23.9.1893 - 18930923-MI.md](<1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
+| 399 | Vendredi 29.9.1893 | 18930929-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Vendredi 29.9.1893 - 18930929-MI.md](<1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md>) |
+| 400 | Mercredi 4.10.1893 | 18931004-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Mercredi 4.10.1893 - 18931004-MI.md](<1893 MI family/Mercredi 4.10.1893 - 18931004-MI.md>) |
+| 401 | Dimanche 8.10.1893 | 18931008-Bob24 | [222](#222-family) | A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) | [Dimanche 8.10.1893 - 18931008-Bob24.md](<1889-1893 222 family/Dimanche 8.10.1893 - 18931008-Bob24.md>) |
+| 402 | Vendredi 13.10.1893 | 18931013-JT | [Simple key](#simple-keys) | Atbash on the 26-letter alphabet (A↔Z, B↔Y ... M↔N) | [Vendredi 13.10.1893 - 18931013-JT.md](<1877-1900 simple keys/Vendredi 13.10.1893 - 18931013-JT.md>) |
+| 403 | Jeudi 2.8.1894 | 18940802-GO | [Simple key](#simple-keys) | reversed alphabet, cipher = 23 - plain (A written Z) | [Jeudi 2.8.1894 - 18940802-GO.md](<1877-1900 simple keys/Jeudi 2.8.1894 - 18940802-GO.md>) |
+| 404 | Lundi 3.9.1894 | 18940903-GO | [Simple key](#simple-keys) | Reversed alphabet without v and w: A=z B=y C=x D=u E=t ... U=d V=c (plain + cipher = 23 for D-V, A=z) (reading partly uncertain) | [Lundi 3.9.1894 - 18940903-GO.md](<1877-1900 simple keys/Lundi 3.9.1894 - 18940903-GO.md>) |
+| 405 | Dimanche 9.9.1894 | 18940909-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 9.9.1894 - 18940909-25.md](<1894 25 family/Dimanche 9.9.1894 - 18940909-25.md>) |
+| 406 | Mardi 11.9.1894 | 18940911-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mardi 11.9.1894 - 18940911-25.md](<1894 25 family/Mardi 11.9.1894 - 18940911-25.md>) |
+| 407 | Dimanche 16.9.1894 | 18940916-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Dimanche 16.9.1894 - 18940916-25.md](<1894 25 family/Dimanche 16.9.1894 - 18940916-25.md>) |
+| 408 | Jeudi 20.9.1894 | 18940920-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W | [Jeudi 20.9.1894 - 18940920-25.md](<1894 25 family/Jeudi 20.9.1894 - 18940920-25.md>) |
+| 409 | Mercredi 3.10.1894 | 18941003-25 | [25](#25-family) | Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain) | [Mercredi 3.10.1894 - 18941003-25.md](<1894 25 family/Mercredi 3.10.1894 - 18941003-25.md>) |
+| 410 | Jeudi 11.7.1895 | 18950711-AF | [Simple key](#simple-keys) | Caesar -1 (I written K) (reading partly uncertain) | [Jeudi 11.7.1895 - 18950711-AF.md](<1877-1900 simple keys/Jeudi 11.7.1895 - 18950711-AF.md>) |
 | 411 | Lundi 22.6.1896 | 18960622-Iy | [Simple key](#simple-keys) | vowels A E I O U = 1 2 3 4 5, consonants in clear | [Lundi 22.6.1896 - 18960622-Iy.md](<1877-1900 simple keys/Lundi 22.6.1896 - 18960622-Iy.md>) |
 | 412 | Mercredi 15.7.1896 | 18960715 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 15.7.1896 - 18960715.md](<1877-1900 simple keys/Mercredi 15.7.1896 - 18960715.md>) |
 | 413 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<1877-1900 simple keys/Lundi 17.8.1896 - 18960817.md>) |
@@ -879,4 +892,6 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 426 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
 | 427 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
 | 428 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
-| 429 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 429 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) — verification pending | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta (Portuguese, 1900) family/Mardi 26.6.1900 - 19000625-2.md>) |
+| 430 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) — verification pending | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta (Portuguese, 1900) family/Dimanche 15.7.1900 - 19000715.md>) |
+| 431 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
