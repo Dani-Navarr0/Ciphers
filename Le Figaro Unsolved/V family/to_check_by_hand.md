@@ -86,3 +86,9 @@ page; continue down the column under "Petites Annonces" (index 6), then index 7.
   0725 0.60 (6, 370, 516), 0726 0.59 (7, 70, 1274), 0803 0.50 (miss).
 - 21 Jul (index 7, x 74 y 1392): no V ad (Aix, G. L., JEAN EzQ 25 26 L 27 au 31 zubh ..., ELFRIDA).
 - 20 Jul (index 7, x 400 y 900, column 2): no V ad; two short ads in clear ("…ETTE. — Attends vos ordres avec impat.", "…D. Dieu v. gard. à m. aff. …").
+- 3 Aug (Monday, index 7, column 2): no "Correspondance personnelle" block was found. The Avis mondains (weddings)
+  run straight into SPORTS, where on 2 Aug the personal ads sat between them. The issue probably had no personal ads.
+- **Result:** no V-code ad in the issues of 19-21, 24, 27 Jul and 1-3 Aug 1896 (30-31 Jul by OCR only). Not read:
+  22, 23, 25, 26 Jul, which hold only the known P ads. The couple seems silent between the last P ad (29 Jul) and
+  the first V ad (4 Aug), so the code cannot be set up from earlier V ads. The next useful material is after
+  16 Oct 1896.
