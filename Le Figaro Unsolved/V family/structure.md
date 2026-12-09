@@ -164,3 +164,19 @@ VEUX ÊTRE À TOI …".
 - *ca·ro* words (*cagro, cacro, cabro*) stand right before *drivo / driko* (0806, 0811, 0903, 1004) and after
   *drito larso* RETOUR / *flebo*: "*drito* TON? RETOUR, *cagro* (JE? / J'ESPÈRE?) *drivo* …". If *drivo* = VEUX,
   *ca·ro* would be a subject or a conjunction (JE, ET JE, ALORS, MAIS). Low.
+
+## More content words from the frames (9 December 2026, later still)
+
+With *drizo* = ÊTRE, *drivo* = VEUX, *milo* = À TOI and *drilo* = SOIS filled in, every ad was re-read:
+
+| Code | Reading | Evidence | Confidence |
+|---|---|---|---|
+| *frapa* | AMOUR | SOIS UN *frapa* (0812, "sois un amour"); PLEIN *frapa* CONFIANCE (0813); AVEC *frapa* (0913, 1003); SOIS *miro frapa* (0918); VEUX *miro frapa* (1014); *miro frapa* MIEUX MAINTENANT (0922) | medium |
+| *miro* | MON | SOIS *miro frapa* "sois mon amour"; *milo miro galbo* CHÉRI "à toi, mon [galbo] chéri" (0908); *desvo miro* SEUL twice "[desvo] mon seul" | medium |
+| *miso* | TON | POUR *miso* BONHEUR REPOS (1001) "pour ton bonheur, [ton] repos"; *miso frata*, *miso galda* | medium-low |
+| *galda* | TOUT(E)? | *galda milo* 5 times, mostly at the end = "tout(e) à toi"; VEUX ÊTRE *galda* À TOI (1008) "veux être toute à toi"; ends noun lists: *frasa fraxa* ET *galda* (1004) "… et tout"; against: *fraxa galda* TOUT (0927) | low-medium |
+| *mito* | MA? / SON? | *mito frata* 4 times, AVEC *mito frata* (1008); a *mi* word next to MON (r) and TON (s) | low |
+
+So *mi* holds the possessives and pronouns (*miro* MON, *miso* TON, *milo* À TOI, *mijo* MOI?, *mico* TIEN(NE)?),
+*dri* holds ÊTRE and other verbs, and *fra* holds nouns (*frapa* AMOUR). With *drijo* = SUIS, the 30 Sept ad reads
+"*larpo frata driko* SUIS ABSOLUMENT TIEN(NE)" and the 4 Aug ad ends "… SUIS ÉTERNELLEMENT TIEN(NE)".
