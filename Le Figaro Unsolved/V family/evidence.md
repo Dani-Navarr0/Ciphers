@@ -58,3 +58,25 @@ clear abbreviations (*touj* → TOUJOURS, *ret* → RETOUR …), then repeats th
 
 These give word classes, not meanings. *flebo* (RETOUR) and *flepo* are entries 1 and 11 of the *fle* page, so that
 page holds nouns of this kind.
+
+## 4b. Corpus test of the unproven glosses (9 December 2026)
+
+[tools/glosstest.py](tools/glosstest.py) scores each guessed meaning against every word seen 5 or more times in the
+2,877 decrypted Figaro ads (1,408 words): a word earns a point for each V context where it forms a word pair
+found in the corpus (e.g. *avec* + AMOUR). Caveat: the guesses were made from the same contexts, so a top rank
+shows that the guess is the best fit, not that it is proven.
+
+| Guess | Contexts | Words scoring higher | Words scoring the same | Verdict |
+|---|---|---|---|---|
+| *frapa* = AMOUR | 6 | 0 | 3 (*m'*, *de*, *peu*) | best content word; supported |
+| *larso* = TON | 4 (all before RETOUR) | 0 | 15 (*au, du, de, des, sur, ton, quand …*) | only "a word before RETOUR" |
+| *larzo* = TOUJOURS | 3 | 0 | 12 (*toi, cœur …*) | not identifiable |
+| *miro* = MON | 2 | 0 | 47 | not identifiable (but see the UN swap, section 3) |
+| *miso* = TON | 1 | 0 | 79 | not identifiable |
+| *nuba* = AMI | 2 | 0 | 14 (incl. *amour, adore*) | not identifiable |
+| *mijo* = MOI | 5 | 3 | 15 | weak |
+| *drilo* = SOIS | 4 | 114 | — | SOIS not attested in these contexts; *suis* and *es* do better ("tu es un ange", "es sage"): read *drilo* only as "a form of ÊTRE" |
+| *drivo* = VEUX | 7 | 54 | — | "veux être" is not in the corpus: unsupported |
+
+So, of the guesses, only *frapa* = AMOUR is singled out by the corpus. The others are compatible with many words
+and must stay unproven.
