@@ -92,3 +92,22 @@ page; continue down the column under "Petites Annonces" (index 6), then index 7.
   22, 23, 25, 26 Jul, which hold only the known P ads. The couple seems silent between the last P ad (29 Jul) and
   the first V ad (4 Aug), so the code cannot be set up from earlier V ads. The next useful material is after
   16 Oct 1896.
+
+## 9 Dec 2026: Le Figaro 17-31 October 1896 (PDFs bpt6k283802c ... bpt6k2838167, same folder)
+
+Template-matched "Correspondance personnelle" blocks (good matches for about 10 of 15 issues; weak for the ids
+283802c, 2838044, 283805h, 2838078, 283811b, which may be missed):
+
+- **No V-code ad** (no *lar-, dri-, fra-, gal-* words) in the blocks found.
+- **New lead, ads in clear headed "A. V. 14." / "A V. 14."**, the same letters as the V signature and the "A"
+  heading of 18961015-A / 18961016-A:
+  - "A: V: 14. Avez lettre bureau indiqué. G. M."
+  - "A. V. 14. Suis allé, il n'y a rien. Bien. A. V."
+  - "A V. 14. — Allez bureau aujourd'hui samedi. Trouverez lettre et explication. G. M."
+  - "A V. 14. Avez-vous pas lu le Figaro samedi? Avez bureau indiqué lettres et explication. G. M."
+  This reads like the V correspondents, after the code ads stopped on 14-16 Oct, switching to clear text and a
+  post-office box ("bureau indiqué"): G. M. writes to "A. V. 14", and A. V. answers. "14" may be the box number
+  or the date of the last V ad (14 Oct). If so, **G. M. are the initials of one of the V couple.** Worth checking:
+  any earlier or later ads signed G. M. or headed A. V. 14 (Müller's database, November 1896).
+- Other coded ads in these weeks are by other writers: JEAN (Caesar), "R 74 qbujodf ..." (+1: PATINCE?),
+  "Ch. m. bnpvs" (+1: AMOURS), DURC (reversed words), "70-71" (reversed), 2030 205.
