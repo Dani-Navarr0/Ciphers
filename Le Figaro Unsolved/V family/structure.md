@@ -148,3 +148,16 @@ j SUIS?, l SOIS, z ÊTRE, v VEUX. Then *drivo drixo mijo* (4 times) is "veux [dr
 phrase, and *driso drilo* SAGE (twice, after PLAISIR) could be "[fais-moi plaisir], [je te prie?] sois sage".
 Trial readings: 0812 "et flero nula SOIS un frapa … MOI et TOI"; 1004 "drito larso RET[OUR] cabro driko MOI
 VEUX ÊTRE À TOI …".
+
+**The "veux être à toi" frame in full** (all *drivo / drixo / drizo* contexts):
+
+- Core: *drivo* (*drixo* + one *mi* word) *drizo milo*. Examples: *drivo drizo milo* (0808, 1008), *drivo drixo mipo
+  drizo milo* (0825), *drixo mijo drizo milo* (1014), *drivo drixo mizo drizo galbo larzo* (0918), *mijo drivo
+  ÊTRE milo larzo* (1004). So *drixo* + *mi·o* is an optional middle part, and *drizo* (ÊTRE) can be followed by
+  *milo*, *mixo milo*, *galbo* or *galda milo*.
+- *drivo drixo mijo* closes an ad 3 times (0814, 1009 twice): the same frame cut short ("je veux … …").
+- *drivo* MAINT[ENANT] (0916) and *bivu a apo drivo frata* ("22 Sept à 11 [h] *drivo* …", 0920) suit
+  *drivo* = VEUX / VOUDRAIS, or a subject + verb such as JE SUIS.
+- 0912: "*nuba* DÉSIRES-TU … TU *drido* PLUTÔT *drivo drizo mixo milo larzo*" is a question-and-answer frame; with
+  *drizo* = ÊTRE it reads "… tu [drido] plutôt; [je veux] être [mixo] à toi [larzo]".
+- Next test: *drixo* = T'AIMER / TE VOIR and the *mi* words as adverbs or pronouns (TOUJOURS, TOUT ENTIÈRE, SEULE …).
