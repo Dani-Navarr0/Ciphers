@@ -161,3 +161,6 @@ VEUX ÊTRE À TOI …".
 - 0912: "*nuba* DÉSIRES-TU … TU *drido* PLUTÔT *drivo drizo mixo milo larzo*" is a question-and-answer frame; with
   *drizo* = ÊTRE it reads "… tu [drido] plutôt; [je veux] être [mixo] à toi [larzo]".
 - Next test: *drixo* = T'AIMER / TE VOIR and the *mi* words as adverbs or pronouns (TOUJOURS, TOUT ENTIÈRE, SEULE …).
+- *ca·ro* words (*cagro, cacro, cabro*) stand right before *drivo / driko* (0806, 0811, 0903, 1004) and after
+  *drito larso* RETOUR / *flebo*: "*drito* TON? RETOUR, *cagro* (JE? / J'ESPÈRE?) *drivo* …". If *drivo* = VEUX,
+  *ca·ro* would be a subject or a conjunction (JE, ET JE, ALORS, MAIS). Low.
