@@ -1,0 +1,37 @@
+# run7-V: sources a person should check by hand
+
+The V code (Aug-Oct 1896) looks HOMEMADE: syllable stems + one consonant (17 consonants b c d f g j k l m n p r s t v x z in that
+order = entries 1-17), numbers in the a-/ba-/be-/bi-/bo- pages, thematic (not alphabetical) pages. No published code with
+this word shape was found online. Still worth checking:
+
+1. **Brunswik, Benoît: *Dictionnaire pour la correspondance télégraphique secrète* (Paris, 1869).** The only codebook known
+   to have been used in the Figaro ads (76 ads, per the Tartu Le Figaro ad database / thesis at dspace.ut.ee, which refused
+   connections from here). Check whether it has a section of pronounceable code words (syllable + consonant + vowel), and
+   whether lovers' phrases (je t'aime, mille baisers, attends réponse) sit on pages that are thematic. Gallica / BnF catalogue.
+2. **Sittler, F.-J.: *Dictionnaire abréviatif chiffré* (alt. title *Correspondance secrète*), Paris, Lefebvre / Boyveau &
+   Chevillet, 1868-1900, ~105 p.** Numeric (4-digit) as far as known, so unlikely, but the "Correspondance secrète" part
+   (3 pages) should be read: it may describe turning numbers into syllables. arcsi.fr has a paper by Daniel Tant
+   (https://www.arcsi.fr/doc/Tant/DictAbrevChiffre.pdf).
+3. **arcsi.fr bibliography of French secret-correspondence dictionaries** (Sacco, Lange, Soudart, ...; listed in the Tant
+   papers): look for any 1880-1896 "vocabulaire" or "dictionnaire" for private (not military) use with WORD code groups.
+4. **The Tartu thesis / database of Figaro ads (dspace.ut.ee, bitstream a7a5a58e-440e-4970-92ed-b42768aea51a)**: check
+   whether the 1896 V and P series are listed and whether anything was solved; whether the author saw a codebook link.
+5. **Hervé Lehning, "Les messages chiffrés du Figaro en 1890"** (arcsi.fr, jeux_mathematiques_2020): general background
+   only.
+6. **Le Figaro, "Petite correspondance", June-October 1896 (Gallica)**, by hand:
+   - Ads before 4 Aug 1896 signed V (or the P/C couple) that might set up the code in clear (e.g. "V. reçu vocabulaire").
+   - The days 4-6 Aug 1896: the counter starts at bafo (= no. 21) on 7 Aug, so ~20 numbered messages came before; find
+     them (other papers? Le Journal, Gil Blas, L'Écho de Paris ran the same kind of column).
+   - After 16 Oct 1896 (18961015-A, 18961016-A use the same words with an "A" heading): does the series go on under another
+     letter? More ads = more contexts.
+   - Re-read doubtful words on the scans: 18960805 "Dazo", 18960811 "zionaly", 18960818 "myvyl", 18960819 "tarco, rhhm,
+     arbo", 18960822 "utay, nbyke", 18960821 "joc", 18960827 "insals", 18960923 "nyvro", 18961015-A "lafcc, nloyf, nlea"
+     (all fail Caesar +6; may be misprints of Caesar words or of code words).
+7. The P series (June-July 1896, signed C.) has the same design (aba?o, aca?o, adi?o, gu?o, re?an, ca?on + ba?o numbers +
+   Caesar words) but different stems; 18960707-Jean (filed under another ref) is a P ad with much clear text
+   ("Attends premier retan qui sera plus accaro moment de accamo ibis surtout oazctqdu cosio C. / P Merci deux lettres
+   reçues abalo t'envoie plus tendres amit. C.") and should be added to the P set.
+
+**Correction (main session):** the ba?o/be?a/bi?u/bo?i words are DATES, not message numbers: day 1 = Sunday 19 July 1896
+(V) and Wednesday 10 June 1896 (P). So item 6's "~20 messages before 7 Aug" is wrong; but ads from 19 July - 3 Aug 1896
+(and after 16 Oct) by V are still worth finding, and 19 July 1896 itself (day 1) may be the date of a first meeting.

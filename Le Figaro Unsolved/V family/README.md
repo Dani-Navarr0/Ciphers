@@ -1,0 +1,33 @@
+# Le Figaro — V family (1896), unsolved
+
+56 personal ads in a private codebook code: 54 signed *V.* (4 August - 14 October 1896) and 2 headed *A* (15-16 October 1896) that use the same code words. The code is not broken: its structure and its dates are read, but the meaning of its content words is not. The ad files and scans stay in [Le Figaro Unsolved](<../README.md>); this folder holds the analysis so far.
+
+- [ads.md](ads.md): the 56 ads, with links to their files.
+- [readings.md](readings.md): the best current reading of each ad.
+- [codes.md](codes.md): every code word, with its meaning where known and the confidence.
+- [to_check_by_hand.md](to_check_by_hand.md): sources and checks that need a person (Gallica, codebooks, doubtful words on the scans).
+
+## What is read
+
+**Code words.** Each one is a stem, then one consonant, then a fixed ending: *lar·o* (larpo, larvo, larzo …), *dri·o*, *fra·a*, *mi·o*, *er·o*, *fle·o*, *gal·a*, *nu·a* and others. The consonant numbers the entry within the stem, 1-17, in the order b c d f g j k l m n p r s t v x z. A stem seems to behave like a word class: *fra* and *gal* words follow clear prepositions (nouns?), and *mi* words often stand just before a *fra* word (possessives?). Code words that occur together sit next to each other in the book, so the book is ordered by theme, not alphabetically. Some code words take a plural *-s* (fraxas, flegos, fleros). No published code with words of this shape was found; the codebook looks homemade.
+
+**Dates (certain).** The words *ba·o, be·a, bi·u, bo·i* are dates. The day number is 18 + 17 × vowel (a 0, e 1, i 2, o 3) + consonant number (b 0 … z 16), counted from day 1 = Sunday 19 July 1896.
+
+- From 11 August to 17 September the second word of nearly every ad is its own publication date (bako = 11 Aug, balo = 12 Aug …); two ads give the day before.
+- After a Monday without an ad, the next ad also names the missed days (18 Aug: baso, bato = 17 and 18 Aug).
+- Some dates point ahead, to meetings: 11 Sept names 21 and 24 Sept; 20 Sept reads *… bivu a apo* = "… 22 Sept à 11 [h]".
+- From 22 September the first word is a date two or three days ahead (bobi = 25 Sept, boci = 26 Sept …).
+
+**Weekdays and numbers (certain).** The first word is the weekday the ad was written: Abo Tuesday, Aco Wednesday, Ado Thursday, Afo Friday, Ago Saturday, Ajo Sunday, Ako Monday. Other *a·o* words are small numbers, probably hours (*de alo amo* = from 8 to 9).
+
+**Words in a simple cipher.** Words the codebook lacks are written with each letter moved back six places (plain = cipher + 6): *yhliony* EN ROUTE, *zyl zlcmyol wbuox … xicanm* FER FRISEUR CHAUD … DOIGTS, *hycay* NEIGE, *muay* SAGE, *lyjim* REPOS, *vihbyom* BONHEU(R), *lhoay* ROUGE (misprint), *zuvly* FABRE.
+
+**Clear words** are mixed in: *merci, avec, plaisir, confiance, jaloux, chéri, désires-tu, plutôt, vérité, après-midi, dépêche*. The person addressed is a man (*cher*, *chéri*).
+
+## Related
+
+The P series (24 June - 29 July 1896, signed *C.*) uses the same design: stem-and-consonant code words, the same date code (day 1 = Wednesday 10 June 1896) and shifted words (*sdagotk* = GROUCHY). Its stems are different, so it uses another codebook. The ad filed as 18960707-Jean belongs to the P series.
+
+## What would unlock the rest
+
+More text from the same couple: ads from 19 July - 3 August 1896 (day 1 of the date count is 19 July) or after 16 October 1896, or an ad that repeats a formula partly in clear. The code words that recur most are *galda milo larzo*, *drivo drixo mijo*, *mito frata*, *att … mivo* and *et flero nula*.
