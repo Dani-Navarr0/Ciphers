@@ -4,7 +4,7 @@
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 3 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 2 more ads, marked verification pending, are added to both lists once their checks pass.
+A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 5 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list.
 
 ## Families and keys
 
@@ -905,6 +905,6 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 426 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
 | 427 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
 | 428 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
-| 429 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) — verification pending | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta family/Mardi 26.6.1900 - 19000625-2.md>) |
-| 430 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) — verification pending | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta family/Dimanche 15.7.1900 - 19000715.md>) |
+| 429 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta family/Mardi 26.6.1900 - 19000625-2.md>) |
+| 430 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta family/Dimanche 15.7.1900 - 19000715.md>) |
 | 431 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |

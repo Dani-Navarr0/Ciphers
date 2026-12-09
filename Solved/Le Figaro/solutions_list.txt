@@ -426,4 +426,6 @@
 18990223 - "3. Pleure av[ec] t[oi], ta chéri(t) (?) … sou[…] (?)" - A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain)
 18990802-SB26 - "S. B. 26. — Hie[r]... t[on]... li... fr[a]i[s](?) et pard[on]. J[e] t[e]... fleur... c[o]m[me] un fr... Sav[ais]-q[ue] j'aur[ais] b[ien] voul[u] mo[u]r[ir](?) et j[e] s[uis] pa[s]... un..." - Caesar -1 (reading partly uncertain)
 18991014-P - "X. — Aim[e]. Env[oie] suit[e] ce [que] t'ai dem[andé](?) av[ec] nouv[elles] [de ta] sant[é]. M[ille] bais[ers]. P." - Caesar +5
+19000625-2 - "Nada encontrei. Estou immensamente [= imensamente] triste." - C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z)
+19000715 - "Leia (?) carta amanhã no Matin." - C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain)
 19001002-ABM - "A. B. M. — Mon C. F. Rue N[otre]-D[ame]-de-Lorette, 65. Lettres. 2. Fran(e)fort [Francfort] (?). ?t.t. c.a. oppe.?" - Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain)

@@ -1,6 +1,6 @@
 # Dimanche 15.7.1900 — 19000715
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net. **Verification pending:** independent checks of this reading are still running.
+> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
 
 ![19000715](images/19000715.jpg)
 
