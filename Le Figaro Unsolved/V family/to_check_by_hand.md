@@ -66,3 +66,12 @@ The PDF has 8 pages: 2 Gallica cover pages, then newspaper pages 1-6 at indices 
 "Petites Annonces" block starts at the top of the 5th column of index 6 (newspaper page 5); crop strips about 330 px
 wide and scale them 2x, and they are readable. The "Correspondance personnelle" ads were not yet located on that
 page; continue down the column under "Petites Annonces" (index 6), then index 7.
+
+**Scans read so far (9 Dec 2026):**
+- 19 Jul (index 6, column 5, about y 2140): only the known P ad; the print confirms *ajpdgzpnz* (= FOUILEUSE +5).
+  Other ads: K. 7., C. J. 4., "Ami. plus qu'a. tout joli", all in clear.
+- 1 Aug (index 5, x 1662 y 1482): no V, C or P ad. Ads: "Ch. xpzbhf sfnjt nbsej ..." (Caesar +1, VOYAGE REMIS
+  MARDI ... BAISERS PARTOUT, another writer), Ts Beau Bd, PIP/EXA, B, C. A. B., P D. 8., S. L., BOR/MS.
+- 30 and 31 Jul (OCR only, garbled): no V words seen.
+- Still to read: 20-27 Jul, 2 and 3 Aug. Finding the column automatically: template matching on the
+  "Correspondance personnelle" header from the 19 July page works when the score is above about 0.65.
