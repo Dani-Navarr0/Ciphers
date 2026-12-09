@@ -194,3 +194,20 @@ So *mi* holds the possessives and pronouns (*miro* MON, *miso* TON, *milo* À TO
   in the same order as REM- < REN- < RÉP- in a dictionary, i.e. P's *re* page could be an alphabetical list of
   *re-* words. The *gu·o* words (*guro, guto, guxo, guvo*) do not fit French *gu-* words, so the "first letters
   kept" idea is not general. If P's pages turn out alphabetical, V's (thematic, see above) work differently.
+
+### P series: corpus test (tools/ptest.py, 9 December 2026)
+
+Each P code word with clear neighbours was scored against all 1,400 common words of the 2,877 decrypted ads:
+
+- ***corno* = BAISERS**: the only word fitting all 4 contexts ("meil. que jam. *corno* part." = "… que jamais,
+  baisers partout"; "*corno* pour *cam*"; "*corno* prie"; "de *corno* esp."). Medium.
+- ***cam*** = TOI / TON (the only two words fitting "de *cam*", "pour *cam*", "dans *cam*", "*cam* C."). Medium-low.
+- *retan* and *guto* both come out as LETTRE, the most frequent noun of the corpus: a frequency bias of the test, not
+  a reading. *acaro* → CŒUR (3 of 6), *colmo* → BAISERS / TENDRESSES / AMITIÉS ("par mille *colmo*"), weak.
+
+**Lead: P may be an alphabetical dictionary with syllable page numbers.** *corno* (BAISERS) sits on the *co* page and
+*retan / revan* (RENDEZ-VOUS? / RÉPONSE?) on the *re* page. Numbering pages ba … bu, ca … cu, da … in syllable order
+puts *co* near the start of the alphabet (B-words) and *re* about two thirds in (R-words), as in a dictionary.
+Within the *co* page, *cobro, colmo* (entries 1, 8) would then be words before BAISERS (A-words: AIMANTE?,
+AMITIÉS?) and *cosio* (entry 13) a word after it (BIEN-AIMÉ?). This is untested. If it holds, V may also be a
+dictionary with its page syllables disguised, which would change the approach to V.
