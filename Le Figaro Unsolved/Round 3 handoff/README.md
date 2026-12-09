@@ -163,3 +163,20 @@ Hint: 1875-1879 ads of numbers (some with letters): '7. 11. 48. 6. 1. 9. 224. 77
 - **Partially enciphered ads: fix some symbols as known plaintext in the annealer** (number-words): Ad 18911202-21 mixes numbers with the letters d, j, p that may be in clear (as in the Irma/Pierre 1896 ads). The substitution engine cannot pin a symbol to a given letter, so this hypothesis could not be tested in C.
 - **Polyphonic substitution solver (one symbol = two letters)** (number-words): The N. D. J.-like random punctuation of 18911202-21 suggests a polyphonic key; the CCT simple/homophonic solvers cannot model one-to-many symbols (already reported by the earlier number-words run).
 - **Environment note, not a cipher gap: the built C library was stale** (number-words): scripts/native/build/cct_native.dll reports version 3 while native/__init__.py expects 4 after the latest commit, so figlib.solve/score raised NativeUnavailable. I built a private copy with ziglang (Python 3.15) into agents/number-words/build and pointed CCT_NATIVE_LIBRARY at it; the CCT repo was not touched. The repo's DLL needs a rebuild (menu 91…
+
+## Session of 9 Dec 2026, evening (laptop): three of the "to redo" clusters looked at
+
+- **LC15-late** (6 ads, 180 symbols, 31 distinct): the old L. C. 15 key does not read them in either direction and
+  the new texts use letters the old key never used (e, v, w, c, k, z, l); no Caesar shift on the letters reads them.
+  Repeats: *rianv* (0816, 0928), *git* (0816, 0928), *eiv* x4 (+ *6iv*). The 1882 ad ends *e3w3t*, the shape
+  A-B-C-B of the old closing "V. b. M. b.". A joint homophonic solve (figlib.solve) gives French-looking noise;
+  an annealer with the crib *eiv* = T'AD (e=T, i=A, v=D) and at most 2 symbols per letter does not converge.
+  Unsolved; next try: cribs "REÇ LET" / "V B M B" at the ends, or a transposition of a new-key text.
+- **letters-1889-1893, Mimi** ("Kv givg cx cvkg driu r gc cvm kru ai v elzk"): a word-frequency annealer (2,877
+  decrypted ads as vocabulary) finds many unrelated optima: not a confident simple substitution, or too short.
+- **13 family, the 1899-1900 tokens** (*fjfrw, aftjqdr, jyfrfjfto assotjdqr, oattt, qdjcqdoaft, frfjot, qdrqdt*):
+  57 letters but only 12 distinct, 9 of them carrying almost everything (f t j r q d o a s), and *oattt* has a
+  triple letter. This fits **numbers written with one letter per digit** better than words (no Caesar or Atbash
+  reads them). The same ads say "Chif. indiq. pos." (26 Dec 1899) and "J'éc[ris] ts les mar[dis] Le Journal, avez
+  p[as] compr[is]" (9 Jun 1900): the numbers may point to messages in *Le Journal*. Needs the key or Le Journal
+  (Tuesdays 1899-1900) to go further.
