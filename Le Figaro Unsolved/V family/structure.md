@@ -139,3 +139,12 @@ P code words, so whether P kept +5 after 19 July cannot be told from these ads.
 - Working hypothesis for the pages: *dri* = verbs (*drilo* SOIS, *drijo* SUIS?), *mi* = pronouns (*milo* TOI,
   *mijo* MOI, *mico* À TOI?), *fra* = nouns, *gal* = nouns of the closing (baisers, caresses?). Test it next by
   re-reading every ad with these glosses (see readings.md) and dropping any that give nonsense.
+
+**Strongest result of this pass: *drizo* = ÊTRE.** The fixed phrase *drivo drizo milo* (5 times) appears once as
+*drivo* ÊTRE *milo* (4 Oct, ÊTRE in clear). So *drizo* = ÊTRE, and the phrase is most likely "[je] veux être à toi":
+*drivo* = VEUX (or VOUDRAIS), *milo* = À TOI / TIEN. Medium-high. With *drilo* = SOIS (before SAGE, ANGE, UN) and
+*drijo* = SUIS? (before ÉTERN., ABSOL. + *mico*), the *dri* page would hold the forms of ÊTRE and a few verbs:
+j SUIS?, l SOIS, z ÊTRE, v VEUX. Then *drivo drixo mijo* (4 times) is "veux [drixo] [mijo]", another "I want …"
+phrase, and *driso drilo* SAGE (twice, after PLAISIR) could be "[fais-moi plaisir], [je te prie?] sois sage".
+Trial readings: 0812 "et flero nula SOIS un frapa … MOI et TOI"; 1004 "drito larso RET[OUR] cabro driko MOI
+VEUX ÊTRE À TOI …".
