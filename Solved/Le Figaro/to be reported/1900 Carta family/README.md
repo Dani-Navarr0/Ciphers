@@ -1,4 +1,4 @@
-# Le Figaro — Carta (Portuguese, 1900) family, to be reported
+# Le Figaro — Carta family (Portuguese, 1900), to be reported
 
 2 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
 

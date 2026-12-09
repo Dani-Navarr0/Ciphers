@@ -4,7 +4,7 @@
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 2 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 3 more ads, marked verification pending, are added to both lists once their checks pass.
+A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 3 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list. 3 more ads, marked verification pending, are added to both lists once their checks pass.
 
 ## Families and keys
 
@@ -45,7 +45,8 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | [AVRIL](#avril-family) | 1887-1893 | 3 | word-initial code: each word is reduced to its first letter, written as its position in the alphabet; a few short words in clear | number = alphabet position (A=1 … V=22) of the first letter of each word |
 | [FFCC](#ffcc-family) | 1898 | 2 | Caesar shift +5 on the 25-letter alphabet without W (cipher = plain + 5); only some words enciphered | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e |
 | 🚩 [AIM](#aim-family) | 1882 | 1 | Dictionary code (Landais, Petit dictionnaire des dictionnaires français illustré, 1860): page.n = n-th bold entry of the left column, page A n = n-th bold entry of the right column | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count |
-| 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | 1900 | 2 | Letters replaced by numbers from a fixed table (numbers 1-23, an arbitrary permutation of the 23-letter Portuguese alphabet); commas join the letters of a word, spaces separate words | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) |
+| 🚩 [No cipher (flagged)](#no-cipher-flagged-for-review) | 1898 | 1 | ⚠ no cipher: telegram abbreviations only (flagged for review) | no key |
+| 🚩 [Carta](#carta-family-portuguese-1900) | 1900 | 2 | letters become numbers from a fixed table (1-23, the 23-letter Portuguese alphabet in an arbitrary order); commas join the letters of a word; Portuguese | C N I M U A O E R S D T H L → `1 2 4 5 6 7 8 9 10 13 15 17 21 23` (3 11 12 14 16 18 19 20 22 = B F G J P Q V X Z, order unknown) |
 | [Simple keys](#simple-keys) | 1877-1900 | 52 (+2 🚩) | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
 
 ### One writer, 1881-1887
@@ -442,11 +443,23 @@ The ads are in [to be reported/1882 AIM family](<to be reported/1882 AIM family/
 | 543A1 | 543 | right | 1 | Toujours |
 | 98 9 | 98 | left | 9 | Chagrin |
 
-### Carta (Portuguese, 1900) family
+### No cipher, flagged for review
+
+🚩 Not reported yet. ⚠ **Flagged for Daniel's decision before reporting.** This ad is not enciphered: its words are cut to their consonants or first letters, telegram style (*Vs* = vous, *avz* = avez, *rdzvs* = rendez-vous), and the reading is an expansion of abbreviations with three uncertain tokens, not a decryption. Didier Müller's database does count such readings as decrypted; whether to report it is a judgement call.
+
+The ads are in [to be reported/1898 no cipher (flagged)](<to be reported/1898 no cipher (flagged)/README.md>).
+
+**18980929-F — abbreviations, no cipher**
+
+| Printed | Vs | avz | calm. | inq. | mort. | i. | sr. | exct | rdzvs | j. | t a. | 1. |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Reading | vous | avez | calmé | inquiétude | mortelle | i[rai] / j[e] (?) | s[û]r[ement] / s[e]r[ai] (?) | ex[a]ct (?) | r[en]d[e]z-v[ou]s | j[e] | t'a[ime] (?) | 1 (signature or number) |
+
+### Carta family (Portuguese, 1900)
 
 🚩 Not reported yet. Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
 
-The ads are in [to be reported/1900 Carta (Portuguese, 1900) family](<to be reported/1900 Carta (Portuguese, 1900) family/README.md>).
+The ads are in [to be reported/1900 Carta family](<to be reported/1900 Carta family/README.md>).
 
 | Plain | A | C | D | E | H | I | L | M | N | O | R | S | T | U |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -887,11 +900,12 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 421 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<1898-1899 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
 | 422 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
 | 423 | Samedi 17.9.1898 | 18980917 | [2 (1898)](#2-family-1898-1899) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) | [Samedi 17.9.1898 - 18980917.md](<1898-1899 2 family/Samedi 17.9.1898 - 18980917.md>) |
-| 424 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898-1899 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
-| 425 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898-1899 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
-| 426 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
-| 427 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
-| 428 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
-| 429 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) — verification pending | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta (Portuguese, 1900) family/Mardi 26.6.1900 - 19000625-2.md>) |
-| 430 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta (Portuguese, 1900)](#carta-portuguese-1900-family) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) — verification pending | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta (Portuguese, 1900) family/Dimanche 15.7.1900 - 19000715.md>) |
-| 431 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |
+| 424 | Jeudi 29.9.1898 | 18980929-F | 🚩 [No cipher (flagged)](#no-cipher-flagged-for-review) | ⚠ No key: abbreviations only, no cipher (flagged for review). Vs = vous, avz = avez, calm. = calmé, inq. = inquiétude, mort. = mortelle, exct = exact, rdzvs = rendez-vous (reading partly uncertain) | [Jeudi 29.9.1898 - 18980929-F.md](<to be reported/1898 no cipher (flagged)/Jeudi 29.9.1898 - 18980929-F.md>) |
+| 425 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898-1899 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
+| 426 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898-1899 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
+| 427 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
+| 428 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
+| 429 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
+| 430 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) — verification pending | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta family/Mardi 26.6.1900 - 19000625-2.md>) |
+| 431 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) — verification pending | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta family/Dimanche 15.7.1900 - 19000715.md>) |
+| 432 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |

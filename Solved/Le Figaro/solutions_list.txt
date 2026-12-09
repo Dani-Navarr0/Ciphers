@@ -420,6 +420,7 @@
 18980702-2 - "2. Souf[fre] at[rocement](?) : sup[plie] écr[ire] : t'[ai]m[e] fol[lement](?)." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain)
 18980903-FFCC - "FFCC. Trist[e] s[an]s nouv[elles] de t[oi]. Pens[ée] te quit[te] pas. Libr[e] (?) 18. Paris. Rarécourt, Clermont-en-Argonne. T[en]d[resse]s." - Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e
 18980917 - "5. T'oub[lier] me tue. Imp[ossible] [de] v[ivre] [a]insi." - A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain)
+18980929-F - "F. V[ou]s av[e]z calm[é] inq[uiétude] mort[elle], i[rai] s[û]r[ement] (?) ex[a]ct (?) r[en]d[e]z-v[ou]s. J[e] t'a[ime] (?). 1." - ⚠ No key: abbreviations only, no cipher (flagged for review). Vs = vous, avz = avez, calm. = calmé, inq. = inquiétude, mort. = mortelle, exct = exact, rdzvs = rendez-vous (reading partly uncertain)
 18981016-2 - "2. Di[s]-m[oi] ce q[ue] tu a[s]. P[ourquoi] me fai[s]-t[u] souf[frir] ?" - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
 18981022-2 - "2. Écoute, supr[ême] prière. Écri[s]." - A=2 B=3 C=4 ... Z=27 (alphabet position + 1)
 18990223 - "3. Pleure av[ec] t[oi], ta chéri(t) (?) … sou[…] (?)" - A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain)
