@@ -211,3 +211,7 @@ puts *co* near the start of the alphabet (B-words) and *re* about two thirds in 
 Within the *co* page, *cobro, colmo* (entries 1, 8) would then be words before BAISERS (A-words: AIMANTE?,
 AMITIÉS?) and *cosio* (entry 13) a word after it (BIEN-AIMÉ?). This is untested. If it holds, V may also be a
 dictionary with its page syllables disguised, which would change the approach to V.
+- **Check of the dictionary lead (inconclusive, leaning against):** spreading 86 syllable pages (a, ba … bu, ca … zu)
+  evenly over a sorted French word list puts the *co* page at BL- to BOU- (close to BAISERS) but the *re* page at
+  OP- to PA-, not R-. A small private vocabulary need not be spread evenly, so this does not rule the lead out,
+  but it gives it no support either.
