@@ -118,3 +118,7 @@ all the clear followers: SOIS ("sois ange", "sois sage", "sois un [frapa]") or �
 drilo* SAGE twice, so *driso* could be a modal such as VEUX or DOIS). ÊTRE is written in clear once (1004, *drivo*
 ÊTRE), which favours SOIS. If this holds, the *dri* page is a page of verbs, which fits *drivo* (veux? suis?)
 opening the *dri*/*mi* groups. Low-medium; it needs one more context to confirm.
+
+Negative check: the P ads of 22-29 July (after the +5 ad of 19 July) were swept with shifts +5, +6 and +14 allowing
+one wrong letter; no non-code word reads. Their only unknowns (*acamo, acaro, adivo, colmo, caton, carne, camam*) are
+P code words, so whether P kept +5 after 19 July cannot be told from these ads.
