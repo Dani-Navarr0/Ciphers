@@ -127,6 +127,7 @@
 18811016-J - "J. Où es-tu ? Très inq[uiet]. Pas compris. À toi toujours. — 33." - Atbash on the 25-letter alphabet without W
 18811107 - "Doux souvenir, tendres baisers, my own. — 74 (*SA*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18811119-ZZ - "ZZ. — Ai lettre, merci, mais écris l[ettre] secrète ou [par] des a[m]is(?). T'adore, s'ennuie(?)... Je baise tes lèvres, ma chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain)
+18820107 - "A. I. M. Merci de tout ce que v[ou]s avez fait p[ou]r moi. Vous aime de tout cœur, pense à v[ou]s avec bonheur, tâcherai de vous plaire toujours, souhaite pas de chagrin. R. Y." - Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count
 18820211 - "Merci de la let[tre]. Moi aussi j'ad[ore], et je baise ma Dja." - 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls
 18820309-7 - "7. — Yes(?) alw[ays] with you, my dear loved wife. Miss you so much. My flowers not faded, kissed morning and night." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820311-7 - "7. — Long to see my dear face again, cannot live more sans toi, ma femme adorée. Back demain chalet." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
