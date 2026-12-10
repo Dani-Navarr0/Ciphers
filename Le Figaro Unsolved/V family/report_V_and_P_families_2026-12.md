@@ -1,4 +1,4 @@
-# The V and P families (Le Figaro, June - October 1896): report for Didier Müller
+# The V and P families (Le Figaro, June - October 1896)
 
 Daniel Navarro Leiva, December 2026. Working files, scripts and scan crops are in the GitHub repository
 https://github.com/Dani-Navarr0/Ciphers, folders `Le Figaro Unsolved/V family` and `Le Figaro Unsolved/P family`.
@@ -173,6 +173,3 @@ Figaro", 28 July 1878).
 1. Do you know of any other copy of Le Figaro of 18 July 1896, pages 5-6 (the personal column)?
 2. Have readers ever sent you anything on these ads, or a codebook with syllable code words of this kind?
 3. Would you like the new ads (section 5) added to your database? We can send the crops.
-
-Accuracy: high for everything marked as read, proven or measured (the scripts are in `V family/tools/` and
-`P family/tools/`); the P-V link and the leads in section 3 are stated as unproven.
