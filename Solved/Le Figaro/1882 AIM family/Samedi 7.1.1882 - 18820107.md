@@ -1,7 +1,5 @@
 # Samedi 7.1.1882 — 18820107
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18820107](images/18820107.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1882/18820107.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

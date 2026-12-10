@@ -1,10 +1,10 @@
 # Le Figaro — Solved cipher ads
 
-426 personal-column cipher ads from *Le Figaro* that are listed as not decrypted on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php), solved by Daniel Navarro (dnl) between 06/12/2026 and 08/12/2026 with the [Cipher Cracker Toolkit](https://github.com/Dani-Navarr0/Cipher-Cracker-Toolkit-CCT-).
+433 personal-column cipher ads from *Le Figaro* that are listed as not decrypted on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php), solved by Daniel Navarro (dnl) between 06/12/2026 and 09/12/2026 with the [Cipher Cracker Toolkit](https://github.com/Dani-Navarr0/Cipher-Cracker-Toolkit-CCT-).
 
 Each file keeps the original scan and transcription and adds a report: cipher method, key, raw decryption, French plaintext and English translation. `(?)` marks a word whose reading is uncertain.
 
-A one-line summary of every solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt), including the 7 ads marked 🚩: they are solved but not reported yet, and are also in [to be reported](<to be reported/README.md>), with their own list.
+A one-line summary of every reported solution (`reference - "plaintext" - key`) is in [solutions_list.txt](solutions_list.txt).
 
 ## Families and keys
 
@@ -44,10 +44,10 @@ A one-line summary of every solution (`reference - "plaintext" - key`) is in [so
 | [Jane](#jane-family) | 1886 | 2 | letters become their alphabet position counted from A = 0, with extra numbers for the vowels | B-Y → `1-24`; A → `25`, `30-39`; E → `4`, `40-49`; I → `8`, `50-59`; O → `14`, `60-69`; U → `20`, `70-79` |
 | [AVRIL](#avril-family) | 1887-1893 | 3 | word-initial code: each word is reduced to its first letter, written as its position in the alphabet; a few short words in clear | number = alphabet position (A=1 … V=22) of the first letter of each word |
 | [FFCC](#ffcc-family) | 1898 | 2 | Caesar shift +5 on the 25-letter alphabet without W (cipher = plain + 5); only some words enciphered | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e |
-| 🚩 [AIM](#aim-family) | 1882 | 1 | Dictionary code (Landais, Petit dictionnaire des dictionnaires français illustré, 1860): page.n = n-th bold entry of the left column, page A n = n-th bold entry of the right column | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count |
-| 🚩 [No cipher (flagged)](#no-cipher-flagged-for-review) | 1898 | 1 | ⚠ no cipher: telegram abbreviations only (flagged for review) | no key |
-| 🚩 [Carta](#carta-family-portuguese-1900) | 1900 | 2 | letters become numbers from a fixed table (1-23, the 23-letter Portuguese alphabet in an arbitrary order); commas join the letters of a word; Portuguese | C N I M U A O E R S D T H L → `1 2 4 5 6 7 8 9 10 13 15 17 21 23` (3 11 12 14 16 18 19 20 22 = B F G J P Q V X Z, order unknown) |
-| [Simple keys](#simple-keys) | 1877-1900 | 52 (+3 🚩) | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
+| [AIM](#aim-family) | 1882 | 1 | Dictionary code (Landais, Petit dictionnaire des dictionnaires français illustré, 1860): page.n = n-th bold entry of the left column, page A n = n-th bold entry of the right column | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count |
+| [No cipher (flagged)](#no-cipher-flagged-for-review) | 1898 | 1 | ⚠ no cipher: telegram abbreviations only (flagged for review) | no key |
+| [Carta](#carta-family-portuguese-1900) | 1900 | 2 | letters become numbers from a fixed table (1-23, the 23-letter Portuguese alphabet in an arbitrary order); commas join the letters of a word; Portuguese | C N I M U A O E R S D T H L → `1 2 4 5 6 7 8 9 10 13 15 17 21 23` (3 11 12 14 16 18 19 20 22 = B F G J P Q V X Z, order unknown) |
+| [Simple keys](#simple-keys) | 1877-1900 | 55 | Caesar shifts, Atbash, vowel substitution, free substitutions and others | one key per ad, see the table below |
 
 ### One writer, 1881-1887
 
@@ -427,9 +427,9 @@ The ads and their scans are in [1898 FFCC family](<1898 FFCC family/README.md>).
 
 ### AIM family
 
-🚩 Not reported yet. Lover signing R. Y. to A. I. M. (1881-1882): chosen words replaced by page and entry numbers in Napoléon Landais' Petit dictionnaire des dictionnaires français illustré (1860); the other words are in clear. Didier Müller's system 8201 (AIM); this ad has no identifier in his database.
+Lover signing R. Y. to A. I. M. (1881-1882): chosen words replaced by page and entry numbers in Napoléon Landais' Petit dictionnaire des dictionnaires français illustré (1860); the other words are in clear. Didier Müller's system 8201 (AIM); this ad has no identifier in his database.
 
-The ads are in [to be reported/1882 AIM family](<to be reported/1882 AIM family/README.md>).
+The ads are in [1882 AIM family](<1882 AIM family/README.md>).
 
 | Code | Page | Column | Entry | Word |
 |---|---|---|---|---|
@@ -445,9 +445,9 @@ The ads are in [to be reported/1882 AIM family](<to be reported/1882 AIM family/
 
 ### No cipher, flagged for review
 
-🚩 Not reported yet. ⚠ **Flagged for Daniel's decision before reporting.** This ad is not enciphered: its words are cut to their consonants or first letters, telegram style (*Vs* = vous, *avz* = avez, *rdzvs* = rendez-vous), and the reading is an expansion of abbreviations with three uncertain tokens, not a decryption. Didier Müller's database does count such readings as decrypted; whether to report it is a judgement call.
+⚠ **No cipher.** This ad is not enciphered: its words are cut to their consonants or first letters, telegram style (*Vs* = vous, *avz* = avez, *rdzvs* = rendez-vous), and the reading is an expansion of abbreviations with three uncertain tokens, not a decryption. Didier Müller's database does count such readings as decrypted, so it is reported with the others.
 
-The ads are in [to be reported/1898 no cipher (flagged)](<to be reported/1898 no cipher (flagged)/README.md>).
+The ads are in [1898 no cipher (flagged)](<1898 no cipher (flagged)/README.md>).
 
 **18980929-F — abbreviations, no cipher**
 
@@ -457,9 +457,9 @@ The ads are in [to be reported/1898 no cipher (flagged)](<to be reported/1898 no
 
 ### Carta family (Portuguese, 1900)
 
-🚩 Not reported yet. Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
+Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
 
-The ads are in [to be reported/1900 Carta family](<to be reported/1900 Carta family/README.md>).
+The ads are in [1900 Carta family](<1900 Carta family/README.md>).
 
 | Plain | A | C | D | E | H | I | L | M | N | O | R | S | T | U |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -469,7 +469,7 @@ Numbers 3, 11, 12, 14, 16, 18, 19, 20, 22 do not occur in the two ads; they must
 
 ### Simple keys
 
-52 ads with keys of their own: Caesar shifts (some on the 25-letter alphabet without W), Atbash and variants, vowels or a few letters written as digits, free substitutions, a pair swap, a transposition and words written backwards. The key of each ad is in the table below.
+55 ads with keys of their own: Caesar shifts (some on the 25-letter alphabet without W), Atbash and variants, vowels or a few letters written as digits, free substitutions, a pair swap, a transposition and words written backwards. The key of each ad is in the table below.
 
 The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/README.md>).
 
@@ -606,7 +606,7 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 127 | Dimanche 16.10.1881 | 18811016-J | [Simple key](#simple-keys) | Atbash on the 25-letter alphabet without W | [Dimanche 16.10.1881 - 18811016-J.md](<1877-1900 simple keys/Dimanche 16.10.1881 - 18811016-J.md>) |
 | 128 | Lundi 7.11.1881 | 18811107 | [47 / 2 F.](#47-and-2-f-family) | A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) | [Lundi 7.11.1881 - 18811107.md](<1879-1889 47 and 2 F. family/Lundi 7.11.1881 - 18811107.md>) |
 | 129 | Samedi 19.11.1881 | 18811119-ZZ | [Berthe](#berthe-family) | A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain) | [Samedi 19.11.1881 - 18811119-ZZ.md](<1881-1882 Berthe family/Samedi 19.11.1881 - 18811119-ZZ.md>) |
-| 130 | Samedi 7.1.1882 | 18820107 | 🚩 [AIM](#aim-family) | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count | [Samedi 7.1.1882 - 18820107.md](<to be reported/1882 AIM family/Samedi 7.1.1882 - 18820107.md>) |
+| 130 | Samedi 7.1.1882 | 18820107 | [AIM](#aim-family) | Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count | [Samedi 7.1.1882 - 18820107.md](<1882 AIM family/Samedi 7.1.1882 - 18820107.md>) |
 | 131 | Samedi 11.2.1882 | 18820211 | [N. D. J.](#n-d-j-family) | 1 = E/V, 2 = L/T, 3 = N/H, 4 = C, 5 = I, 6 = U/F, 7 = D/P, 8 = O/J, 9 = B/Q, 0 = R, n = A, d = M, j = S (G K W X Y Z unattested); commas/spaces/stops are nulls | [Samedi 11.2.1882 - 18820211.md](<1879-1883 N. D. J. family/Samedi 11.2.1882 - 18820211.md>) |
 | 132 | Jeudi 9.3.1882 | 18820309-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) (reading partly uncertain) | [Jeudi 9.3.1882 - 18820309-7.md](<1881-1887 one writer/Jeudi 9.3.1882 - 18820309-7.md>) |
 | 133 | Samedi 11.3.1882 | 18820311-7 | [One writer](#one-writer-1881-1887) | substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ) | [Samedi 11.3.1882 - 18820311-7.md](<1881-1887 one writer/Samedi 11.3.1882 - 18820311-7.md>) |
@@ -871,7 +871,7 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 392 | Samedi 30.7.1892 | 18920730-H | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Samedi 30.7.1892 - 18920730-H.md](<1877-1900 simple keys/Samedi 30.7.1892 - 18920730-H.md>) |
 | 393 | Jeudi 4.8.1892 | 18920804 | [Simple key](#simple-keys) | Caesar +1 on 25-letter alphabet without W | [Jeudi 4.8.1892 - 18920804.md](<1877-1900 simple keys/Jeudi 4.8.1892 - 18920804.md>) |
 | 394 | Dimanche 1.1.1893 | 18930101-AVRIL | [AVRIL](#avril-family) | number = alphabet position (A=1) of the first letter of each word (reading partly uncertain) | [Dimanche 1.1.1893 - 18930101-AVRIL.md](<1887-1893 AVRIL family/Dimanche 1.1.1893 - 18930101-AVRIL.md>) |
-| 395 | Samedi 10.6.1893 | 18930610-Mimi | 🚩 [Simple key](#simple-keys) | Caesar −9 on the 26-letter alphabet (plain = cipher + 9) | [Samedi 10.6.1893 - 18930610-Mimi.md](<to be reported/1893-1896 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md>) |
+| 395 | Samedi 10.6.1893 | 18930610-Mimi | [Simple key](#simple-keys) | Caesar −9 on the 26-letter alphabet (plain = cipher + 9) | [Samedi 10.6.1893 - 18930610-Mimi.md](<1877-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md>) |
 | 396 | Samedi 5.8.1893 | 18930805-DOS | [Simple key](#simple-keys) | Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2 | [Samedi 5.8.1893 - 18930805-DOS.md](<1877-1900 simple keys/Samedi 5.8.1893 - 18930805-DOS.md>) |
 | 397 | Jeudi 14.9.1893 | 18930914-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 | [Jeudi 14.9.1893 - 18930914-MI.md](<1893 MI family/Jeudi 14.9.1893 - 18930914-MI.md>) |
 | 398 | Samedi 23.9.1893 | 18930923-MI | [MI](#mi-family) | A-Q = r q p o n m l k j i h g f e d c b, R-Z = 9 8 7 6 5 4 3 2 1 (reading partly uncertain) | [Samedi 23.9.1893 - 18930923-MI.md](<1893 MI family/Samedi 23.9.1893 - 18930923-MI.md>) |
@@ -892,21 +892,21 @@ The ads and their scans are in [1877-1900 simple keys](<1877-1900 simple keys/RE
 | 413 | Lundi 17.8.1896 | 18960817 | [Simple key](#simple-keys) | Caesar +1 | [Lundi 17.8.1896 - 18960817.md](<1877-1900 simple keys/Lundi 17.8.1896 - 18960817.md>) |
 | 414 | Dimanche 23.8.1896 | 18960823 | [Simple key](#simple-keys) | Caesar +1 | [Dimanche 23.8.1896 - 18960823.md](<1877-1900 simple keys/Dimanche 23.8.1896 - 18960823.md>) |
 | 415 | Mercredi 9.9.1896 | 18960909-57E | [Simple key](#simple-keys) | Caesar -1 on the 25-letter alphabet without W (each letter replaced by the one before it: R=q, E=d, X=v) | [Mercredi 9.9.1896 - 18960909-57E.md](<1877-1900 simple keys/Mercredi 9.9.1896 - 18960909-57E.md>) |
-| 416 | Vendredi 18.9.1896 | 18960918-23 | 🚩 [Simple key](#simple-keys) | null letters: every second letter of each enciphered word is a null (keep the 1st, 3rd, 5th …) | [Vendredi 18.9.1896 - 18960918-23.md](<to be reported/1893-1896 simple keys/Vendredi 18.9.1896 - 18960918-23.md>) |
+| 416 | Vendredi 18.9.1896 | 18960918-23 | [Simple key](#simple-keys) | null letters: every second letter of each enciphered word is a null (keep the 1st, 3rd, 5th …) | [Vendredi 18.9.1896 - 18960918-23.md](<1877-1900 simple keys/Vendredi 18.9.1896 - 18960918-23.md>) |
 | 417 | Dimanche 4.10.1896 | 18961004-LL | [Simple key](#simple-keys) | Caesar +2 on the 25-letter alphabet without W (A=c B=d ... V=y X=z Y=a Z=b) (reading partly uncertain) | [Dimanche 4.10.1896 - 18961004-LL.md](<1877-1900 simple keys/Dimanche 4.10.1896 - 18961004-LL.md>) |
-| 418 | Jeudi 19.11.1896 | 18961119-Irma | 🚩 [Simple key](#simple-keys) | A=w E=3 I=1 O=5 U=s C=9 L=o N=8 R=4; other letters clear; 78 in italics = clear number | [Jeudi 19.11.1896 - 18961119-Irma.md](<to be reported/1893-1896 simple keys/Jeudi 19.11.1896 - 18961119-Irma.md>) |
+| 418 | Jeudi 19.11.1896 | 18961119-Irma | [Simple key](#simple-keys) | A=w E=3 I=1 O=5 U=s C=9 L=o N=8 R=4; other letters clear; 78 in italics = clear number | [Jeudi 19.11.1896 - 18961119-Irma.md](<1877-1900 simple keys/Jeudi 19.11.1896 - 18961119-Irma.md>) |
 | 419 | Samedi 19.12.1896 | 18961219-Pierre | [Simple key](#simple-keys) | vowels only: A>B E>F I>K O>P U>X | [Samedi 19.12.1896 - 18961219-Pierre.md](<1877-1900 simple keys/Samedi 19.12.1896 - 18961219-Pierre.md>) |
 | 420 | Mercredi 11.5.1898 | 18980511 | [Simple key](#simple-keys) | Caesar +1 | [Mercredi 11.5.1898 - 18980511.md](<1877-1900 simple keys/Mercredi 11.5.1898 - 18980511.md>) |
 | 421 | Jeudi 12.5.1898 | 18980512 | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e (reading partly uncertain) | [Jeudi 12.5.1898 - 18980512.md](<1898 FFCC family/Jeudi 12.5.1898 - 18980512.md>) |
 | 422 | Samedi 2.7.1898 | 18980702-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) (reading partly uncertain) | [Samedi 2.7.1898 - 18980702-2.md](<1898-1899 2 family/Samedi 2.7.1898 - 18980702-2.md>) |
 | 423 | Samedi 3.9.1898 | 18980903-FFCC | [FFCC](#ffcc-family) | Caesar +5 on the 25-letter alphabet without W: A-Z -> f g h i j k l m n o p q r s t u v x y z a b c d e | [Samedi 3.9.1898 - 18980903-FFCC.md](<1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md>) |
 | 424 | Samedi 17.9.1898 | 18980917 | [2 (1898)](#2-family-1898-1899) | A=5 B=6 C=7 ... Z=30 (alphabet position + 4; the heading 5. is the number for A) (reading partly uncertain) | [Samedi 17.9.1898 - 18980917.md](<1898-1899 2 family/Samedi 17.9.1898 - 18980917.md>) |
-| 425 | Jeudi 29.9.1898 | 18980929-F | 🚩 [No cipher (flagged)](#no-cipher-flagged-for-review) | ⚠ No key: abbreviations only, no cipher (flagged for review). Vs = vous, avz = avez, calm. = calmé, inq. = inquiétude, mort. = mortelle, exct = exact, rdzvs = rendez-vous (reading partly uncertain) | [Jeudi 29.9.1898 - 18980929-F.md](<to be reported/1898 no cipher (flagged)/Jeudi 29.9.1898 - 18980929-F.md>) |
+| 425 | Jeudi 29.9.1898 | 18980929-F | [No cipher (flagged)](#no-cipher-flagged-for-review) | ⚠ No key: abbreviations only, no cipher (flagged for review). Vs = vous, avz = avez, calm. = calmé, inq. = inquiétude, mort. = mortelle, exct = exact, rdzvs = rendez-vous (reading partly uncertain) | [Jeudi 29.9.1898 - 18980929-F.md](<1898 no cipher (flagged)/Jeudi 29.9.1898 - 18980929-F.md>) |
 | 426 | Dimanche 16.10.1898 | 18981016-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Dimanche 16.10.1898 - 18981016-2.md](<1898-1899 2 family/Dimanche 16.10.1898 - 18981016-2.md>) |
 | 427 | Samedi 22.10.1898 | 18981022-2 | [2 (1898)](#2-family-1898-1899) | A=2 B=3 C=4 ... Z=27 (alphabet position + 1) | [Samedi 22.10.1898 - 18981022-2.md](<1898-1899 2 family/Samedi 22.10.1898 - 18981022-2.md>) |
 | 428 | Jeudi 23.2.1899 | 18990223 | [2 (1898)](#2-family-1898-1899) | A=3 B=4 C=5 ... Z=28 (alphabet position + 2; the heading 3. is the number for A) (reading partly uncertain) | [Jeudi 23.2.1899 - 18990223.md](<1898-1899 2 family/Jeudi 23.2.1899 - 18990223.md>) |
 | 429 | Mercredi 2.8.1899 | 18990802-SB26 | [Simple key](#simple-keys) | Caesar -1 (reading partly uncertain) | [Mercredi 2.8.1899 - 18990802-SB26.md](<1877-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md>) |
 | 430 | Samedi 14.10.1899 | 18991014-P | [Simple key](#simple-keys) | Caesar +5 (reading partly uncertain) | [Samedi 14.10.1899 - 18991014-P.md](<1877-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md>) |
-| 431 | Mardi 26.6.1900 | 19000625-2 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) | [Mardi 26.6.1900 - 19000625-2.md](<to be reported/1900 Carta family/Mardi 26.6.1900 - 19000625-2.md>) |
-| 432 | Dimanche 15.7.1900 | 19000715 | 🚩 [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) | [Dimanche 15.7.1900 - 19000715.md](<to be reported/1900 Carta family/Dimanche 15.7.1900 - 19000715.md>) |
+| 431 | Mardi 26.6.1900 | 19000625-2 | [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) | [Mardi 26.6.1900 - 19000625-2.md](<1900 Carta family/Mardi 26.6.1900 - 19000625-2.md>) |
+| 432 | Dimanche 15.7.1900 | 19000715 | [Carta](#carta-family-portuguese-1900) | C=1 N=2 I=4 M=5 U=6 A=7 O=8 E=9 R=10 S=13 D=15 T=17 H=21 L=23 (3 11 12 14 16 18 19 20 22 unattested = B F G J P Q V X Z) (reading partly uncertain) | [Dimanche 15.7.1900 - 19000715.md](<1900 Carta family/Dimanche 15.7.1900 - 19000715.md>) |
 | 433 | Mardi 2.10.1900 | 19001002-ABM | [Simple key](#simple-keys) | Word reversal: each enciphered word written backwards; the compound street name N.-D.-de-Lorette reversed as one word (reading partly uncertain) | [Mardi 2.10.1900 - 19001002-ABM.md](<1877-1900 simple keys/Mardi 2.10.1900 - 19001002-ABM.md>) |

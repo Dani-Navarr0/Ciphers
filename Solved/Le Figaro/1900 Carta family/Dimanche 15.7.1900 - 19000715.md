@@ -1,7 +1,5 @@
 # Dimanche 15.7.1900 — 19000715
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![19000715](images/19000715.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1900/19000715.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

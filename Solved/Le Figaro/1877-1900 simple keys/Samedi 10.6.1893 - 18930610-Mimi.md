@@ -1,7 +1,5 @@
 # Samedi 10.6.1893 — 18930610-Mimi
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18930610-Mimi](images/18930610-Mimi.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1893/18930610-Mimi.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

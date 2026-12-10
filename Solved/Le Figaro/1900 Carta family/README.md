@@ -1,8 +1,8 @@
-# Le Figaro — Carta family (Portuguese, 1900), to be reported
+# Le Figaro — Carta family (Portuguese, 1900)
 
-2 solved ads, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
+2 solved ads. Part of [Solved/Le Figaro](<../README.md>), which also has the one-line list of every solution.
 
-🚩 Not reported yet. Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
+Two unsigned ads of 26 June and 15 July 1900 written in Portuguese by someone in Paris: 'Nada encontrei. Estou immensamente triste.' and 'Leia carta amanhã no Matin' (read [my] letter tomorrow in Le Matin, the Paris daily that also carried personal ads). The site took the first number of the first ad ('2,') as a heading; it is the N of NADA. Each letter is a number from a fixed table (1-23 = the 23-letter Portuguese alphabet of 1900, A B C D E F G H I J L M N O P Q R S T U V X Z, in an arbitrary order); commas join the letters of a word and spaces separate words (the printer's full stops fall inside words and are not breaks). The CCT annealer converges to this one key in 8/8 Portuguese passes and the Spanish, Italian and English runs reach the same key up to one or two rare symbols; 'immensamente' is the pre-1911 spelling.
 
 | Plain | A | C | D | E | H | I | L | M | N | O | R | S | T | U |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

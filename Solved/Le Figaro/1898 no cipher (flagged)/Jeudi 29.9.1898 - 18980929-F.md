@@ -1,7 +1,5 @@
 # Jeudi 29.9.1898 — 18980929-F
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18980929-F](images/18980929-F.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1898/18980929-F.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

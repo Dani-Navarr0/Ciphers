@@ -1,8 +1,8 @@
-# Le Figaro — AIM family, to be reported
+# Le Figaro — AIM family
 
-1 solved ad, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
+1 solved ad. Part of [Solved/Le Figaro](<../README.md>), which also has the one-line list of every solution.
 
-🚩 Not reported yet. Lover signing R. Y. to A. I. M. (1881-1882): chosen words replaced by page and entry numbers in Napoléon Landais' Petit dictionnaire des dictionnaires français illustré (1860); the other words are in clear. Didier Müller's system 8201 (AIM); this ad has no identifier in his database.
+Lover signing R. Y. to A. I. M. (1881-1882): chosen words replaced by page and entry numbers in Napoléon Landais' Petit dictionnaire des dictionnaires français illustré (1860); the other words are in clear. Didier Müller's system 8201 (AIM); this ad has no identifier in his database.
 
 | Code | Page | Column | Entry | Word |
 |---|---|---|---|---|

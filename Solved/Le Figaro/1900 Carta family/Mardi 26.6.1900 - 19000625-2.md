@@ -1,7 +1,5 @@
 # Mardi 26.6.1900 — 19000625-2
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![19000625-2](images/19000625-2.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1900/19000625-2.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

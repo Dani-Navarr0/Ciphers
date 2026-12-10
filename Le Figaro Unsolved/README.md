@@ -1,6 +1,6 @@
 # Le Figaro — Unsolved cipher ads
 
-Personal-column cipher ads from *Le Figaro* that are marked as **not yet decrypted** on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) (763 ads). 426 ads solved between 06/12/2026 and 08/12/2026 were moved to [Solved/Le Figaro](<../Solved/Le Figaro/README.md>). 7 more solved since 07/12/2026 are in [Solved/Le Figaro/to be reported](<../Solved/Le Figaro/to be reported/README.md>).
+Personal-column cipher ads from *Le Figaro* that are marked as **not yet decrypted** on [apprendre-en-ligne.net](https://apprendre-en-ligne.net/crypto/Figaro/annonces.php) (763 ads). 433 ads solved between 06/12/2026 and 09/12/2026 were moved to [Solved/Le Figaro](<../Solved/Le Figaro/README.md>).
 
 Each file is named `<Day date> - <reference>.md` and holds the original image plus a text transcription. The transcription was made by hand from the scans. `[?]` marks a character that could not be read with confidence; always check against the image.
 

@@ -1,8 +1,8 @@
-# Le Figaro — No cipher, flagged for review, to be reported
+# Le Figaro — No cipher, flagged for review
 
-1 solved ad, not reported to apprendre-en-ligne.net yet. Part of [to be reported](<../README.md>); the families and keys of all solved ads are in [Solved/Le Figaro](<../../README.md>).
+1 solved ad. Part of [Solved/Le Figaro](<../README.md>), which also has the one-line list of every solution.
 
-🚩 Not reported yet. ⚠ **Flagged for Daniel's decision before reporting.** This ad is not enciphered: its words are cut to their consonants or first letters, telegram style (*Vs* = vous, *avz* = avez, *rdzvs* = rendez-vous), and the reading is an expansion of abbreviations with three uncertain tokens, not a decryption. Didier Müller's database does count such readings as decrypted; whether to report it is a judgement call.
+⚠ **No cipher.** This ad is not enciphered: its words are cut to their consonants or first letters, telegram style (*Vs* = vous, *avz* = avez, *rdzvs* = rendez-vous), and the reading is an expansion of abbreviations with three uncertain tokens, not a decryption. Didier Müller's database does count such readings as decrypted, so it is reported with the others.
 
 **18980929-F — abbreviations, no cipher**
 

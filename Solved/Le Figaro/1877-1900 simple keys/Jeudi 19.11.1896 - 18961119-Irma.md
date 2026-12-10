@@ -1,7 +1,5 @@
 # Jeudi 19.11.1896 — 18961119-Irma
 
-> **🚩 To be reported** — solved 08/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18961119-Irma](images/18961119-Irma.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1896/18961119-Irma.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

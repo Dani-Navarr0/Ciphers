@@ -1,7 +1,5 @@
 # Vendredi 18.9.1896 — 18960918-23
 
-> **🚩 To be reported** — solved 09/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18960918-23](images/18960918-23.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1896/18960918-23.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
