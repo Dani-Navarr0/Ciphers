@@ -155,10 +155,14 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
 | Tue 20 Oct 1896 | 6 | A. V. 14. Avez lettre bureau indiqué. G. M. |
 | Thu 22 Oct 1896 | 6 | A: V: 14. Avez lettre bureau indiqué. G. M. |
 | Fri 23 Oct 1896 | 6 | A. V. 14. Suis aller il n'y a rien bien. A. V. |
+| Sat 24 Oct 1896 | 5 | A V. 14. — Allez bureau aujourd'hui samedi. Trouverez lettre et explication. G. M. |
 
 - G. M. repeats one message three times, and A. V. answers on 23 Oct that there was nothing at the post office.
-- Not yet dated: "Allez bureau aujourd'hui samedi. Trouverez lettre et explication. G. M." must be in a Saturday issue,
-  24 or 31 Oct (Gallica's OCR did not find it), and "Avez-vous pas lu le Figaro samedi? …" comes after it.
+- The 24 Oct ad was found on the PDF of that issue (Gallica bpt6k2838091, masthead "Samedi 24 Octobre 1896", N° 298;
+  read on the page image, column 4); Gallica's search had missed it. The issue of Sat 31 Oct (bpt6k2838167, N° 305)
+  has one personal ad only, the solved 18961031-Jean: no A. V. 14 ad.
+- Not yet dated: "Avez-vous pas lu le Figaro samedi? Avez bureau indiqué lettres et explication. G. M." It refers back
+  to the Saturday ad, so it is in an issue of Sun 25 - Fri 30 Oct 1896 (not 31 Oct, read).
 - "A. V. 14" is most likely a reply box at the Figaro, not part of the V code: the same form is used elsewhere
   ("Écrire A. V. 14, au Figaro", 28 Jul 1878; "Prière env. adr. A. V. 14", 20 Apr 1883). Unrelated "A. V., 14"
   addresses also turn up (a cook's referee at 14 rue du Dragon in 1896, 1898, 1906, 1920), so the earlier idea that
@@ -167,5 +171,5 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
   both solved; "Cigale … Paul" and "A. 32", "A. R." in clear.
 - Hits for "A. V. 14" in other papers are addresses and lists, not this thread: La Dépêche (Besançon; a shop at
   Grande-Rue 14), Journal de Cette (an address), Annuaire de l'Armée ("Varet (A. V.), 14").
-- Next: read the Figaro personal column on Sat 24 and Sat 31 Oct 1896 by eye. Whether A. V. / G. M. are the V couple is
+- Next: read the Figaro personal column of 25-30 Oct 1896 for the last ad. Whether A. V. / G. M. are the V couple is
   still unproven: the code ads stop on 14-16 Oct and this thread starts on 18 Oct.
