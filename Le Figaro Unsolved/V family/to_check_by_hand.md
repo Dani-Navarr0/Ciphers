@@ -116,3 +116,17 @@ Template-matched "Correspondance personnelle" blocks (good matches for about 10 
 - November 1896 (8 issues, first half): no V-code, "A. V. 14" or G. M. ad found.
 - Müller's database, 1896-97 decrypted ads (503): no ad signed G. M. or headed A. V. The clear "A. V. 14" ads are
   not coded, so they are not in his database.
+
+## 10 Dec 2026: what this round settled and what still needs a person
+
+- **Doubtful words, item 6: done.** All 56 ads were compared letter by letter with the scans; every doubtful word is
+  printed as transcribed (printer's errors, not reading errors). Only 18960815-V needed a fix in the notes: the print
+  has *lhoay*, not *lioay*. 18960912-V *bign* = *bigu* (12 Sept). See [tests_2026-12-10.md](tests_2026-12-10.md).
+- **Automated access tried and blocked:** Gallica SRU full-text search (HTTP 403), HathiTrust full text (403),
+  RetroNews API (401, needs an account), dspace.ut.ee (connection refused). Europeana Newspapers and the Internet
+  Archive OCR were reachable but do not hold the 1896 Figaro personal columns.
+- **Still for a person:** Gallica full-text searches for *larzo, drizo, frapa, flebo*, "galda milo", "drivo drizo"
+  in the 1896 Paris press (Le Journal, Gil Blas, L'Écho de Paris, Le Gaulois, Le Matin); the Figaro personal columns
+  of late October-December 1896 (the clear *A. V. 14* / *G. M.* ads); Müller's unsolved ads of 1875-1895 for V
+  code words; and the codebooks named but not read: Sittler's book itself, Louis (1881), Nilac, Legrand's *Le Kript*,
+  Airenti (1873).

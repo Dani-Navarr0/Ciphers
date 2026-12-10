@@ -22,3 +22,17 @@ Scripts behind structure.md and lm_hypotheses.md. Run them from this folder with
 - `phr_logs/run_commands.txt` - the run commands and settings; `phr_logs/corpus_counts.txt` - corpus size and the
   formula counts quoted in lm_hypotheses.md; `phr_logs/c_vs_python_check.txt` - the C annealer's scores against
   the Python scorer; `phr_logs/phr_grid.txt`, `phr_grid_c.txt` - the command lists of the two run grids.
+
+Added 10 December 2026 (results in [../tests_2026-12-10.md](../tests_2026-12-10.md)); `decrypted.json` is fetched by
+`fetch_db.py` and not kept in the repo:
+
+- `second_word.py [--fix]` - the 2nd word of each ad 11 Aug - 17 Sept as a date; `--fix` reads 0912 *bign* as *bigu*.
+- `cooc_test.py "" "" [perms]` - slot gap of adjacent same-stem code words against shuffles, and a known-answer
+  benchmark (corpus ads coded with alphabetical / first-use / random 17-entry-page books). Set `PYTHONHASHSEED=0`.
+- `brunswik_test.py` (with `brunswik_pages.py`, the groups read from the scans) - Brunswik with an added constant or
+  digit moves against the anchors; `brunswik_digitwise.py` - every digit-wise D/E × digit order (480,000 transforms).
+- `alpha_check.py` - which guessed meanings an alphabetical book would exclude, given *drizo* = ÊTRE, *flebo* = RETOUR.
+- `vparse.py`, `q1_endings.py` - token parse and the test that the ending vowel belongs to each entry.
+- `firstuse.py v_ads.txt [perms]` - does a code word's slot follow its first appearance? (no, p = 0.73)
+- `p_dates.py` - the P date code (day 1 = 10 June 1896) with controls.
+
