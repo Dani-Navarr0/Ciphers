@@ -1,7 +1,7 @@
 # Le Figaro — P family (1896), unsolved
 
-26 personal ads, 10 June - 29 July 1896, headed *P* and signed *C.*: the 20 ads of Müller's database (24 June - 29 July;
-the file 18960707-Jean holds two P ads) and 6 more found on the Figaro page images (10-20 June; see [ads.md](ads.md)). They mix
+26 personal ads (and a probable 27th), 10 June - 29 July 1896, headed *P* and signed *C.*: the 20 ads of Müller's database (24 June - 29 July;
+the file 18960707-Jean holds two P ads) and 6 more found on the Figaro page images (10-20 June; a probable 7th on 28 June; see [ads.md](ads.md)). They mix
 heavily abbreviated clear French with code words from a private codebook. The structure is partly read; the meaning of
 the code words is not. It is the sister of the [V family](<../V family/README.md>) (August-October 1896), which has the
 same design. The ad files and scans stay in [Le Figaro Unsolved](<../README.md>).
@@ -56,6 +56,6 @@ and is right only about 12% of the time at P's size, so these stay hypotheses.
 ## What would unlock more
 
 The columns of 10-23 June and 30 July - 3 August 1896 have now been read (6 new P ads; on 31 July a clear ad headed
-and signed *V*, see the [V family](<../V family/ads.md>)). Still unread: the days between 24 June and 29 July without a
-known P ad, which may hold P ads the database missed. A phrase written once in clear and once in code would prove a
+and signed *V*, see the [V family](<../V family/ads.md>)). The days of 28 June - 26 July without a known P ad have also been read (one
+probable P ad, 28 June); 17, 18 and 23 July still need complete PDFs (see [ads.md](ads.md)). A phrase written once in clear and once in code would prove a
 meaning, as it did twice for V.

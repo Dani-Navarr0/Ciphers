@@ -41,6 +41,11 @@ and signed C., like the 20 ads above. Gallica ids: 10 Jun bpt6k283673j, 12 Jun 2
 | Tue 16 Jun 1896 | 6 | P Avar mon cœur garde souv. exq. d'ador. jour. En att. revan com. conv. am. in. cam C. | [image](images/18960616-P.png) |
 | Wed 17 Jun 1896 | 5 | P Achat qui me rend heur. suis et serai touj. av. t. et à t. de qque façon que voudras ibis C. | [image](images/18960617-P.png) |
 | Sat 20 Jun 1896 | 5 | P aval av. exq. gwendo approuve idée convers. casa av. m. tâche pass. caron guvo ibis av. corno C | [image](images/18960620-P.png) |
+| Sun 28 Jun 1896 | 5 | P. Pensée te quitte pas tendres amitiés. C. | [image](images/18960628-P.png) |
+
+The ad of 28 June is one line, so it is printed with an ordinary "P." (the Figaro gives a large initial only to ads of two
+lines or more); it has no code word. Its heading, its signature and "tendres amitiés" (as in "t'envoie plus tendres amit.",
+7 July) make it very probably a P ad (Gallica bpt6k283691g).
 
 Possibly related, not part of the series as far as can be told (P heading, but addressed to "C." and not signed C.; plain
 text): Sun 21 Jun 1896, page 5, "P C. Récomp. du sacrif. a été oubli, éloignement paroles cruelles; mais aujourd'h. je ne
@@ -48,3 +53,10 @@ puis que souvenir de Juin si différent, tant aimé. Dis si serment tenu depuis 
 
 Not the P series (other writers with initials): "P. 3." (11 Jun), "P D. 8." (12 Jun twice, 1 Aug), "P.V.7." (16 Jun; also
 "P V. 7." on 28 Oct), "P D. S." (20 Jun), "P. C. 130." (20 Jun). No P-series ad (P … C.) on 11, 13, 15, 18, 19, 22 and 23 Jun; 21 Jun has only the possibly related ad above.
+
+**Columns read on the page images (10 Dec 2026), 24 June - 29 July 1896, beyond the database ads:** 28, 29, 30 June;
+1, 3, 4, 5, 6, 11, 13, 15, 16, 22, 25, 26 July (each relevant ad read by two independent readers). The known P ads of
+30 June, 4, 22, 25 and 26 July read exactly as transcribed (26 July: *caton*, not *eaton*; 4 July: *evi[n/r]* unresolved).
+No P ad on 29 June or on 1, 3, 5, 6, 11, 13, 15, 16 July. **Not yet read:** 17, 18 and 23 July 1896 (the downloaded PDFs
+hold only pages 1-4 or page 1), and 2, 7-10, 12, 14, 19-21, 24, 27-29 July (read earlier only for V ads, or holding known P ads).
+
