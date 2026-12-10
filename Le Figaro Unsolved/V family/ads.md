@@ -60,3 +60,15 @@
 | 54 | Mercredi 14.10.1896 | 18961014-V | [Mercredi 14.10.1896 - 18961014-V.md](<../Mercredi 14.10.1896 - 18961014-V.md>) |
 | 55 | Jeudi 15.10.1896 | 18961015-A | [Jeudi 15.10.1896 - 18961015-A.md](<../Jeudi 15.10.1896 - 18961015-A.md>) |
 | 56 | Vendredi 16.10.1896 | 18961016-A | [Vendredi 16.10.1896 - 18961016-A.md](<../Vendredi 16.10.1896 - 18961016-A.md>) |
+
+## Clear ad with the same heading and signature (found 10 Dec 2026)
+
+Not in Müller's database (it has no code). Read on the page image of the Gallica PDF bpt6k283724h, page 6; two
+independent readings agree.
+
+| Date | Ad, as printed | Crop |
+|---|---|---|
+| Vendredi 31.7.1896 | V Merci exq. l. et souv. hier qui me f. t. de b. par am. p. t. fer. ef. p. suivre tes b. cons. V. | [scans/18960731-V.png](scans/18960731-V.png) |
+
+It is printed four days before the first coded V ad, and it uses the abbreviations *exq.* and *souv.* that the P series
+also uses ("souv. exq.", 16 June; "exq. surpr.", 14 July). That fits P and V being the same couple, but it does not prove it.

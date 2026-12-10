@@ -34,6 +34,8 @@
 
 The P series (24 June - 29 July 1896, signed *C.*) uses the same design: stem-and-consonant code words, the same date code (day 1 = Wednesday 10 June 1896) and shifted words (*sdagotk* = GROUCHY). Its stems are different, so it uses another codebook. The ad filed as 18960707-Jean belongs to the P series. Its analysis is in [P family](<../P family/README.md>) (10 Dec 2026: its opening words are weekdays, as in V).
 
+On **31 July 1896**, four days before the first coded V ad, the Figaro printed a clear ad headed and signed *V* ("Merci exq. l. et souv. hier …", see [ads.md](ads.md)); it has no code words.
+
 ## What would unlock the rest
 
 More text from the same couple: ads from 19 July - 3 August 1896 (day 1 of the date count is 19 July) or after 16 October 1896, or an ad that repeats a formula partly in clear. The code words that recur most are *galda milo larzo*, *drivo drixo mijo*, *mito frata*, *att … mivo* and *et flero nula*.

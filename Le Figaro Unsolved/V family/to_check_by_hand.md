@@ -92,6 +92,13 @@ page; continue down the column under "Petites Annonces" (index 6), then index 7.
   22, 23, 25, 26 Jul, which hold only the known P ads. The couple seems silent between the last P ad (29 Jul) and
   the first V ad (4 Aug), so the code cannot be set up from earlier V ads. The next useful material is after
   16 Oct 1896.
+- **Correction (10 Dec 2026):** the columns of 30 Jul - 3 Aug 1896 were read on the page images (not only the OCR).
+  **Fri 31 Jul 1896** (Gallica bpt6k283724h, page 6) has a clear ad headed by a large V and signed V.: "V Merci exq. l.
+  et souv. hier qui me f. t. de b. par am. p. t. fer. ef. p. suivre tes b. cons. V." (crop: [scans/18960731-V.png](scans/18960731-V.png);
+  two independent readings agree). So the V correspondent was not silent between 29 Jul and 4 Aug; this ad has no code
+  words. 30 Jul and 1-3 Aug have no V ad (3 Aug has no personal column). Not yet read on the images: 22, 23, 25, 26 Jul.
+  Also seen (16 Jun 1896, another writer, link unknown): "G si c'e. V. et pr m. vz sig. RGD; j'ai u. ennem. q. dep. 5
+  m. usu. v. init. Impo. ns ent. ss V. écri. 1 fs. Où ?" (someone has used "your initials" for 5 months).
 
 ## 9 Dec 2026: Le Figaro 17-31 October 1896 (PDFs bpt6k283802c ... bpt6k2838167, same folder)
 
