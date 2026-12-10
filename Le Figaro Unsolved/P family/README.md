@@ -1,11 +1,12 @@
 # Le Figaro — P family (1896), unsolved
 
-20 personal ads, 24 June - 29 July 1896, headed *P* and signed *C.* (the file 18960707-Jean holds two P ads). They mix
+26 personal ads, 10 June - 29 July 1896, headed *P* and signed *C.*: the 20 ads of Müller's database (24 June - 29 July;
+the file 18960707-Jean holds two P ads) and 6 more found on the Figaro page images (10-20 June; see [ads.md](ads.md)). They mix
 heavily abbreviated clear French with code words from a private codebook. The structure is partly read; the meaning of
 the code words is not. It is the sister of the [V family](<../V family/README.md>) (August-October 1896), which has the
 same design. The ad files and scans stay in [Le Figaro Unsolved](<../README.md>).
 
-- [ads.md](ads.md): the 20 ads, with links to their files.
+- [ads.md](ads.md): the 20 ads of the database, with links to their files, and the 6 ads of 10-20 June 1896 with crops.
 - [tests_2026-12-10.md](tests_2026-12-10.md) (10 Dec 2026): six independent tests, each claim checked by three skeptics;
   what holds, what was refuted, transcription checks, the best reading of each ad.
 - [tools/openers_check.py](tools/openers_check.py): the weekday test of the opening words.
@@ -17,15 +18,19 @@ same design. The ad files and scans stay in [Le Figaro Unsolved](<../README.md>)
 **Dates (strong).** The *ba·o* words are dates with V's formula, day = 18 + 17 × vowel + consonant (b 0 … z 16),
 counted from day 1 = **Wednesday 10 June 1896**: *bado* 29 June, *bajo* 2 July, *balo* 4 July, *bamo* 5 July,
 *baro* 8 July. All six fall between one day before and four days after publication, two on the publication day.
-Day 1 was fitted on the same six words.
+Day 1 was fitted on the same six words, and it is the date of the first P ad found since (10 June 1896, page 4): the
+count starts on the day the series began.
 
 **Weekdays (strong, new).** The opening words, put in alphabetical order (*Abat < Achat < Agar < Amas < Aval < Avant
 < Avar*), are the weekdays **Tuesday to Monday**, the order of V's *Abo … Ako*. Each names the day the ad was
 written; the ad was printed that day or the next. This fits 11 of the 12 ads that open with one of these words. The
 exception, 18960708-P (*Avant*, printed on a Wednesday), may be the clear word *avant*. A random assignment of the
-seven words to the seven days fits as well in 0.08% of cases. Caveats: the idea came after looking at the dates, and
-a free search over all orders reaches 11 of 12 with p ≈ 0.02; *Avar* = Monday rests on its single ad. `python -I
-tools/openers_check.py`
+seven words to the seven days fits as well in 0.08% of cases. The idea came after looking at the dates (a free search
+over all orders reaches 11 of 12 with p ≈ 0.02), so it was then **tested on ads read afterwards**: the four June ads
+that open with a weekday word all fit (*Aval* printed Sun 14 and Sat 20 June, *Avar* Tue 16 June, *Achat* Wed 17
+June; lags 1, 0, 1, 0). A random weekday word would fit all four with probability (2/7)^4 = 0.7%. Remaining caveats:
+*Agar/Amas* and *Aval/Avant* are told apart only by the alphabetical order, and the lag window comes from V. In one ad
+the word reads oddly as a day ("*Achat* qui me rend heur[eux]", 17 June). `python -I tools/openers_check.py`
 
 **Words hidden with a letter shift (certain).** *sdagotk* + 14 = GROUCHY (24 June, 9 July); *ymdcquemf* + 14 =
 MARQ(U)ISAT (8 July); *oazctqdu* + 14 = CONQ(U)ERI (7 July); *ajpdgzpnz* + 5 = FOUIL(L)EUSE (19 July). In the three
@@ -50,6 +55,7 @@ and is right only about 12% of the time at P's size, so these stay hypotheses.
 
 ## What would unlock more
 
-The Figaro personal columns of **10-23 June 1896** (from day 1 of the date code to the first P ad) and of **30 July -
-3 August 1896** (between P and V), read on the page images. Any new ad opening with one of the weekday words tests the
-weekday reading; any phrase written once in clear and once in code would prove a meaning, as it did twice for V.
+The columns of 10-23 June and 30 July - 3 August 1896 have now been read (6 new P ads; on 31 July a clear ad headed
+and signed *V*, see the [V family](<../V family/ads.md>)). Still unread: the days between 24 June and 29 July without a
+known P ad, which may hold P ads the database missed. A phrase written once in clear and once in code would prove a
+meaning, as it did twice for V.

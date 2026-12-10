@@ -25,3 +25,26 @@
 | 18 | Dimanche 26.7.1896 | 18960726-P | [Dimanche 26.7.1896 - 18960726-P](<../Dimanche 26.7.1896 - 18960726-P.md>) |
 | 19 | Mardi 28.7.1896 | 18960728-P | [Mardi 28.7.1896 - 18960728-P](<../Mardi 28.7.1896 - 18960728-P.md>) |
 | 20 | Mercredi 29.7.1896 | 18960729-P | [Mercredi 29.7.1896 - 18960729-P](<../Mercredi 29.7.1896 - 18960729-P.md>) |
+
+## Ads found on the Figaro page images, not in Müller's database (10 Dec 2026)
+
+Read on the page images of the Gallica PDFs (the issue's masthead date checked each time) and transcribed twice, by two
+independent readers who agree letter for letter; checked again on the crops below. All are headed by a large initial P
+and signed C., like the 20 ads above. Gallica ids: 10 Jun bpt6k283673j, 12 Jun 2836759, 14 Jun 2836772, 16 Jun 283679t,
+17 Jun 283680r, 20 Jun 283683w (page index = PDF page, counting the two Gallica cover pages).
+
+| Printed | Page | Ad, as printed | Crop |
+|---|---|---|---|
+| Wed 10 Jun 1896 | 4 | P Après si pénibles journ. att. et esp. un peu reste tendrem. tien avec mille b. C. | [image](images/18960610-P.png) |
+| Fri 12 Jun 1896 | 5 | P Tendres pens. et souh. de m. cœur t'acc. carne att. caton avec imp. ibis surt. cam C. | [image](images/18960612-P.png) |
+| Sun 14 Jun 1896 | 5 | P Aval merci du bien que me fais irai chercher civil boule plus souv. post. t'ad. C | [image](images/18960614-P.png) |
+| Tue 16 Jun 1896 | 6 | P Avar mon cœur garde souv. exq. d'ador. jour. En att. revan com. conv. am. in. cam C. | [image](images/18960616-P.png) |
+| Wed 17 Jun 1896 | 5 | P Achat qui me rend heur. suis et serai touj. av. t. et à t. de qque façon que voudras ibis C. | [image](images/18960617-P.png) |
+| Sat 20 Jun 1896 | 5 | P aval av. exq. gwendo approuve idée convers. casa av. m. tâche pass. caron guvo ibis av. corno C | [image](images/18960620-P.png) |
+
+Possibly related, not part of the series as far as can be told (P heading, but addressed to "C." and not signed C.; plain
+text): Sun 21 Jun 1896, page 5, "P C. Récomp. du sacrif. a été oubli, éloignement paroles cruelles; mais aujourd'h. je ne
+puis que souvenir de Juin si différent, tant aimé. Dis si serment tenu depuis Mars et quel esp." ([image](images/18960621-PC.png)).
+
+Not the P series (other writers with initials): "P. 3." (11 Jun), "P D. 8." (12 Jun twice, 1 Aug), "P.V.7." (16 Jun; also
+"P V. 7." on 28 Oct), "P D. S." (20 Jun), "P. C. 130." (20 Jun). No P-series ad (P … C.) on 11, 13, 15, 18, 19, 22 and 23 Jun; 21 Jun has only the possibly related ad above.
