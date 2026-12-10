@@ -165,5 +165,7 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
   "14" is a street number in the rue du Dragon is dropped as a coincidence.
 - Neighbours of these ads are other writers: 18961018-70-71 (reversed words) and 18961022-Jaj (digits for vowels),
   both solved; "Cigale … Paul" and "A. 32", "A. R." in clear.
+- Hits for "A. V. 14" in other papers are addresses and lists, not this thread: La Dépêche (Besançon; a shop at
+  Grande-Rue 14), Journal de Cette (an address), Annuaire de l'Armée ("Varet (A. V.), 14").
 - Next: read the Figaro personal column on Sat 24 and Sat 31 Oct 1896 by eye. Whether A. V. / G. M. are the V couple is
   still unproven: the code ads stop on 14-16 Oct and this thread starts on 18 Oct.
