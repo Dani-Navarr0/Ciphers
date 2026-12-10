@@ -191,5 +191,10 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
   both solved; "Cigale … Paul" and "A. 32", "A. R." in clear.
 - Hits for "A. V. 14" in other papers are addresses and lists, not this thread: La Dépêche (Besançon; a shop at
   Grande-Rue 14), Journal de Cette (an address), Annuaire de l'Armée ("Varet (A. V.), 14").
-- Next: read the Figaro personal columns of November 1896 (second half) and December for more A V. / P V. ads. Whether A. V. / G. M. are the V couple is
+- **1-8 Nov 1896 read on the page images** (bpt6k283817m, 2838180, 283819c, 2838209, 283821p, 2838222, 283823f,
+  283824t; Sun 1 - Sun 8 Nov, mastheads checked): no A. V. 14 or G. M. ad and no V code word (text layer and images).
+  3 Nov (Tue) has no personal column: the theatre listings run straight into SPORTS. 7 Nov has one ad (Gaston).
+  Wording close to G. M.'s, other initials: "A. E. I. 37. A lettre adresse indiquée" (Wed 4 Nov). So the A. V. 14 /
+  G. M. thread runs 18-29 Oct 1896 only, as far as read.
+- Next: 9-30 Nov and December 1896, if more is wanted; the thread seems to have ended on 29 Oct. Whether A. V. / G. M. are the V couple is
   still unproven: the code ads stop on 14-16 Oct and this thread starts on 18 Oct.
