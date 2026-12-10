@@ -57,5 +57,5 @@ and is right only about 12% of the time at P's size, so these stay hypotheses.
 
 The columns of 10-23 June and 30 July - 3 August 1896 have now been read (6 new P ads; on 31 July a clear ad headed
 and signed *V*, see the [V family](<../V family/ads.md>)). The days of 28 June - 26 July without a known P ad have also been read (one
-probable P ad, 28 June); 17, 18 and 23 July still need complete PDFs (see [ads.md](ads.md)). A phrase written once in clear and once in code would prove a
+probable P ad, 28 June); 18 July is still unread (incomplete PDF; see [ads.md](ads.md)). A phrase written once in clear and once in code would prove a
 meaning, as it did twice for V.

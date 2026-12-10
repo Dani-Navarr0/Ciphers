@@ -57,6 +57,8 @@ Not the P series (other writers with initials): "P. 3." (11 Jun), "P D. 8." (12 
 **Columns read on the page images (10 Dec 2026), 24 June - 29 July 1896, beyond the database ads:** 28, 29, 30 June;
 1, 3, 4, 5, 6, 11, 13, 15, 16, 22, 25, 26 July (each relevant ad read by two independent readers). The known P ads of
 30 June, 4, 22, 25 and 26 July read exactly as transcribed (26 July: *caton*, not *eaton*; 4 July: *evi[n/r]* unresolved).
-No P ad on 29 June or on 1, 3, 5, 6, 11, 13, 15, 16 July. **Not yet read:** 17, 18 and 23 July 1896 (the downloaded PDFs
-hold only pages 1-4 or page 1), and 2, 7-10, 12, 14, 19-21, 24, 27-29 July (read earlier only for V ads, or holding known P ads).
+No P ad on 29 June or on 1, 3, 5, 6, 11, 13, 15, 16, 17 July. 23 July (complete PDF, page 5): only the known P ad, exactly
+as transcribed. **Not yet read:** 18 July 1896 (the PDF downloaded twice holds only newspaper pages 1-4; the personal
+column is normally on page 5 or 6), and 2, 7-10, 12, 14, 19-21, 24, 27-29 July (read earlier only for V ads, or holding
+known P ads).
 
