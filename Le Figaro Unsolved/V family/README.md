@@ -32,7 +32,7 @@
 
 ## Related
 
-The P series (24 June - 29 July 1896, signed *C.*) uses the same design: stem-and-consonant code words, the same date code (day 1 = Wednesday 10 June 1896) and shifted words (*sdagotk* = GROUCHY). Its stems are different, so it uses another codebook. The ad filed as 18960707-Jean belongs to the P series.
+The P series (24 June - 29 July 1896, signed *C.*) uses the same design: stem-and-consonant code words, the same date code (day 1 = Wednesday 10 June 1896) and shifted words (*sdagotk* = GROUCHY). Its stems are different, so it uses another codebook. The ad filed as 18960707-Jean belongs to the P series. Its analysis is in [P family](<../P family/README.md>) (10 Dec 2026: its opening words are weekdays, as in V).
 
 ## What would unlock the rest
 
