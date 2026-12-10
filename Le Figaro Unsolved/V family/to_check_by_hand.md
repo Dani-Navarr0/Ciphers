@@ -130,3 +130,17 @@ Template-matched "Correspondance personnelle" blocks (good matches for about 10 
   of late October-December 1896 (the clear *A. V. 14* / *G. M.* ads); Müller's unsolved ads of 1875-1895 for V
   code words; and the codebooks named but not read: Sittler's book itself, Louis (1881), Nilac, Legrand's *Le Kript*,
   Airenti (1873).
+
+## 10 Dec 2026: Gallica full-text search, run by hand
+
+The user searched Gallica (type of document: press) for *larzo, drizo, frapa, flebo* and *galda milo*, by proximity.
+
+- **Control:** the search finds the known ad 18960830-V in Le Figaro. Gallica's OCR reads *capro* where the print has
+  *cabro* (scan re-checked: *cabro*), and *flêbo* for *flebo*. So the OCR of the column is good enough to find V words,
+  but it misreads some letters: a missing phrase does not prove a missing ad.
+- **4 Aug - 16 Oct 1896, then 1890-1899:** the only periodical returned is Le Figaro, with the same result. Hits in other
+  titles were OCR noise, not V code: *L'Europe-artiste* (*Galda* is a performer's name, *Milo* is OCR for *Mlle*) and
+  the *Neue Mülhauser Zeitung* (*6\*\*flebo«xex*, German Fraktur OCR). *galda milo* is a poor search for this reason.
+- **Conclusion:** in the press Gallica indexes, no V-code ad was found outside Le Figaro in 1890-1899. Not checked: the
+  dates of every Le Figaro issue in the results (a V ad missing from Müller's database would show there), and papers
+  Gallica does not hold or whose OCR is too poor.
