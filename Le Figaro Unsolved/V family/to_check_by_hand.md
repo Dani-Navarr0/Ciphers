@@ -141,6 +141,8 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
 - **4 Aug - 16 Oct 1896, then 1890-1899:** the only periodical returned is Le Figaro, with the same result. Hits in other
   titles were OCR noise, not V code: *L'Europe-artiste* (*Galda* is a performer's name, *Milo* is OCR for *Mlle*) and
   the *Neue Mülhauser Zeitung* (*6\*\*flebo«xex*, German Fraktur OCR). *galda milo* is a poor search for this reason.
-- **Conclusion:** in the press Gallica indexes, no V-code ad was found outside Le Figaro in 1890-1899. Not checked: the
-  dates of every Le Figaro issue in the results (a V ad missing from Müller's database would show there), and papers
-  Gallica does not hold or whose OCR is too poor.
+- **Conclusion:** in the press Gallica indexes, no V-code ad was found outside Le Figaro in 1890-1899, and the Le Figaro
+  result is the same known issue (confirmed by the user), so no V ad missing from Müller's database turned up. One more
+  false hit, outside the press: *flebo* in Nourrisson, *Voltaire et le voltairianisme* (1896), in a Latin epigraph from
+  Horace, *Epodes* 6 ("inultus ut flebo puer", Latin for "I will weep"). Not covered: papers Gallica does not hold, and
+  ads whose OCR is too poor to match.
