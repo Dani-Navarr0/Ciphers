@@ -53,8 +53,8 @@ No content code word has a fixed meaning yet: only weekdays, dates and small num
 - guess: VENDREDI 14 AOÛT [galko] ET [flero=ta?] [duca] TOUT [larvo] [frada] [larjo] [diriko] [mico] [drivo=je?] [drixo] [mijo]
 
 ## 18960815-V (Samedi 15.8.1896)
-- read : SAMEDI 15 AOÛT [fleso] [desvo] [miro] SEUL [fraga] [mito] [frata] [gala] À [galbo] MÊME ROUGE(misprint lioay) [erdo]
-- guess: SAMEDI 15 AOÛT [fleso] [desvo] [miro] SEUL [fraga] [mito=mon?] [frata=amour?] [gala=baisers?] À [galbo] MÊME ROUGE(misprint lioay) [erdo]
+- read : SAMEDI 15 AOÛT [fleso] [desvo] [miro] SEUL [fraga] [mito] [frata] [gala] À [galbo] MÊME ROUGE(printed lhoay, h for i) [erdo]
+- guess: SAMEDI 15 AOÛT [fleso] [desvo] [miro] SEUL [fraga] [mito=mon?] [frata=amour?] [gala=baisers?] À [galbo] MÊME ROUGE(printed lhoay, h for i) [erdo]
 
 ## 18960816-V (Dimanche 16.8.1896)
 - read : DIMANCHE 16 AOÛT [drilo] [larvo] [hrada] [larso] [driso] AUSSI [cagro] [drido] [galbo] [mixo] [larzo] [drijo] [milo]
@@ -149,8 +149,8 @@ No content code word has a fixed meaning yet: only weekdays, dates and small num
 - guess: VENDREDI 11 SEPT. [larvo] [driko] [larjo] GONFLAN[T] [drico] 21 SEPT. 24 SEPT. [drijo] [cabro] [erbo] [fraza] [flero=ta?] [rufa] [drivo=je?] [drixo] [mijo] ET [frasa] [galda=baisers?] [desvo] [erdo]
 
 ## 18960912-V (Samedi 12.9.1896)
-- read : SAMEDI [bign] [bijo] [larpo] [nula] [larjo] [rufa] [larso] [dripo] [larko] [driko] [larfo] [flézo] [nuba] DÉSIRES TU [drido] PLUTÔT [drivo] [drizo] [mixo] [milo] [larzo]
-- guess: SAMEDI [bign] [bijo] [larpo=reçu?] [nula] [larjo] [rufa] [larso=ton?] [dripo] [larko] [driko] [larfo] [flézo] [nuba=amour?] DÉSIRES TU [drido] PLUTÔT [drivo=je?] [drizo] [mixo] [milo=toi?] [larzo=toujours?]
+- read : SAMEDI 12 SEPT. (printed bign = bigu, turned u) 13 SEPT.(?) (bijo = biju?) [larpo] [nula] [larjo] [rufa] [larso] [dripo] [larko] [driko] [larfo] [flézo] [nuba] DÉSIRES TU [drido] PLUTÔT [drivo] ÊTRE [mixo] [milo] [larzo]
+- guess: SAMEDI 12 SEPT. 13 SEPT.(?) [larpo=reçu?] [nula] [larjo] [rufa] [larso=ton?] [dripo] [larko] [driko] [larfo] [flézo] [nuba=amour?] DÉSIRES TU [drido] PLUTÔT [drivo=je?] ÊTRE [mixo] [milo=toi?] [larzo=toujours?]
 
 ## 18960913-V (Dimanche 13.9.1896)
 - read : DIMANCHE [erbo] [fraza] [drico] [cego] 7(?) 17(?) [drito] [nuba] [larjo] [erdo] [esdo] [frata] [miso] [frava] AV[EC] [frapa]

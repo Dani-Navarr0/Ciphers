@@ -18,7 +18,7 @@ the file names in [ads.md](ads.md) (e.g. 0806 = 18960806-V). Ads are quoted as p
 
 Plain = cipher + 6: *yhliony* EN ROUTE (0806), *zyl zlcmyol wbuox* FER FRISEUR CHAUD and *xicanm* DOIGTS (0820),
 *hycay* NEIGE (0828), *muay* SAGE (0811), *lyjim* REPOS and *vihbyom* BONHEU(R) (1001), *zuvly* FABRE (0818),
-*pcyh* VIEN(S) (0830). With one misprinted letter: *utay* = A(Z→N)GE = ANGE (0822), *lioay* = ROUGE (0815).
+*pcyh* VIEN(S) (0830). With one misprinted letter: *utay* = A(Z→N)GE = ANGE (0822), *lhoay* (printed; h for i) = ROUGE (0815).
 
 ## 3. Code word ↔ clear word in the same context (found by a program, not by choice)
 
@@ -80,3 +80,17 @@ shows that the guess is the best fit, not that it is proven.
 
 So, of the guesses, only *frapa* = AMOUR is singled out by the corpus. The others are compatible with many words
 and must stay unproven.
+
+## 5. Added 10 December 2026 (see [tests_2026-12-10.md](tests_2026-12-10.md))
+
+- **18960912-V prints *bign*, a misprint of *bigu*** (u set upside down): *bigu* = day 56 = Saturday 12 Sept 1896,
+  the ad's own publication date, under its opening *Ago* (Saturday). It is the only one-letter change of *bign* that
+  gives a date word. `python -I tools/second_word.py --fix`
+- **The transcriptions match the print**: all 56 ads were compared with the scans letter by letter; the odd words are
+  printer's errors of 1896.
+- **Brunswik (1869) is excluded** with an added constant by the proven anchors alone ((7414 - 3574) + 16 is not a
+  multiple of 17), and under every digit-wise modification of its preface if *miro* = MON and *miso* = TON (0 of
+  480,000 transforms). `python -I tools/brunswik_digitwise.py`
+- **If the book is alphabetical**, *drizo* = ÊTRE at slot 17 excludes *drilo* = SOIS, *drijo* = SUIS and *drivo* =
+  VEUX. Adjacent same-stem code words have a mean slot gap of 3.02 against 4.99 by chance (p = 0.0005) and 5.84 for an
+  alphabetical book, so the book is more likely ordered by phrase or theme. `python -I tools/cooc_test.py "" "" 2000`

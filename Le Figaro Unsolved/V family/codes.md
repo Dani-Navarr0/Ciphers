@@ -78,6 +78,8 @@ Each code word is a stem + one consonant + a fixed ending. The consonants number
 | bovi | date: 9 oct. 1896 (day 83 from 19 July) | high | date code: the 2nd word of every ad 11 Aug - 17 Sept is its publication date |
 | boxi | date: 10 oct. 1896 (day 84 from 19 July) | high | date code: the 2nd word of every ad 11 Aug - 17 Sept is its publication date |
 | bozi | date: 11 oct. 1896 (day 85 from 19 July) | high | date code: the 2nd word of every ad 11 Aug - 17 Sept is its publication date |
+| bign (0912) | misprint of bigu = 12 sept. 1896 (u set upside down) | high | the only 1-letter change of bign that gives a date word; = publication date under 'Ago' (Saturday); scan checked 10 Dec 2026 |
+| bijo (0912) | probably biju = 13 sept. 1896 | low | consecutive-day pair after bigu; bajo (10 Aug) is also one letter away |
 | aco (body) | MERCREDI | medium | 0830 (Sun): 'VIEN(S) aco att nufa mivo' = viens mercredi |
 | afo (body) | VENDREDI | medium | 0826 (Wed): 'dribo afo frada' |
 | ago (body) | SAMEDI | medium | 1016-A (Fri): 'att ago mivo' = attends samedi ... |
