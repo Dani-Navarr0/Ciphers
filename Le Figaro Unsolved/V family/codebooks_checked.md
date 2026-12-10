@@ -51,6 +51,26 @@ transposed). That needs the whole 10,000-entry list transcribed. Two observation
   *mijo milo*). In an alphabetical dictionary neighbours are alphabetical neighbours, which rarely occur together
   in a sentence; in a private book ordered by theme or by phrase they would.
 
+### Brunswik re-tested (10 December 2026)
+
+Script [tools/brunswik_test.py](tools/brunswik_test.py) (groups read by eye, with the PDF page index) and
+[tools/brunswik_digitwise.py](tools/brunswik_digitwise.py). Details in [tests_2026-12-10.md](tests_2026-12-10.md).
+
+- **Groups read:** *être* 3574, *retour* 7414, *amour* 0562, *ange* 0594, *mon* 5626, *moi* 5615, *ton* 8274,
+  *toi* 8262, *toujours* 8296, *sage* 7564, *baiser* 0999, *vouloir* 8765, *soir* 7820, *matin* 5450, *cœur* 1841,
+  *lettre* 5177, *réponse* 7317, *attendre* 0860, *un* 8479, *est* 3532, *soit* 7821. PDF page index p holds groups
+  (p - 33) × 100 … +99 for 0200-8799.
+- **The modifications, as the preface (PDF page index 11, printed p. vi) defines them:** A, B, C move digits; D raises
+  or lowers one digit by 1-9; E changes two digits; F is a move plus D or E. The "+25" above is only E's worked
+  example, not a rule that adds a constant to every group.
+- **Results:** with an added constant and V's pages as blocks of 17, the proven anchors fail ((7414 - 3574) + 16 is
+  14 more than a multiple of 17). Under every digit-wise D/E combined with any digit order (480,000 transforms), MON
+  and TON never land 1 apart, so Brunswik is excluded if *miro* = MON and *miso* = TON; the ÊTRE/RETOUR test passes
+  only at chance (0.052 against 1/17). Read with a constant, the neighbours of the anchors are nonsense (*drilo* =
+  *étonnement* before ANGE and SAGE).
+- **Correction to the paragraph above:** Brunswik does have single groups for some verb forms (*est* 3532, *soit*
+  7821), so "one V word for a form of ÊTRE" does not by itself argue against Brunswik.
+
 ## Sittler, *Dictionnaire abréviatif chiffré*
 
 [PDF](DictAbrevChiffre.pdf): Daniel Tant's one-page description for ARCSI, with one sample page. The dictionary
