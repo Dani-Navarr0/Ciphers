@@ -146,3 +146,11 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
   false hit, outside the press: *flebo* in Nourrisson, *Voltaire et le voltairianisme* (1896), in a Latin epigraph from
   Horace, *Epodes* 6 ("inultus ut flebo puer", Latin for "I will weep"). Not covered: papers Gallica does not hold, and
   ads whose OCR is too poor to match.
+
+**Dates of the clear "A. V. 14" ads (Gallica search by the user, 10 Dec 2026).** Le Figaro issues matching
+"A. V. 14": **Sun 18, Tue 20, Thu 22 and Fri 23 October 1896** (18 and 22 Oct print the heading as "A: V: 14").
+Which of the four ads above is in which issue is not yet read. One ad says "Allez bureau aujourd'hui samedi", so it
+must be in a Saturday issue (17, 24 or 31 Oct), which Gallica did not return: there are at least five such ads, and
+OCR misses some. The neighbour of the 22 Oct hit is the solved 18961022-Jaj (digits for vowels), not this thread.
+Hits in other papers (La Dépêche of Besançon, Journal de Cette, Annuaire de l'Armée "Varet (A. V.), 14") are
+addresses and lists. Next: read the column on the four dated issues and on the Saturdays 17, 24 and 31 October.
