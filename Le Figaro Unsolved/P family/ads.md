@@ -59,6 +59,6 @@ Not the P series (other writers with initials): "P. 3." (11 Jun), "P D. 8." (12 
 30 June, 4, 22, 25 and 26 July read exactly as transcribed (26 July: *caton*, not *eaton*; 4 July: *evi[n/r]* unresolved).
 No P ad on 29 June or on 1, 3, 5, 6, 11, 13, 15, 16, 17 July. 23 July (complete PDF, page 5): only the known P ad, exactly
 as transcribed. **Not readable on Gallica:** 18 July 1896 (bpt6k2837111): Gallica's copy has only newspaper pages 1-4 (checked in the
-viewer and in three downloads, 10 Dec 2026), and the personal column is normally on page 5 or 6. **Not yet read:** and 2, 7-10, 12, 14, 19-21, 24, 27-29 July (read earlier only for V ads, or holding
+viewer and in three downloads, 10 Dec 2026), and the personal column is normally on page 5 or 6. **Not yet read on the images:** 2, 7-10, 12, 14, 19-21, 24, 27-29 July (read earlier only for V ads, or holding
 known P ads).
 
