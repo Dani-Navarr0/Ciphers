@@ -165,15 +165,22 @@ The user searched Gallica (type of document: press) for *larzo, drizo, frapa, fl
 - The 29 Oct ad was found on the PDF of that issue (bpt6k283814g, masthead "Jeudi 29 Octobre 1896", N° 303; page 6,
   column 1). The personal columns of all issues 25-31 Oct 1896 (bpt6k283810z, 283811b, 283812q, 2838133, 283814g,
   283815v, 2838167; N° 299-305, mastheads checked) were read on the page images: no other A V. 14 or G. M. ad.
-- In the large initial, "A V. 14" may be the heading letter A followed by "V. 14", like the drop-cap A of the V-code
-  ads 18961015-A and 18961016-A. Two more ads in clear, not in Müller's database, have the same form:
-  - Tue 27 Oct 1896 (page 6, column 1): "A nc.px. sup. n.v: s.tp. décour: écri: s.t.a.t.pls.q.js:" (heading A;
-    abbreviations not read).
+- **The large initial letters mean nothing.** Read on the page images of 17-31 Oct 1896, the Figaro sets the first
+  letter of every two-line ad as a large initial (C, D, J, M, 2 …) and of no one-line ad: "A: V: 14" is in ordinary type
+  on 18 and 22 Oct (one line), in a large A on 24 and 29 Oct (two lines). So "A V. 14" reads as the initials A. V. + 14,
+  not as a heading letter A, and the large A of 18961015-A / 18961016-A may be the same typesetting (as the skeptics of
+  10 Dec 2026 also found). An earlier version of this note (commit 040c53f) suggested that the A, P and V heading
+  letters link these ads to the V and P series; that lead is withdrawn.
+- Two ads in clear of the same weeks, not in Müller's database, kept for reference only:
+  - Tue 27 Oct 1896 (page 6, column 1): "A nc.px. sup. n.v: s.tp. décour: écri: s.t.a.t.pls.q.js:" (one line, signed
+    or headed A; abbreviations not read).
   - Wed 28 Oct 1896 (page 4): "P V. 7. Sant. p. brill. Si voul. sav. c. q. ne pour. jam. oublier, all. bur. p. r. d.
-    ch." (Santé pas brillante. Si voulez savoir ce que [vous] ne pourrez jamais oublier, allez bureau …). Heading
-    letter P + "V." + number, and "all[ez] bur[eau]" as in G. M.'s ads.
-  - Lead, not proven: the heading letters V (the V series), A (the A ads and A V. 14) and P (the P series of June-July
-    1896, and P V. 7) may all belong to the same correspondents.
+    ch." (Santé pas brillante. Si voulez savoir ce que [vous] ne pourrez jamais oublier, allez bureau …). Same form
+    as A. V. 14 (initials + number, "allez bureau"); no other link.
+  - Thu 22 Oct 1896: "Mi—V. me d. ad. auj. jeudi p.d.p. 5 h — touj. à t. de t. c." (a "V." is addressed; no link shown).
+- **17-23 Oct 1896 read on the page images** (bpt6k283802c, 283803r, 2838044, 283805h, 283806w, 2838078, 283808n;
+  N° 291-297, mastheads checked): the four A. V. 14 ads of 18, 20, 22 and 23 Oct are confirmed; 17, 19 and 21 Oct have
+  none. The thread starts on Sun 18 Oct 1896, two days after the last V-code ad (18961016-A).
 - Other ads in these columns are by other writers (Ch., R 74, Jean, N. d., 2030 205, A.M. 1272, NE, Gaston, A. S.,
   N.D., A.32, 4, Y. Z.).
 - "A. V. 14" is most likely a reply box at the Figaro, not part of the V code: the same form is used elsewhere
