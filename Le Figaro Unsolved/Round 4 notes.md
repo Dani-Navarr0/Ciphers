@@ -15,7 +15,7 @@ Pivot away from the V and P families to the other 680 unsolved ads. Saved becaus
 |---|---|---|---|---|
 | A | 33: families 5225, 444, 77, 90, plus 18790807 and 18861007 | 1879 and 1886 | 5 digits = 3-digit page + 2-digit entry (1886 drops the leading 0: 1026 = 01026) | pages 10-708, entries 0-42 |
 | B | 18: family 17 (Nov 1878 - Mar 1879, incl. untagged 18790221, 18790223, 18790227, 18790309, 18790517) and TANT (1880) | 1878-1880 | page.entry, several entries as 126.27.18 or 185.14..22 | pages 0-354, entries 1-39 |
-| C | 49 untagged ads (and 18940719-M) | Nov 1892 - Jan 1894 | page,entry with a comma | pages 1-391, entries 1-56 (a few to 80) |
+| C | 49 untagged ads (and 18940719-M); see [Book C family](<Book C family/README.md>) | Nov 1892 - Jan 1894 | page,entry with a comma | pages 1-391, entries 1-56 (a few to 80) |
 
 - **Book A is one book for four families.** 29 code groups recur across the families 5225, 444, 77 and 90, for example 01026 in all four and 13720, 02133 and 70119 in three. Frequent groups: 10:26 (10 times, "je 01026"), 137:20 ("mon 13720"), 701:19 ("la 70119").
 - **Book B and Book C are different books.** They share 2 exact groups where chance predicts 1.5, and 36 pages where chance predicts 37.
