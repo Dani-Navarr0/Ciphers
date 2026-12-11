@@ -36,6 +36,8 @@ Pivot away from the V and P families to the other 680 unsolved ads. Saved becaus
 ## Other leads not yet worked
 
 - 1893 MAY / M 4 / M 1 / R 1 ads (18930511-R … 18930515-R1) and 18881215, 18891002-BB: 4-digit groups, the Brunswik/Sittler format (Brunswik PDF in `V family/`; Müller's "Brunswik-300" = subtract 300).
+  - **Brunswik excluded (11 Dec 2026).** The whole Brunswik PDF was OCR'd (Windows built-in OCR; 8,588 of 10,000 groups, checked against the groups read by eye earlier: clôture 1826, consignation 2126, lundi 5294, mitoyen 5594, est 3532, être 3574, retour 7414). Every transform word = Brunswik[(g − k) mod 10000] for k = 0…9999, also with the 4 digits reversed or the two halves swapped, was scored by word frequency in Müller's decrypted ads. **Positive control:** 18790806-67 (Brunswik-300 family 12/23/34…, 1879; ciphertext *8897 406 8890, 6137 1646. 9025 400 6846 8562*) comes out at k = 300 as *venir vendredi nouveau cachette vivre pour toi*, Müller's plaintext. The low groups 406 and 400 are "je" forms, not words. For the 68 groups of the five 1893 R/M ads, and for the 40 groups of 18881215 + 18891002-BB, no k gives French: the best scores are as low as random keys and read as word salad. These ads use another book, or a key that is not a constant.
+  - They are linked: 7924 is in 18881215, 18930512-R and M 4; 7834 is in BB and MAY; 18881215 and BB both open with 2126.
 - MIG / B. M. A. (144 ads): runs of 1, 5, 9 and 3, a signal code, not a cipher.
 - B4 / M9 / SOL (70 ads): letter+digit tokens (g2, n8, M1) with religious vocabulary (Lux, Ancre, foi), probably a private table.
 - 1896 J à j ads: page + column a-d + entry; the same writer wrote "Use donc dictionnaire" in clear (18960728-Jaj).
