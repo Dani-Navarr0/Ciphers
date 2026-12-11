@@ -41,6 +41,10 @@ or out.
 - Larousse, *Nouveau dictionnaire de la langue française* (1883, "quatre dictionnaires en un seul", archive.org
   `nouveaudictionna00unse_0`, 1,138 pages): page 137 is CER-CHA, 701 SEC, 708 SER; the language part alone runs past
   page 750. Too long for Books A, B and C.
+- Bescherelle, *Nouveau dictionnaire classique de la langue française* (1864, archive.org `nouveaudictionna00bescuoft`,
+  about 1,100 pages): page 10 ACG, 28 AIG, 137 BRO, 354 DIS, 391 ÉGL, 701 MOE, 708 MON. Not Book A, B or C. (The
+  Book B candidate in the Round 4 notes is a different, shorter Bescherelle: *Dictionnaire classique et élémentaire*,
+  1844-45, 353 pages, still untested.)
 - Landais 1860 itself (582 pages; already excluded by the Round 4 notes).
 
 ## How to recognise the book
