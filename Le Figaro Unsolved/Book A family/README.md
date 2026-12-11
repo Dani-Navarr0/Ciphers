@@ -38,6 +38,9 @@ or out.
   Round 4 notes). Its page 137 is CRO-CRU (read on the Gallica page images, Round 4 notes), but Book A has *cœur* at 137:20, and its dictionary ends near page 700,
   while Book A still has *vie* at 701 and *vous* at 708.
 - Larousse, *Dictionnaire complet de la langue française* (1874, archive.org): about 1,170 pages, too long.
+- Larousse, *Nouveau dictionnaire de la langue française* (1883, "quatre dictionnaires en un seul", archive.org
+  `nouveaudictionna00unse_0`, 1,138 pages): page 137 is CER-CHA, 701 SEC, 708 SER; the language part alone runs past
+  page 750. Too long for Books A, B and C.
 - Landais 1860 itself (582 pages; already excluded by the Round 4 notes).
 
 ## How to recognise the book
