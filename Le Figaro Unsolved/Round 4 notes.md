@@ -41,3 +41,4 @@ Pivot away from the V and P families to the other 680 unsolved ads. Saved becaus
 - MIG / B. M. A. (144 ads): runs of 1, 5, 9 and 3, a signal code, not a cipher.
 - B4 / M9 / SOL (70 ads): letter+digit tokens (g2, n8, M1) with religious vocabulary (Lux, Ancre, foi), probably a private table.
 - 1896 J à j ads: page + column a-d + entry; the same writer wrote "Use donc dictionnaire" in clear (18960728-Jaj).
+  - 11 Dec 2026: Müller's 36 decrypted J à j ads (Jul 1896 - Jun 1897) are all letter ciphers, so the dictionary ads (18960625, 18960723, 18960903) are probably the partner's replies. 18960625 writes the column as *gh, gb, dh, db* (left/right × top/bottom), so a-d are most likely the four quarters of a two-column page, with at most 15 entries each. Pages run to 532. Landais 1860 is excluded: 321d5, used in both later ads, falls on its K page (Kératotomie-Kyste), and no group lands on love-letter vocabulary.
