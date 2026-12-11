@@ -1,0 +1,41 @@
+# Le Figaro round 4 — findings so far (11 Dec 2026)
+
+Pivot away from the V and P families to the other 680 unsolved ads. Saved because the session's credits are running low; nothing here is reported to Müller yet and no reading below is a verified solution.
+
+## Status of the work
+
+- A Claude Code workflow with 4 codebook-research agents and 15 cluster solvers was launched on the first computer. Only one solver (small-codes, Finding 2) had returned when this note was pushed. The workflow and its cache cannot be resumed from another computer: re-run the clusters listed under "Other leads" and the three books below.
+- The work files were in that computer's temporary folder and are not in the repo (round-3 rule: no tools in the repo). They are easy to rebuild: a JSON of all unsolved ads parsed from the ad files, one context file per book listing every code group with its neighbouring clear words, and a lookup tool that turns a scan's OCR into page → column → bold headwords and decodes page.entry groups.
+- Lookup tool check: on Landais 1860 (archive.org bub_gb_nST0CrtfIkEC) it decodes 5 of the 8 solved AIM groups correctly (vous, penser, plaire, toujours, chagrin). Column and entry detection on OCR is imperfect, so a candidate book should also be checked by eye on the page images.
+- CCT: clone it and build the C engines (`python -m pip install ziglang`, `python scripts/native_tools.py build`).
+
+## Finding 1: about 130 unsolved ads are dictionary codes (page + entry), in at least three books
+
+| Book | Ads | Years | Format | Size inferred |
+|---|---|---|---|---|
+| A | 33: families 5225, 444, 77, 90, plus 18790807 and 18861007 | 1879 and 1886 | 5 digits = 3-digit page + 2-digit entry (1886 drops the leading 0: 1026 = 01026) | pages 10-708, entries 0-42 |
+| B | 18: family 17 (Nov 1878 - Mar 1879, incl. untagged 18790221, 18790223, 18790227, 18790309, 18790517) and TANT (1880) | 1878-1880 | page.entry, several entries as 126.27.18 or 185.14..22 | pages 0-354, entries 1-39 |
+| C | 49 untagged ads (and 18940719-M) | Nov 1892 - Jan 1894 | page,entry with a comma | pages 1-391, entries 1-56 (a few to 80) |
+
+- **Book A is one book for four families.** 29 code groups recur across the families 5225, 444, 77 and 90, for example 01026 in all four and 13720, 02133 and 70119 in three. Frequent groups: 10:26 (10 times, "je 01026"), 137:20 ("mon 13720"), 701:19 ("la 70119").
+- **Book B and Book C are different books.** They share 2 exact groups where chance predicts 1.5, and 36 pages where chance predicts 37.
+- The 38 family (1881) uses 4-5 digit groups with entries up to 96, possibly another book.
+- **Ruled out:** Landais, *Petit dictionnaire des dictionnaires* (1860), the book that solved the AIM ad. Positive control: 5 of the 8 AIM groups decode correctly with the tool. On Book C it hits a common ad word for 12% of groups, and on Book B for 7%, which is noise.
+- **Candidates being tested when the session paused:**
+  - Larousse, *Nouveau dictionnaire de la langue française*, 3rd ed. 1856 (Gallica bpt6k6112540k, 714 printed pages) for Book A. The dictionary itself ends near page 700 and a Latin-phrases section runs to page 708, so the page range fits. Page 137 is CRO-CRU and page 496 REN, two columns of about 25-30 bold headwords. Not yet confirmed.
+  - Bescherelle, *Dictionnaire classique et élémentaire* (1844-45, Gallica bpt6k63573705, 353 printed pages) for Book B, whose highest page is 354. Not yet tested.
+- **How to test:** Gallica's page OCR is reachable at `https://gallica.bnf.fr/RequestDigitalElement?O=<ark>&E=ALTO&Deb=<view>`. Page images are at `https://gallica.bnf.fr/iiif/ark:/12148/<ark>/f<view>/full/1800,/0/native.jpg` and printed page numbers at `https://gallica.bnf.fr/services/Pagination?ark=<ark>`. The texteBrut and ContentSearch pages are blocked by Cloudflare. Archive.org OCR (`_djvu.xml`) works.
+- Müller's systems page lists another dictionary code: N.-C. Louis, *Le dictionnaire français chiffré* (1871 or 1881, sources disagree), 5-digit groups, used by the LS ads of 1880. It is a candidate for Book A if a scan can be found.
+
+## Finding 2: four small private codes characterised (small-codes solver; not yet adversarially verified)
+
+- **J. N. 22, I N 22 and W 2 are one correspondence (1881-1898).** The numbers form a closed list: 13 25 50 75 100 90 40 10. W 2 uses the same list divided by 10, plus 11 (p = 0.024 by chance). The order is preferred but not fixed, like stock closing phrases. 90 behaves as a noun for the addressee and 100 as a verb ("à sa 90 qu'il 100"). The later ads fall only on 31 Dec - 1 Jan and 7-9 July (vœux, a name-day). No token meaning is proven.
+- **516 (1888-89):** a fixed token frame ABC - variable - 600 - UL - MP, with MP always last (signature-like). Not a cipher.
+- **Psée 2 (= Pensée 2, 1888-89):** clear French plus tokens. "XaY" uses only the digits 1-7 (p = 5e-4), so X and Y are weekdays. "tlb + day" points to the publication day in 6 of 8 ads if 1 = Sunday. The e-series (ec, eb, ey, en, ep) are actions. No meaning is proven.
+
+## Other leads not yet worked
+
+- 1893 MAY / M 4 / M 1 / R 1 ads (18930511-R … 18930515-R1) and 18881215, 18891002-BB: 4-digit groups, the Brunswik/Sittler format (Brunswik PDF in `V family/`; Müller's "Brunswik-300" = subtract 300).
+- MIG / B. M. A. (144 ads): runs of 1, 5, 9 and 3, a signal code, not a cipher.
+- B4 / M9 / SOL (70 ads): letter+digit tokens (g2, n8, M1) with religious vocabulary (Lux, Ancre, foi), probably a private table.
+- 1896 J à j ads: page + column a-d + entry; the same writer wrote "Use donc dictionnaire" in clear (18960728-Jaj).
