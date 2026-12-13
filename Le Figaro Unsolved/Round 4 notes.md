@@ -137,3 +137,16 @@ Book C needs about 391 pages of French: 202 of its 586 groups are on pages above
 - *Nouveau dictionnaire de poche français-allemand et allemand-français*, 7th edition (Second Empire; Google Books PDF of 548 pages downloaded by the user, read from its OCR text layer). The French half is printed pages 1-255 (*Zèle*, *Zone* on p. 255), with *aimer* on p. 9 and *attendre* on p. 24. Too short. Excluded.
 - A. Molé, *Nouveau dictionnaire de poche français-allemand et allemand-français à l'usage des écoles* (Brunswick, Westermann, 1874; archive.org nouveaudictionna00mola). The French half is about 315 pages (scans 17-331), with *aimer* on p. 10 and *attendre* on p. 26. Too short. Excluded.
 - Both put *aimer* and *attendre* close to Book C's 10,51 and 28,11, so the bilingual pocket-dictionary hypothesis (Finding 7) still holds. What is needed is a French half of about 391 pages: a larger or later edition, or another pair of languages.
+
+## Finding 10: four more Book C candidates excluded (13 Dec 2026)
+
+Chosen by the user from archive.org. Screened with the archive.org OCR (_djvu.xml) and page-number files: where *aimer*, *attendre*, *partout / pensée* and the last Z words fall. Book C needs *aimer* ≈ p. 10, *attendre* ≈ p. 28, *partout / pensée* ≈ p. 270, and French up to ≈ p. 391.
+
+| Item | Book | aimer | attendre | partout / pensée | French part ends | Verdict |
+|---|---|---|---|---|---|---|
+| nouveaudictionn00molgoog | Molé, *Nouveau dictionnaire de poche français-allemand* (Westermann, 1894) | 11 | 27 | 219 / 222 | ≈ 316 | excluded |
+| schulundreisetas00cava | *Nouveau dictionnaire de poche français-allemand* (Leipzig, Holtze, 1868) | 10 | - | pensée 236, rendez-vous 277 | ≈ 338 | excluded |
+| dictionnaireinte00hami | Hamilton & Legros, *Dictionnaire international français-anglais* (Paris, Fouraut, 1883) | 37 | 68 | - | p. 408 is still in E | excluded (far too large) |
+| cihm_29352 | Larousse, *Dictionnaire complet illustré* (Montréal, Beauchemin, 1890) | ≈ 31 | - | - | beyond 630 | excluded (far too large) |
+
+nouveaudictionn68unkngoog (Holtze 1884, French-English) was already excluded in Finding 7. Note: the three French-German pocket dictionaries (1868, 1874, 1894) all put *aimer* at p. 10-11 and *attendre* at p. 26-27, like Book C. But their French halves (255-338 pages) are too short, and their *p* words come too early (*pensée* p. 222-236 against Book C's ≈ 271).
