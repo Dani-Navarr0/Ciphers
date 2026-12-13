@@ -129,3 +129,11 @@ Bescherelle, *Dictionnaire classique et élémentaire* (Gallica bpt6k63573705, P
 - The other groups read as noise under all three counts: *Agenouilloir, Tirailler, Total, Volte, Enclos, Hermine …*
 
 Excluded.
+
+## Finding 9: Book C is not one of two French-German pocket dictionaries (13 Dec 2026)
+
+Book C needs about 391 pages of French: 202 of its 586 groups are on pages above 255, and 98 above 315.
+
+- *Nouveau dictionnaire de poche français-allemand et allemand-français*, 7th edition (Second Empire; Google Books PDF of 548 pages downloaded by the user, read from its OCR text layer). The French half is printed pages 1-255 (*Zèle*, *Zone* on p. 255), with *aimer* on p. 9 and *attendre* on p. 24. Too short. Excluded.
+- A. Molé, *Nouveau dictionnaire de poche français-allemand et allemand-français à l'usage des écoles* (Brunswick, Westermann, 1874; archive.org nouveaudictionna00mola). The French half is about 315 pages (scans 17-331), with *aimer* on p. 10 and *attendre* on p. 26. Too short. Excluded.
+- Both put *aimer* and *attendre* close to Book C's 10,51 and 28,11, so the bilingual pocket-dictionary hypothesis (Finding 7) still holds. What is needed is a French half of about 391 pages: a larger or later edition, or another pair of languages.
