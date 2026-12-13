@@ -150,3 +150,19 @@ Chosen by the user from archive.org. Screened with the archive.org OCR (_djvu.xm
 | cihm_29352 | Larousse, *Dictionnaire complet illustré* (Montréal, Beauchemin, 1890) | ≈ 31 | - | - | beyond 630 | excluded (far too large) |
 
 nouveaudictionn68unkngoog (Holtze 1884, French-English) was already excluded in Finding 7. Note: the three French-German pocket dictionaries (1868, 1874, 1894) all put *aimer* at p. 10-11 and *attendre* at p. 26-27, like Book C. But their French halves (255-338 pages) are too short, and their *p* words come too early (*pensée* p. 222-236 against Book C's ≈ 271).
+
+## Finding 11: Zay 1869 is the closest Book C candidate so far, but not the same pagination (13 Dec 2026)
+
+Zay, *Nouveau dictionnaire français-allemand et allemand-français* (Paris, André-Guédon, 1869; archive.org nouveaudictionna00zayx, 828 scans; PDF downloaded by the user). Printed pages were read from the running heads (scan − 34, drifting to − 36; archive.org's own page labels are 2-4 pages off).
+
+| Word | Zay 1869 | Book C |
+|---|---|---|
+| aimer | p. 13 | 10,51 |
+| attendre | p. 33 | 28,11 |
+| partout / pensée | 276 / 281 | 271,16 falls between them (weak) |
+| rendez-vous | 325 | 316,32 (probable) |
+| end of the French part | 387 | 391 |
+| headwords per page | median 57 | entries up to 56 |
+
+- The density and the length fit Book C (much better than the Molé and Holtze pocket dictionaries). The page breaks do not: Zay p. 10 is *Affaire - Affligé* and p. 28 is *Argumentateur - Arquebuser*, so 10,51 and 28,11 cannot be *aimer* and *attendre*. The offset changes along the book (about −3 near A, −5 to −10 in P-R, +4 at the end).
+- **Lead:** another edition of Zay (1870s-1890s, possibly reset with about 3 fewer pages of front matter or A words and a few more pages in S-Z) could be Book C. Test it with the same screening: *aimer* on p. 10, *attendre* on p. 28, French part ending near p. 391.
