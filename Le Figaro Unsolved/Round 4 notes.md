@@ -23,7 +23,7 @@ Pivot away from the V and P families to the other 680 unsolved ads. Saved becaus
 - **Ruled out:** Landais, *Petit dictionnaire des dictionnaires* (1860), the book that solved the AIM ad. Positive control: 5 of the 8 AIM groups decode correctly with the tool. On Book C it hits a common ad word for 12% of groups, and on Book B for 7%, which is noise.
 - **Candidates being tested when the session paused:**
   - Larousse, *Nouveau dictionnaire de la langue française*, 3rd ed. 1856 (Gallica bpt6k6112540k, 714 printed pages) for Book A. The dictionary itself ends near page 700 and a Latin-phrases section runs to page 708, so the page range fits. Page 137 is CRO-CRU and page 496 REN, two columns of about 25-30 bold headwords. **Excluded on 11 Dec 2026:** Book A has *cœur* at 137:20 and *vie* at 701:19 (see [Book A family](<Book A family/README.md>): alphabetical fit against Landais, 12 context readings, page fingerprints for finding the book).
-  - Bescherelle, *Dictionnaire classique et élémentaire* (1844-45, Gallica bpt6k63573705, 353 printed pages) for Book B, whose highest page is 354. Not yet tested.
+  - Bescherelle, *Dictionnaire classique et élémentaire* (1844-45, Gallica bpt6k63573705, 353 printed pages) for Book B, whose highest page is 354. **Excluded on 13 Dec 2026** (see Finding 8).
 - **How to test:** Gallica's page OCR is reachable at `https://gallica.bnf.fr/RequestDigitalElement?O=<ark>&E=ALTO&Deb=<view>`. Page images are at `https://gallica.bnf.fr/iiif/ark:/12148/<ark>/f<view>/full/1800,/0/native.jpg` and printed page numbers at `https://gallica.bnf.fr/services/Pagination?ark=<ark>`. The texteBrut and ContentSearch pages are blocked by Cloudflare. Archive.org OCR (`_djvu.xml`) works.
 - Müller's systems page lists another dictionary code: N.-C. Louis, *Le dictionnaire français chiffré* (1871 or 1881, sources disagree), 5-digit groups, used by the LS ads of 1880. It is a candidate for Book A if a scan can be found.
 
@@ -97,7 +97,7 @@ Didier Müller's [systems page](https://apprendre-en-ligne.net/crypto/Figaro/cod
   - Control 2: a decrypted 1876 ad (18760802, 176 letters) enciphered with vowels as digits (some vowel pairs as one digit) and consonants as letters. It is recovered almost exactly, with spaces (−4.66) and without (−3.99).
   - **P/R digit ads of autumn 1876** (18761014-R, 18761104-P, 18761202-P5P5): digits are 107 of 265 symbols, about the share of vowels in French. With digits limited to vowels or vowel pairs and letters to consonants, the best keys score −5.70 with spaces and −4.54 without, against −4.66 and −3.99 for the control, and read as word salad. Negative.
 - **Keys of the repo's solved ads applied to every unsolved ad.** The earlier near-key sweep used only the tables on Müller's systems page. The 54 distinct key tables in this repo's solved ads were applied to all unsolved ads, forwards and mirrored, with the same word test. Only 3-letter coincidences came out (e.g. *psq tjs* = *pro ris*). Negative.
-- **Book B and Bescherelle 1844-45: not tested.** Gallica (bpt6k63573705) blocks this computer with Cloudflare, and archive.org has no copy of the *Dictionnaire classique et élémentaire* (only the *Nouveau dictionnaire classique* of 1864, already excluded). Note also that Book B uses ranges (*185.14..22*, *310.24..32*, *332.5..15*). They look more like page.line passages of a book than dictionary entries.
+- **Book B and Bescherelle 1844-45: not tested here** (tested later from a PDF the user downloaded, see Finding 8). Gallica (bpt6k63573705) blocks this computer with Cloudflare, and archive.org has no copy of the *Dictionnaire classique et élémentaire* (only the *Nouveau dictionnaire classique* of 1864, already excluded). Note also that Book B uses ranges (*185.14..22*, *310.24..32*, *332.5..15*). They look more like page.line passages of a book than dictionary entries.
 - AVRIL (17 ads): word initials, as the AVRIL family README says. Not decidable.
 
 ## Finding 6: plain-text ads and a stale entry (13 Dec 2026)
@@ -119,3 +119,13 @@ Didier Müller's [systems page](https://apprendre-en-ligne.net/crypto/Figaro/cod
   - Landais' other editions there are 618-1,414 scans.
   - New hypothesis: the French→foreign half of a **bilingual pocket dictionary**. Its density (two columns, about 50-60 headwords a page) fits Book C's entries up to 56. Tested: the *Nouveau dictionnaire de poche français-anglais* (Leipzig, Holtze, 1884, nouveaudictionn68unkngoog). Its French half runs from scan 17 to 329, about 312 pages, against 391 for Book C. Excluded. Other French-English or French-German pocket dictionaries (Bellows, Nugent, Mola 1874 …) are untested.
 - **Gallica** (needed for Bescherelle 1844 / Book B and for many French dictionaries) blocks this computer with Cloudflare. A browser or another network may get through.
+
+## Finding 8: Book B is not Bescherelle 1844-45 (13 Dec 2026)
+
+Bescherelle, *Dictionnaire classique et élémentaire* (Gallica bpt6k63573705, PDF of 382 pages downloaded by the user; printed page = PDF page − 16). Each page was cut into its two columns at the column rule, and both columns were read with the Windows OCR. Every Book B group was then decoded three ways: n-th headword of the page, n-th headword of the left or right column, and n-th text line.
+
+- The word list ends on printed page 332 (*Zone*, *Zoo*). Pages 333-354 are an appendix of irregular-verb conjugations. Book B uses pages 332-354 often (346.16, 346.23.24, 345.22..25, 354.6, 332.5..15), so its book has words on those pages.
+- The most frequent groups do not give words that fit their context. 185.14 (5 uses, always at the end of an ad) gives *Ineffaçable / Inepte / Indivisible* (by eye on the scan, left column 14th headword). 242.25 (5 uses, also at the end) gives *Picorer / Piège / Pigne*. 24.7 (3 uses) gives *Analogiquement / Anciennement*.
+- The other groups read as noise under all three counts: *Agenouilloir, Tirailler, Total, Volte, Enclos, Hermine …*
+
+Excluded.
