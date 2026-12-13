@@ -1,3 +1,5 @@
+18811007 - "Jeannette. — Rien depuis [le] 17. Malade ? [Je] t'aime toujours. Où écrire ? T. p. m." - reciprocal pairs A-D B-C E-L I-J O-Q U-V Y-Z (Müller's ARISTE), each word written backwards (probable reading, verification pending)
+18891023-PO - "Po. R[eçu] (?) tes let[tres]. Merci. Recevr[as] let[tre] sam[edi] post[e] rest[ante]. B." - Müller's POYA table: 0=T 1=C 3=I 4=L 5=E 7=P 8=R f=O m=S o=T q=V t=M z=A (probable reading, verification pending)
 18900709-Po - "Po. Tu rev[iens] (?) p[eu]t[-être] prem[ier] ao[ût] (?). Préfère te voir [à] Paris. B." - digits 0-8 = S U O I E A P T R, 9 = M (?), a = P, d = V, n = F (Müller's system Po) (probable reading, verification pending)
 18920908-43 - "43. Let[tre] reç[ue]. Nom : le Derling (?). Tit[re] du r[oman] (?) : Lettres." - Caesar -2 (cipher a = plain y) on the one enciphered word Fgtnkpi = DERLING (probable reading, meaning unclear)
 18960523-EARI - "E. A. R. I. Mai. Suis bien tris[te]. Touj[ours] à toi q[ue] (?) ma vie." - mixed-alphabet substitution: plain O-Z = b c d g h j k l m n o p, A=a B=e E=u I=r J=s M=w N=z (probable reading, verification pending)
