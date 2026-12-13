@@ -77,3 +77,13 @@ Didier Müller's [systems page](https://apprendre-en-ligne.net/crypto/Figaro/cod
 - **Solved (probable): 18760902-Jean**, the ad DIX answers on 7.9.1876. It uses DIX's key, except that cipher v stands for both S and D (DIX's reply complains *remplace 1er 5 1er v par autres parce que répètes*), s = G, 5 = Z, and the word breaks are misplaced: *Vous ai écrit [m]ercredi. Soldat a-t-il écri[t] ? Soignez-v[ous].* DIX answers *Pas vous inquiéter. Soldat écrivant paraît rien savoir.* Moved to to be reported.
 - 18780419-5 *iqvrs* = JOURS under the ARISTE pairs is a lone match; the rest of the ad is plain abbreviations, so it says nothing.
 - Whole-ad check (same tables, forwards or mirrored; at least 2 and 40% of an ad's unknown words of 3+ symbols must become words of the decrypted ads): nothing beyond the above. The only hits are two short-word coincidences (e.g. 18970502-13 *asp sis*, 18931116 *psq tjs*) and the partial U ad.
+
+**Third pass (13 Dec 2026), all negative:**
+
+- *Near-key check.* Every unsolved ad was decoded with every Müller table (forwards and mirrored) and the whole decoding scored with quadgrams, so that a table that is only partly right (as for Jean/DIX) still shows. Control: 18760902-Jean under the DIX table scores −4.18. No other ad comes within 0.6 (next best −4.80, noise).
+- *Re-segmentation.* Each ad's letters were joined and re-split into frequent words of the decrypted ads (dynamic programming), forwards and reversed, as for the 1876 M and R ads. Control: an M ad of 17.8.1876 re-splits into *ai un peu gagné hier reçu deux lettres reviendrai Paris*. No unsolved ad is a re-split text.
+- *P/R digit ads of autumn 1876* (18761014-R, 18761015-P = same text, 18761104-P, 18761202-P5P5): 176 symbols, 25 different. Not a simple substitution, as written or with each word mirrored (best −5.2; the solver succeeds on texts of this length). R's decrypted ads of the same months are re-split plain text, so these use another system.
+- *Tag 4, 18870726-4*: its decrypted siblings use Müller's *unique* table (18870108-4, French) and table *1* (18870328-4, English). Neither reads this ad; it is too short for the solver.
+- *SALAM 18780611*: clear abbreviations plus mirror writing (*Xuey* = YEUX), but *mei*, *reibe* do not resolve; not provable.
+- *Mm 18930918* (29 letters: a3 d1 e2 i3 j2 m4 o2 p2 r4 t3 u1 v2; no s, n, l, c) looks like a transposed short French message (e.g. *j'irai mardi* fits), but no transposition order was found.
+- *Ad 19, 18981031*: *tadpvavp* matches no French word pattern, so it is not a word-for-word substitution; no decrypted 19 ads to compare against.
