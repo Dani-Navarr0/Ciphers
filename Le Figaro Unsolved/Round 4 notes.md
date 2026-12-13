@@ -107,3 +107,15 @@ Didier Müller's [systems page](https://apprendre-en-ligne.net/crypto/Figaro/cod
 - **18920808-AC** (*Oublp, étéabs, envsouv, attrépprom15, revavbon*) is also plain text run together, but too ambiguous to report: *été abs[ent]* and *att[ends] rép[onse] prom[ise] 15* are likely; *Oubl p*, *env souv* (envoie souvenirs? envie souvent?) and *rev av bon* (reviens avec bonheur? revoir avant bon…?) have several readings.
 - **18921103-Marion / 18921216-Violette** (*Korqtivg quiwort Pôle Nord nkdiq*; *Tivg ce soir qwort au POLE NORD*) are one correspondence (shared *tivg* and *-wort*). The Pôle Nord was an ice rink in Paris that opened in 1892. With the *i* dropped, *Korqtvg* under Caesar −2 gives IMPORTE, but no other word reads with any shift, with *i* dropped or given any letter. This is a coincidence (about 3,600 tries).
 - **2 S key text:** 57 well-known French verses and proverbs (La Fontaine, Ronsard, Lamartine, Hugo, Corneille, songs) do not fit the constraints of Finding 5.
+
+## Finding 7: anchored readings and Book C sources (13 Dec 2026), all negative
+
+- **Stale entries:** every unsolved ad was matched against Müller's decrypted ads by date and tag. Apart from 18830702 (Finding 6), the matches are different ads of the same day (18790413a/b/c, 18890623a/b-MIG, 18860403-22 vs 18860403-JN22, etc.).
+- **R74, 18960305:** Müller decrypted 38 R74 ads of 1896, all abbreviations. The unsolved one reads *Charm[ante] M. Ne pense qu'à v[ou]s. Vendr[edi] 3 h[eures] Vict[…]* and then a run of initials (*m. b. m. t. q. i e. s. d. à. p. a. vs.*). Müller leaves such runs unread in the sibling ads (*m b b t*), so this one cannot be decided either.
+- **Nic / MM, May 1893 (6 ads):** plain abbreviations, except the numbers *1.576*, *1.883*, *46334*, apparently meeting places in the writers' private code (*a tu comp. chif. Y.*). Müller's readings of 18930512-Nic and 18930513-MM do not contain these numbers. Not readable without the code.
+- **GA, 1888-89 (5 ads):** private abbreviations (*rl2/rl3/rl4*, *tatts*, *vb mb*, *mmbb*), probably *reçu lettre n°*, *t'attends*, *vous baise / mille baisers*. No decrypted GA ad confirms them, so nothing is reported. The 1880 G. A. ad (Roman and Arabic numerals, about 25 symbols) is too short to solve.
+- **Book C sources:**
+  - archive.org has no monolingual French dictionary of 1850-1893 with 380-480 scans, apart from specialised ones (topography, argot, synonyms …).
+  - Landais' other editions there are 618-1,414 scans.
+  - New hypothesis: the French→foreign half of a **bilingual pocket dictionary**. Its density (two columns, about 50-60 headwords a page) fits Book C's entries up to 56. Tested: the *Nouveau dictionnaire de poche français-anglais* (Leipzig, Holtze, 1884, nouveaudictionn68unkngoog). Its French half runs from scan 17 to 329, about 312 pages, against 391 for Book C. Excluded. Other French-English or French-German pocket dictionaries (Bellows, Nugent, Mola 1874 …) are untested.
+- **Gallica** (needed for Bescherelle 1844 / Book B and for many French dictionaries) blocks this computer with Cloudflare. A browser or another network may get through.
