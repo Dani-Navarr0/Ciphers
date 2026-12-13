@@ -2,6 +2,7 @@
 18750923-5 - "S[erai] Pari[s] vendredi. Écri[s]. Sui[s] inquiet. Dune ?…? 28 (?). T'aime." - R=0 E=1 M=2 U=3 A=4 S=5 I=7 T=8 N=9 P=11 V=13 Q=17 C=20 D=24 (6, 28, 57 unresolved) (reading partly uncertain)
 18760206-bonjour - "Bonjour. Lundi fenêt[re]. Mardi lire (?) F. (?) Tu e[s] ma vi[e], je baise t. tê. (?) charm[...] (?)." - A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain)
 18760213-bonjour - "Bonjour. Écr[is] vite à p. ami. Baisers partout (?). Je t'a[ime] toujour[s] ?m38m?." - A E I O U B C D F = 1-9; R S T V = a b c d; P = e (?); other letters unchanged (reading partly uncertain)
+18760902-Jean - "Jean X. Z. Rempla[cez] acc[ent] aigu par f, grave par a. [Je] vous ai écrit [m]ercredi. [Le] soldat a-t-il écri[t] ? Soignez-v[ous]." - key of the reply ad 18760907-DIX (a=7 c=4 e=m i=q l=f n=c o=a r=6 t=n u=e v=z) with v = S and D, s = G, 5 = Z, word breaks misplaced (probable reading)
 18760915-2S - "2 S. Merci cher. Écr[is] Alençon, Hôtel du Grand Cerf, ou même adr[esse] si tu ne comp[rends] pas. Écrir[e] pour L. à t[oi] touj[ours] et part[out]. — P. A. B." - verse "L'absence est le plus grand des maux" under the 25-letter alphabet without W; repeated letters numbered (e, e2, e3 ...): l=A a=B b=C s=D e=E n=F c=G e2=H e3=I s2=J t=K l2=L e4=M p=N l3=O u=P s3=Q g=R r=S a2=T n2=U d=V d2=X e5=Y s4=Z
 18761006-2S - "2 S. A large comme b. Entendu v[e]n[dr]e[d]i (?) treize. 1000 b. — P. A. A." - verse "L'absence est le plus grand des maux" under the 25-letter alphabet without W; repeated letters numbered (e, e2, e3 ...): l=A a=B b=C s=D e=E n=F c=G e2=H e3=I s2=J t=K l2=L e4=M p=N l3=O u=P s3=Q g=R r=S a2=T n2=U d=V d2=X e5=Y s4=Z (reading partly uncertain)
 18761007-2S - "2 S. Quel bonh[eur]! Cinq encore. En rêve et env[oie] 1000 b[aisers] à t[oi] t[out]. — PAA." - verse "L'absence est le plus grand des maux" under the 25-letter alphabet without W; repeated letters numbered (e, e2, e3 ...): l=A a=B b=C s=D e=E n=F c=G e2=H e3=I s2=J t=K l2=L e4=M p=N l3=O u=P s3=Q g=R r=S a2=T n2=U d=V d2=X e5=Y s4=Z (reading partly uncertain)
@@ -122,9 +123,15 @@
 18810701-ANONYME - "Anonyme. — Ne pui[s] lut[t]er avec vou[s], pa[s] [de] réponses. Demande : n'écri[s] plu[s]. Mensonge toujour[s]. Adieu. — A. 30. 12. — Plusieurs lettres t'attendent à la poste." - A=r C=n D=t E=l G=v I=d J=x L=s M=p N=e O=i P=b R=h S=a T=g U=j V=k (reading partly uncertain)
 18810729-TELLY - "TELLY. — C'est mal, aviez promis d'écrire. Je t'adore. Écris, je t'en supplie, ou [je] te dis adieu. T'aime." - Alternate letters from both ends: plain = c1 c67 c2 c66 ... c34
 18810731-LB48 - "L. B. 48. St-Valery[-en-]Caux, rue du Havre, maison capitaine Rizher [Richer?]." - Atbash
+18810816-LC15 - "L. C. 15. — Samedi Paris. Deu[x] jours [à] Ragaz. M. b." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
 18810818 - "Rab. Confiance, aime toujours." - A E I O U = 1 2 3 4 5, M N R = 7 8 9, other letters in clear
+18810830-LC15 - "L. C. 15. — Ragaz (printed Rapaz) ? Trist[e], loin. T'ad[ore] p[lus] q[ue] jam[ais]. M LEND B (not read)." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
+18810918-LC15 - "L. C. 15. — Berne ; VOY IN TT M S (not read) en toi au c[œur] (?) J OI (?) ? Ai écrit. T'ad[ore]. M. b." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
+18810928-LC15 - "L. C. 15. — Genèv[e]. Rev[iens] (?) Par[is] samed[i] ? Merc[i] (?). T'ad[ore], t[oi] m[on] cœur. M. b." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
+18811007 - "Jeannette. — Rien depuis [le] 17. Malade ? [Je] t'aime toujours. Où écrire ? T. p. m." - reciprocal pairs A-D B-C E-L I-J O-Q U-V Y-Z (Müller's ARISTE), each word written backwards (probable reading)
 18811012 - "Berami. — Soyez bonne, chérie ; je [t']aime tant, jouissons." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
 18811016-J - "J. Où es-tu ? Très inq[uiet]. Pas compris. À toi toujours. — 33." - Atbash on the 25-letter alphabet without W
+18811018-LC15 - "L. C. 15. — Joi[e], bonheur enfin ! T'ad[ore]. EN BR JEUN MOCC (not read) ton frèr[e]. Tend[rement] (?). B." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
 18811107 - "Doux souvenir, tendres baisers, my own. — 74 (*SA*)" - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept)
 18811119-ZZ - "ZZ. — Ai lettre, merci, mais écris l[ettre] secrète ou [par] des a[m]is(?). T'adore, s'ennuie(?)... Je baise tes lèvres, ma chérie." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used) (reading partly uncertain)
 18820107 - "A. I. M. Merci de tout ce que v[ou]s avez fait p[ou]r moi. Vous aime de tout cœur, pense à v[ou]s avec bonheur, tâcherai de vous plaire toujours, souhaite pas de chagrin. R. Y." - Landais 1860 (archive.org bub_gb_nST0CrtfIkEC): page.n left column, pageAn right column, n = bold headword count
@@ -146,6 +153,7 @@
 18820613-7 - "7. — Want you so much, don't forget me. Back as soon [as] possible, cannot force return, mais [ne] retiendrai pas." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820615-7 - "7. — Si gent[ille] lett[re]. Rev[iens] dim[anche]. So sorry [you] should suffer [from] me being away. Quelque(?)… c'est moi. Femme chérie, mon amour." - substitution A-Z = 71346 2am5n d08cr bsetf pjhlg k (early variant, a few symbols differ)
 18820701-5 - "5. — Aime-moi un peu, je t'aime et désire tant te baiser." - A-Z = l k n f h j o p q e ? x u g i v y c d b s r ? ? t z (K, W, X not used)
+18820702-LC15 - "L. C. 15. — Aug[mente] (?) m[on] chagr[in] cruel. Injustic[e]. Jur[e] jamai[s] (?). Ador[e] toujour[s]." - second key: a=M b=F c=L d=C e=T g=P h=Q i=A k=Z l=H m=I n=E o=B p=N q=Y r=S s=O t=R u=G v=D w=J y=U z=V, 2=OI 3=OU 4=EU 5=AU 6=AI 7=ON 8=IN 9=EN; words run together (reading partly uncertain; solved by Anxo, @jgs)
 18820708-B - "B. Écris vite, ton silence me désole. T'adore." - L M N R S A E I O U = 1 2 3 4 5 6 7 8 9 0, other letters unchanged
 18820714-M - "Merci bonne lettre et billets. Je vais bien mais triste, triste de la séparation. Te baise mille fois." - 0-9 = L T I S A N E R U O, other letters unchanged
 18820718 - "Comment vas-tu, mon bon chéri ? Pense à celle qui t'aime. T'envoie son cœur dans ses baisers. Soigne-toi." - 0-9 = L T I S A N E R U O, other letters unchanged
@@ -369,6 +377,7 @@
 18890606-2F - "2 F. — V[eu]x(?) sup[plier] ven[ir] à V. mardi. Désir[e] cons[ulter](?)... direc[t](?)... import[ant](?)." - A-Z = 4 6 z 3 m y n l 8 h j 5 1 b 2 g i 0 7 v 9 k kk s x q (words kept) (reading partly uncertain)
 18891019-CHERY - "CHERY. Suis [à] Rome : désire nouvelles : écris, amie : pense à toi seule, femme adorée." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25
 18891022-JLX - "J. L. X. Merc[i] d[e] car[esses], mill[e] b[aisers] tend[res], malg[ré] vil[s] jal[oux]." - A E I O U = 1 2 3 4 5, other letters → the previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
+18891023-PO - "Po. R[eçu] (?) tes let[tres]. Merci. Recevr[as] let[tre] sam[edi] post[e] rest[ante]. B." - Müller's POYA table: 0=T 1=C 3=I 4=L 5=E 7=P 8=R f=O m=S o=T q=V t=M z=A (probable reading)
 18891101-VE3 - "V. E. 3. Serai huit, quatorze, vingt-deux, pas 15." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18891108-CHERY - "Chery. Ta(?) lettre : j[e suis] affolée, mais je ne peux t'aime[r] davantage ; me retrouveras ; t'idolâtr[e]. À(?) 258. Ne doute pas de moi, t'adore." - alphabet without W numbered from O: O=1 P=2 ... Z=11, A=12 B=13 ... N=25 (reading partly uncertain)
 18891108-Y7 - "Y7. — Supp[lie](?)... ven[ir]... P. ... T'y sav[oir](?)... B[o]i[s](?). T'ado[re]." - Caesar +11 on the 25-letter alphabet without W (A→L, B→M ... Z→K), B also written 3 (reading partly uncertain)
@@ -379,6 +388,7 @@
 18900203-LILI - "LILI. — Comme je voud[rais] être touj[ours] près de v[ous] ! Comme je... les(?) meilleur[s]... v[ous] m'aimer, v[ous] aime trop. J'appel[le] Lili touj[ours]. Été, seul bonh[eur]. Je t'ai[me]." - A E I O U N = 1 2 3 4 5 0, other letters → next letter (B=c, C=d ... Y=z) (reading partly uncertain)
 18900619-GEO - "Geo. I[l] y a un an ! 19 follement. Je t'atte[n]ds. Toute à toi." - Caesar +9 on the 25-letter alphabet without W (A→j, B→k ... F→o ... Z→i); decrypt = cipher − 9 (reading partly uncertain)
 18900701-VE3 - "V. E. 3 — Heur[eux] de bonne nouv[elle]. Esp[ère] v[ous] voir bientôt. Penserai [à] v[ous] [le] quatre — courage et confiance." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
+18900709-Po - "Po. Tu rev[iens] (?) p[eu]t[-être] prem[ier] ao[ût] (?). Préfère te voir [à] Paris. B." - digits 0-8 = S U O I E A P T R, 9 = M (?), a = P, d = V, n = F (Müller's system Po) (probable reading)
 18901004-MH - "M. H. — Let[t]re trop tard. Marᵉ Décᵃ [?]. Don[n]ez rendez-vous." - Caesar +1 on 25-letter alphabet without W
 18901007-AVRIL - "Avril. M[on] c[œur] e[st] à (?) v[ous] de p[rès] c[omme] d[e] l[oin]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
 18901018-222 - "222. — Moquez[-]v[ous], riez [de] moi, je pleure nuit et jour, espère au moins [que] v[ous] obtenez même sag...(?)." - A E I O U = 1 2 3 4 5, other letters → previous letter (B=a, C=b ... Z=y) (reading partly uncertain)
@@ -391,6 +401,7 @@
 18920721-VE3 - "V. E. 3. — J'écr[is] poste rest[ante] imposs[ible] fix[er] jour. Écriv[ez] nouvelles jusque vingt-huit." - Vigenère, key CEAD (shifts 2, 4, 0, 3) on the 25-letter alphabet without W
 18920730-H - "H. — Rien que toi occupe [ma] pensée, désir hâte te voir." - Caesar +1 on 25-letter alphabet without W
 18920804 - "H. Souffre. Rentre samedi trois heures. T'aime [à la] folie." - Caesar +1 on 25-letter alphabet without W
+18920908-43 - "43. Let[tre] reç[ue]. Nom : le Derling (?). Tit[re] du r[oman] (?) : Lettres." - Caesar -2 (cipher a = plain y) on the one enciphered word Fgtnkpi = DERLING (probable reading, meaning unclear)
 18930101-AVRIL - "Avril. M[on] c[œur] e[st] t[out] (?) à t[oi]." - number = alphabet position (A=1) of the first letter of each word (reading partly uncertain)
 18930610-Mimi - "Mimi. Te prép[are] l[on]g[ue] let[tre] p[our] mard[i]. À pl[us] (?) lev[…] (?). T'ad[ore] j[ou]r e[t] nuit." - Caesar −9 on the 26-letter alphabet (plain = cipher + 9) (reading partly uncertain)
 18930805-DOS - "DOS. Imp[ossible] al[ler] [à] B. Vais [à] Royat, Vichy, 1 m[ois]. Reg." - Caesar −2 on the 25-letter alphabet without W (cipher = plain − 2: R→p, V→t, Y→v); decrypt = cipher + 2
@@ -408,6 +419,7 @@
 18940920-25 - "25. Espère dîner avec toi, ou serai très peinée." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W
 18941003-25 - "25. Comme tu voudras, moi reste Paris(?) vendredi." - Vigenère, key CD (shifts 2, 3 alternately) on the 25-letter alphabet without W (reading partly uncertain)
 18950711-AF - "A. F. — Let[tre] m[e] rend f[ou] de joie. Ai en(?) désir… t[e]nd[res](?) bais[ers]." - Caesar -1 (I written K)
+18960523-EARI - "E. A. R. I. Mai. Suis bien tris[te]. Touj[ours] à toi q[ue] (?) ma vie." - mixed-alphabet substitution: plain O-Z = b c d g h j k l m n o p, A=a B=e E=u I=r J=s M=w N=z (probable reading)
 18960622-Iy - "Iy. Te souviens-tu de la soirée du 22 juin ?" - vowels A E I O U = 1 2 3 4 5, consonants in clear
 18960715 - "Très reconnaissant de tout — vous attends toujours — où et comment envoyer bouquin désiré — répondez par *Annales* aimées — Rysck." - Caesar +1
 18960817 - "Imposs[ible] quitt[er] groupe, vais à Lucerne. Écris. Serai gare [d']Épinay le 21. Merci, amie. Rysck." - Caesar +1

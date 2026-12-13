@@ -1,7 +1,5 @@
 # Samedi 2.9.1876 — 18760902-Jean
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18760902-Jean](images/18760902-Jean.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1876/18760902-Jean.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

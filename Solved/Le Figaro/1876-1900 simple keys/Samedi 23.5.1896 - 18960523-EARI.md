@@ -1,7 +1,5 @@
 # Samedi 23.5.1896 — 18960523-EARI
 
-> **🚩 To be reported** — solved 12/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18960523-EARI](images/18960523-EARI.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1896/18960523-EARI.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

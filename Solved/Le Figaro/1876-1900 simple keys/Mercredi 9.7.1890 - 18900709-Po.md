@@ -1,7 +1,5 @@
 # Mercredi 9.7.1890 — 18900709-Po
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18900709-Po](images/18900709-Po.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1890/18900709-Po.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

@@ -1,7 +1,5 @@
 # Mercredi 23.10.1889 — 18891023-PO
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18891023-PO](images/18891023-PO.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1889/18891023-PO.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

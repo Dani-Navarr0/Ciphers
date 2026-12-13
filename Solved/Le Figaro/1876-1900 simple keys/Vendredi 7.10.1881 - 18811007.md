@@ -1,7 +1,5 @@
 # Vendredi 7.10.1881 — 18811007
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18811007](images/18811007.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1881/18811007.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
@@ -46,7 +44,7 @@ LTTLNNDLI. — Nljr sjvpla 17. ladedm? lmjdt. sivqivqt. vq lrjrcl. t. p. m.
 - Found by applying every table of Müller's systems page to every unsolved word, forwards and backwards: under the ARISTE pairs read backwards, *sjvpla* and *ladedm* give DEPUIS and MALADE. The same key then reads every other word of the ad, including the heading.
 - Two letters do not follow Müller's table. In *sivqivqt* the second letter is printed as a dotless *ı*, for R (TOUJOURS), probably a damaged or wrongly set r. In *lrjrcl* cipher c gives B where C is wanted (*ébrire* for *écrire*), so this writer seems to keep C in clear. Neither changes the reading.
 - *t. p. m.* is left as printed: the pairs leave T, P and M unchanged. It is probably a signature or an abbreviation (*tout pour moi*? *ton petit mari*?).
-- Earlier screening of this ad with Caesar, Vigenère, substitution and transposition tests had found nothing ([Round 4 notes](<../../../../Le Figaro Unsolved/Round 4 notes.md>), Finding 3). Those tests did not combine a substitution with backwards reading.
+- Earlier screening of this ad with Caesar, Vigenère, substitution and transposition tests had found nothing ([Round 4 notes](<../../../Le Figaro Unsolved/Round 4 notes.md>), Finding 3). Those tests did not combine a substitution with backwards reading.
 - Scan checked: transcription matches, except the dotless *ı* noted above.
 
 Solved by Daniel Navarro (dnl) - 13/12/2026

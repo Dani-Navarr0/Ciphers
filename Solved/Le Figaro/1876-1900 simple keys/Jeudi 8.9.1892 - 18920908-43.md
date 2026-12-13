@@ -1,7 +1,5 @@
 # Jeudi 8.9.1892 — 18920908-43
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading, verification pending), not yet reported to apprendre-en-ligne.net.
-
 ![18920908-43](images/18920908-43.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1892/18920908-43.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
