@@ -1,0 +1,65 @@
+#!/bin/sh
+# RFC 3161 timestamp for new or changed solutions in "Solved/Le Figaro/to be reported".
+#
+# For each staged .md solution there (README.md excluded) the hook makes sure the commit
+# also holds "<file>.md.tsr": an RFC 3161 token over the SHA-256 of the staged file (the
+# exact bytes committed, LF line endings). An existing token that already verifies against
+# the staged content is kept; otherwise a new one is requested (DigiCert, then Sectigo,
+# then FreeTSA), verified against timestamps/certs/tsa-roots.pem, and staged.
+# If no token can be obtained the commit is stopped.
+#
+# Enable once per clone:  git config core.hooksPath .githooks
+# Verify a token:  git show ":path/file.md" > f.md
+#                  openssl ts -verify -in "path/file.md.tsr" -data f.md -CAfile timestamps/certs/tsa-roots.pem
+
+DIR="Solved/Le Figaro/to be reported/"
+ROOT=$(git rev-parse --show-toplevel) || exit 1
+ROOTS="$ROOT/timestamps/certs/tsa-roots.pem"
+TMP=$(mktemp -d) || exit 1
+trap 'rm -rf "$TMP"' EXIT
+
+git -c core.quotepath=off diff --cached --name-only --diff-filter=AMRC -z -- "$DIR" \
+  | tr '\0' '\n' | grep -E '\.md$' | grep -v -E '(^|/)README\.md$' > "$TMP/list"
+[ -s "$TMP/list" ] || exit 0
+
+if [ ! -f "$ROOTS" ]; then
+  echo "pre-commit (RFC 3161): $ROOTS is missing; cannot verify tokens. Commit stopped." >&2
+  exit 1
+fi
+
+fail=0
+while IFS= read -r f; do
+  git show ":$f" > "$TMP/data" || { fail=1; continue; }
+  # Keep an existing staged token if it already covers this exact content.
+  if git cat-file -e ":$f.tsr" 2>/dev/null; then
+    git show ":$f.tsr" > "$TMP/old.tsr"
+    if openssl ts -verify -in "$TMP/old.tsr" -data "$TMP/data" -CAfile "$ROOTS" >/dev/null 2>&1; then
+      continue
+    fi
+  fi
+  openssl ts -query -data "$TMP/data" -sha256 -cert -out "$TMP/q.tsq" 2>/dev/null || { fail=1; continue; }
+  ok=0
+  for url in http://timestamp.digicert.com http://timestamp.sectigo.com https://freetsa.org/tsr; do
+    rm -f "$TMP/r.tsr"
+    curl -sS --max-time 30 -H 'Content-Type: application/timestamp-query' \
+      --data-binary @"$TMP/q.tsq" -o "$TMP/r.tsr" "$url" 2>/dev/null || continue
+    if openssl ts -verify -in "$TMP/r.tsr" -queryfile "$TMP/q.tsq" -CAfile "$ROOTS" >/dev/null 2>&1 &&
+       openssl ts -verify -in "$TMP/r.tsr" -data "$TMP/data" -CAfile "$ROOTS" >/dev/null 2>&1; then
+      ok=1; break
+    fi
+  done
+  if [ $ok = 1 ]; then
+    cp "$TMP/r.tsr" "$ROOT/$f.tsr" && git add -- "$ROOT/$f.tsr" || { fail=1; continue; }
+    t=$(openssl ts -reply -in "$TMP/r.tsr" -text 2>/dev/null | sed -n 's/^Time stamp: //p')
+    echo "RFC 3161: $f  ->  $t  ($url)"
+  else
+    echo "pre-commit (RFC 3161): no TSA gave a valid token for: $f" >&2
+    fail=1
+  fi
+done < "$TMP/list"
+
+if [ $fail = 1 ]; then
+  echo "Commit stopped: a solution in \"$DIR\" has no RFC 3161 token. Check the network and retry." >&2
+  exit 1
+fi
+exit 0

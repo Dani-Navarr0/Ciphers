@@ -1,0 +1,6 @@
+# RFC 3161 tokens and timestamped manifests must stay byte-exact (no CRLF conversion),
+# or they no longer verify.
+*.tsr binary
+*.tsq binary
+timestamps/** -text
+.githooks/* text eol=lf
