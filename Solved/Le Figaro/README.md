@@ -945,3 +945,16 @@ Six ads headed *L. C. 15* (August 1881 - July 1882) use a second key, found by A
 | # | Date | Reference | Family | Key | File |
 |---|---|---|---|---|---|
 | 1 | Lundi 2.7.1883 | 18830702 | Decrypted by Müller | no key: vowels left out; reading by Didier Müller (dm), already in his database | [Lundi 2.7.1883 - 18830702.md](<1883 decrypted by Müller/Lundi 2.7.1883 - 18830702.md>) |
+
+### Decrypted by others in Müller's database (1878-1896)
+
+Six ads that were in this repo's unsolved list were, on 21/12/2026, no longer on Müller's list of ads not yet decrypted: his database gives a reading for each. Four are credited to Didier Müller (*dm*), one to Anxo (*jgs*, KSV) and one to *mh* (CRAD). Two of them have no cipher (abbreviated words). The KSV method was checked here on every letter, and for CRAD the key (37 repeating shifts) was worked out here from mh's reading. The Valentin reading is partial. None is reported. The ads are in [1878-1896 decrypted by others](<1878-1896 decrypted by others/README.md>).
+
+| # | Date | Reference | Family | Key | File |
+|---|---|---|---|---|---|
+| 1 | Jeudi 10.10.1878 | 18781010-Valentin | Decrypted by others | method not given; partial reading (Dresde, lundi minuit ... safe enough ... thought all time), marked uncertain; solved by Didier Müller (dm) | [Jeudi 10.10.1878 - 18781010-Valentin.md](<1878-1896 decrypted by others/Jeudi 10.10.1878 - 18781010-Valentin.md>) |
+| 2 | Jeudi 16.7.1885 | 18850716-KSV | Decrypted by others | drop the b, swap adjacent letters in pairs, shift −1 / −2 alternating every ten letters (checked here on all 50 letters); solved by Anxo (jgs) | [Jeudi 16.7.1885 - 18850716-KSV.md](<1878-1896 decrypted by others/Jeudi 16.7.1885 - 18850716-KSV.md>) |
+| 3 | Dimanche 11.4.1886 | 18860411-52 | Decrypted by others | no cipher: abbreviated words; solved by Didier Müller (dm) | [Dimanche 11.4.1886 - 18860411-52.md](<1878-1896 decrypted by others/Dimanche 11.4.1886 - 18860411-52.md>) |
+| 4 | Vendredi 23.4.1886 | 18860423-52 | Decrypted by others | no cipher: abbreviated words (partly unexpanded); solved by Didier Müller (dm) | [Vendredi 23.4.1886 - 18860423-52.md](<1878-1896 decrypted by others/Vendredi 23.4.1886 - 18860423-52.md>) |
+| 5 | Jeudi 19.5.1887 | 18870519-AVRIL | Decrypted by others | numbers = alphabet rank of each word's first letter (1=A ... 26=Z); reading uncertain; solved by Didier Müller (dm) | [Jeudi 19.5.1887 - 18870519-AVRIL.md](<1878-1896 decrypted by others/Jeudi 19.5.1887 - 18870519-AVRIL.md>) |
+| 6 | Jeudi 10.9.1896 | 18960910-CRAD | Decrypted by others | shift back by a repeating 37-shift key 5 2 3 7 2 4 8 12 2 4 2 8 5 2 6 5 2 4 2 4 5 1 2 2 1 5 3 8 7 2 4 5 6 3 4 5 9 (key derived here from mh's reading; fits all 167 letters); solved by mh | [Jeudi 10.9.1896 - 18960910-CRAD.md](<1878-1896 decrypted by others/Jeudi 10.9.1896 - 18960910-CRAD.md>) |
