@@ -5,4 +5,5 @@
 18800910-F5 - "F. 5. — Allez-vous un peu mieux ? Je vous aime tant, mon bien-aimé." - ⚠ No key: Walloon spelled by ear, no cipher (flagged for review). on pô mî = un peu mieux, vey voltî = aimer, mi binamé = mon bien-aimé (probable reading)
 18821010-LINETTE - "Linette. Rien dévoilé. Meurs de chagrin." - number table: A E I O U = 1-5, D=6 C=7 H=9 G=10 L=14 N=16 M=17 S=18 R=19 V=23; words run together
 18830426-P37 - "P. 37. B. — Huit francs la ligne, 13. — … suis à Lugano, en Suisse italienne." - number table A=2 E=10 G=120 I=3 L=9 N=4 O=14 S=7 T=12 U=6; words run together; first two numbers (38, 37) unresolved
+18860109 - "A. A? A. B. H. K. L. N. Souh[ai]ts sinc[ères]. C. FIJ. Au rev[oi]r. P. 37." - ⚠ No key: abbreviations and initials, no cipher (flagged for review); initials not read (probable reading)
 18860323-JUIN - "Juin. Inquiet. Pas vu hier. Que deviens-tu ? T'aime. S." - A=5 E=4 I=3 U=1 T=7 M=0 D=b H=e N=g P=h Q=r R=k S=l V=m; words run together; transcription corrected (h5lm1, not h51m1)
