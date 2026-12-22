@@ -199,9 +199,36 @@ Idea (user): another edition of Zay keeps the headwords in the same order and on
 
 ## Finding 15: an undocumented all-digit family of 1887-1888, characterised; three systems excluded (21 Dec 2026)
 
-- **The ads (11, untagged):** 18870814, 18870821, 18870904, 18870912, 18870920 (Aug-Sep 1887) and 18880809, 18880817, 18880824, 18880901, 18880914, 18880921 (Aug-Sep 1888). They are digits only, with spaces (word breaks?) and a few stray letters (*g* at the end of three tokens, possibly misprints for 9). Shared tokens: *61* (11 times), *68201* (7, twice in a row at the end of 18880901), *62761* (5, mostly the last word), *08* (4), *632267*, *6992828*, *6402*, *8620*, *28368*, *16*, *261* (2 each). Most tokens start with 6. Digit counts: 2 148, 6 125, 1 109, 3 82, 0 56, 8 52, 7 47, 4 37, 9 34, 5 29 (89 clean tokens, 60 distinct). No earlier note in the repo mentions this family.
+- **The ads (11, untagged):** 18870814, 18870821, 18870904, 18870912, 18870920 (Aug-Sep 1887) and 18880809, 18880817, 18880824, 18880901, 18880914, 18880921 (Aug-Sep 1888). They are digits only, with spaces (word breaks?) and a few stray letters (*g* at the end of three tokens, possibly misprints for 9). Shared tokens: *61* (11 times), *68201* (7, twice in a row at the end of 18880901), *62761* (5, mostly the last word), *08* (4), *632267*, *6992828*, *6402*, *8620*, *28368*, *16*, *261* (2 each). Most tokens start with 6. Digit counts (**corrected 22 Dec 2026**): 6 106, 2 95, 1 62, 0 38, 3 35, 8 34, 7 33, 9 21, 4 8, 5 6, in all 438 digits in 96 tokens, 64 distinct, reading the printed *!* as 1 and the final *g* as 9 (see Finding 16). The counts first given here (2 148, 6 125, 1 109 ..., adding up to 719) were wrong. No earlier note in the repo mentions this family.
 - **Not a straddling checkerboard:** no set of 1-3 prefix digits splits every token (the best, {4}, leaves *77014*).
 - **Not one digit per letter with several letters per digit (keypad-like), word lengths kept:** annealing over letter → digit maps, scored by the tokens that become words of Müller's decrypted ads. Control: a 55-word French text encoded with a random map is recovered (only words that the map makes identical, like *moi/toi*, are confused). On the family the best maps read as nonsense (*TACHE*, *POSTE*, most long tokens unmatched). Their score (245, against 177 for random digit strings) comes from the repeated tokens.
 - **Not alphabet positions run together** (like the Gand family), any offset −1 … 39, 25 or 26 letters, either direction: at most 7 of the 60 distinct tokens split into a word, all trivial (*TJ*, *TT*, *DE*).
 - **Müller's decrypted ads of the same weeks** do not help. The 9xx ads of July-October 1888 (911-930, 93, 97) are Caesar letter ciphers (system 1011 *AL*), and the 1887 ads are tags 01, 10 and Marie.
-- **Still open:** a variable-length code whose parse is ambiguous (as in the Souci family, frequent letters one digit, the others two digits but not on a regular prefix), or a codebook. *62761* as a closing word and *68201 68201* as a doubled ending are the best footholds.
+- **Still open** (the variable-length code was excluded on 22 Dec 2026, see Finding 16; a codebook remains): a variable-length code whose parse is ambiguous (as in the Souci family, frequent letters one digit, the others two digits but not on a regular prefix), or a codebook. *62761* as a closing word and *68201 68201* as a doubled ending are the best footholds.
+
+## Finding 16: the 1887-1888 all-digit family is not a letter code with 1-2 digit numbers (22 Dec 2026)
+
+- **Scans re-read:** *6222!2*, *2!65* and *23!68* have a damaged or misprinted 1 (622212, 2165, 23168). The final *g* in three tokens is a 9 from another font. In 18870904 the start reads *61 201*.
+- **Method:** each letter gets any number of one or two digits, with no prefix rule, and the score of a token is the sum over all ways of splitting it. Words are scored with a model built from Müller's decrypted ads plus a French word list. Keys are searched by annealing. Spaces are taken as word breaks.
+- **Controls:** four held-out texts of the same size (89 words, 362-488 digits; 10 or 5 one-digit letters) were all recovered almost letter for letter by both runs made on each, at −6.7 to −8.1 per word. The family stays at −10.4 per word, with word salad that changes from run to run. **Excluded**, with one number per letter.
+- **Also excluded:** several numbers per letter, and numbers for letter pairs (*ou, on, en, qu* ...). One control of each kind was recovered (the letter-pair one with a few errors). The family gives −950 to −1016 in 8 runs, all different and unreadable.
+- **Weaker tests, also negative:** mirror writing, English, German, Spanish, Italian, Portuguese, each with one run and a model made only from a word list. That model still recovers two of the French controls. No control was made in the other languages.
+- **What is left:** a codebook, a cipher whose spaces are not word breaks, or a system that is not letter by letter.
+
+## Finding 17: a solver for short ads with run-together words; 7 ads solved (22 Dec 2026)
+
+- **Why these were missed:** earlier sweeps scored letter groups (quadgrams), which fails on 25-35 letters, and used known tables. The new solver scores an ad by the sum over all ways of cutting it into words, so words run together and abbreviations are allowed. Two controls (61 letters with word breaks, 77 without) are recovered.
+- **Solved, moved to [to be reported](<../Solved/Le Figaro/to be reported/README.md>):**
+  - 18821010-LINETTE: *Rien dévoilé. Meurs de chagrin.* (A E I O U = 1-5)
+  - 18830426-P37: *... suis à Lugano, en Suisse italienne.*
+  - 18860323-JUIN: *Inquiet. Pas vu hier. Que deviens-tu ? T'aime.* The transcription had a digit 1 for a letter l.
+  - 18770412-OPQ: *Demain, jeudi, Miroménil, deux heures et demie*, found by hand. The same table reads 18771006-OPQ (*Plesier*, *Pari*) and 18771009-OPQ (*jeudi*), each with one number still open.
+  - 18800910-F5: not a cipher but Walloon (*... si volti mi binamé*).
+- **None of the four number and letter tables reads any other unsolved ad.**
+- **Sweep:** 53 ads with at least 18 separate numbers or 22 enciphered letters, and 46 of them again in mirror writing, each against two shuffled copies. The V and P families of 1896 and the dictionary, MIG, B4, M9, SOL, R1 and BB ads were left out. Nothing else is readable. Each ad had only about 4 seconds of search, so a negative here is weak for ads under about 40 letters. LINETTE itself was missed by the sweep at that setting and found only in a longer run.
+- **18911202-21** (73 symbols, d j p in clear) is far from random (11 above its shuffles) but does not read in French, Spanish, Italian, English or German. It is the best remaining target of this kind.
+- **Leads, not solved:**
+  - *Tite Live* (18990804, 18990922): *lui hz404h* fits *lui écrire* (h = E, z = C, 4 = R, 0 = I). Then *nogoh* = PITIE and *N73zh* = PLACE is the only fit in the word list, with *d3* = ?A (*va lui écrire*?). *Place* makes poor sense in the second ad (*Silence. n73zh p. fê. b. cruel*). *Forcé* would suit it, but needs 3 = R as well as 4 = R. Only 18 symbols, so not reported.
+  - *DIA* (18790724, 18790730): both ads have a group with *811* (*811634951*, *824811*, *64805273811*). The table of the later DIA ads (Aug 1879 on) writes A, S and M as letters, so it cannot be the one used in these all-digit groups.
+  - 18830517-pella and 18790819-CHARLES (24 and 28 numbers): several readings score the same. Not decidable without another ad.
+  - 18870611-Marie is printed letter by letter with *è* and *à*, so it is probably word initials (*... j. s. à v. ...* = *je suis à vous*?), as in the AVRIL ads.
