@@ -1,7 +1,5 @@
 # Samedi 19.1.1895 — 18950110-Loute
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading), not yet reported to apprendre-en-ligne.net. ⚠ No cipher (flagged for review).
-
 ![18950110-Loute](images/18950110-Loute.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1895/18950110-Loute.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

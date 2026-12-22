@@ -1,7 +1,5 @@
 # Vendredi 6.7.1894 — 18940706-NE
 
-> **🚩 To be reported** — solved 21/12/2026, not yet reported to apprendre-en-ligne.net.
-
 ![18940706-NE](images/18940706-NE.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1894/18940706-NE.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
@@ -14,7 +12,7 @@ NE. Irai G. Ple. hki. wsl. yfs. kcu. pba. nwd. kjc. zxl. mks. zzl. oez. izt. lmp
 
 ## Solution
 
-**Cipher method:** shift cipher with a repeating key of 37 shifts, the key of the CRAD ad of 10.9.1896 (18960910-CRAD, read by *mh* in Müller's database; key table worked out in this repo, see [1878-1896 decrypted by others](<../../1878-1896 decrypted by others/Jeudi 10.9.1896 - 18960910-CRAD.md>)). *Irai G.* is in clear. The enciphered part starts at *Ple* with the first shift of the key, and each letter is moved forward by the shift at its position. The three-letter groups do not follow word breaks.
+**Cipher method:** shift cipher with a repeating key of 37 shifts, the key of the CRAD ad of 10.9.1896 (18960910-CRAD, read by *mh* in Müller's database; key table worked out in this repo, see [1878-1896 decrypted by others](<../1878-1896 decrypted by others/Jeudi 10.9.1896 - 18960910-CRAD.md>)). *Irai G.* is in clear. The enciphered part starts at *Ple* with the first shift of the key, and each letter is moved forward by the shift at its position. The three-letter groups do not follow word breaks.
 
 **Key:** the 37 shifts below, from shift 1 at the *P* of *Ple*; 50 letters, so the key runs once and then restarts at shift 1 for letter 38.
 

@@ -1,7 +1,5 @@
 # Samedi 24.9.1881 — 18810924-7
 
-> **🚩 To be reported** — solved 21/12/2026 (enciphered word certain; expansion of the clear abbreviations partly uncertain), not yet reported to apprendre-en-ligne.net.
-
 ![18810924-7](images/18810924-7.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1881/18810924-7.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

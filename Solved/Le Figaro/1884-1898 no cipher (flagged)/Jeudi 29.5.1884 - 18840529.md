@@ -1,7 +1,5 @@
 # Jeudi 29.5.1884 — 18840529
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading; two tokens unread), not yet reported to apprendre-en-ligne.net. ⚠ No cipher (flagged for review).
-
 ![18840529](images/18840529.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1884/18840529.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)

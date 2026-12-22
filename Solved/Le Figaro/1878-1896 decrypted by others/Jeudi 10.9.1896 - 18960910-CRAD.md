@@ -37,6 +37,6 @@ CRAD.—1—Agdtpkeonlpw—13—ibfzenyrz—22—dtcmzjwgrod—33—yqanrkyobqrg
 **Notes**
 
 - The 37 shifts are small (1 to 12); how they were chosen (a key phrase or a number sequence) was not found.
-- The same key reads two unsolved ads headed *NE* (18940706-NE, 18950803-NE), solved in this repo on 21/12/2026 and in [to be reported](<../to be reported/1894-1895 NE family/README.md>).
+- The same key reads two unsolved ads headed *NE* (18940706-NE, 18950803-NE), solved in this repo on 21/12/2026, see the [NE family](<../1894-1895 NE family/README.md>).
 
 Solved by *mh*, from Müller's database; not a solution of this repo and not to be reported. The key table above was derived here from mh's reading.

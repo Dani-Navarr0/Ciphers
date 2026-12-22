@@ -57,6 +57,15 @@ git config core.hooksPath .githooks
 
 When a solution moves from `to be reported` to its family folder, `git mv` its `.md.tsr` with it. A token covers exact bytes: an edit after stamping needs a new token (the hook does this inside `to be reported`; earlier tokens stay in git history). `git commit --no-verify` skips the hook.
 
+Moving a solution removes its *To be reported* banner, so a moved token no longer matches the current file. It still verifies against the version that was stamped, which stays in git history:
+
+| Moved solution (22/12/2026) | Stamped version: commit | Folder in that commit, under `Solved/Le Figaro/to be reported/` |
+|---|---|---|
+| 18800807-7, 18810924-7 | `4a7334e` | `1880-1881 simple keys/` |
+| 18940706-NE, 18950803-NE | `f08d170` | `1894-1895 NE family/` |
+
+For these, use `git show "<commit>:Solved/Le Figaro/to be reported/<family>/<file>.md" > f.md` in the check below, with the `.tsr` from its new folder.
+
 Verify one:
 
 ```sh

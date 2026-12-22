@@ -1,7 +1,5 @@
 # Jeudi 6.7.1876 — 18760706-2S
 
-> **🚩 To be reported** — solved 13/12/2026 (probable reading; key text not identified), not yet reported to apprendre-en-ligne.net.
-
 ![18760706-2S](images/18760706-2S.jpg)
 
 Source: https://apprendre-en-ligne.net/crypto/Figaro/1876/18760706-2S.jpg (listed as not decrypted at https://apprendre-en-ligne.net/crypto/Figaro/annonces.php)
